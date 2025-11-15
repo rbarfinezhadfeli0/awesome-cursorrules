@@ -1,0 +1,940 @@
+# Merged Keywords: rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file
+
+**Path**: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/`
+
+This file contains all keywords extracted from files in this directory.
+
+**Total Unique Keywords**: 848
+
+## Keyword Index (A-Z)
+
+
+### 1
+
+- **15** - Found in: `next-js-15-async-request-api-rules.mdc`, `next-js-15-component-architecture-rules.mdc`, `next-js-15-state-management-rules.mdc`
+- **19** - Found in: `react-19-specific-features.mdc`
+
+### A
+
+- **AI** - Found in: `.cursorrules`, `README.md`, `error-handling-patterns.mdc`, `vercel-ai-sdk-best-practices.mdc`
+- **API** - Found in: `error-handling-patterns.mdc`, `performance-optimization.mdc`, `react-19-specific-features.mdc`, `testing-guidelines.mdc`, `vercel-ai-sdk-best-practices.mdc`
+- **APIs** - Found in: `.cursorrules`, `README.md`, `next-js-15-async-request-api-rules.mdc`
+- **ARIA** - Found in: `accessibility-guidelines.mdc`
+- **Accessibility** - Found in: `accessibility-guidelines.mdc`
+- **Actions** - Found in: `react-19-specific-features.mdc`
+- **Adam** - Found in: `README.md`
+- **Always** - Found in: `.cursorrules`, `next-js-15-async-request-api-rules.mdc`
+- **Analysis** - Found in: `.cursorrules`, `README.md`
+- **App** - Found in: `.cursorrules`, `README.md`, `next-js-15-component-architecture-rules.mdc`
+- **Applies** - Found in: `general-typescript-and-react-rules.mdc`
+- **Architecture** - Found in: `.cursorrules`
+- **Assistance** - Found in: `README.md`
+- **Async** - Found in: `.cursorrules`, `README.md`
+- **Author** - Found in: `README.md`
+- **Avoid** - Found in: `.cursorrules`, `general-typescript-and-react-rules.mdc`, `tailwind-css-best-practices.mdc`
+- **accessibility** - Found in: `.cursorrules`, `README.md`, `accessibility-guidelines.mdc`, `tailwind-css-best-practices.mdc`, `testing-guidelines.mdc`
+- **accessible** - Found in: `README.md`, `accessibility-guidelines.mdc`
+- **across** - Found in: `README.md`, `directory-naming-conventions.mdc`, `general-typescript-and-react-rules.mdc`
+- **acting** - Found in: `README.md`
+- **action** - Found in: `.cursorrules`, `next-js-15-state-management-rules.mdc`
+- **actions** - Found in: `error-handling-patterns.mdc`, `react-19-specific-features.mdc`
+- **advanced** - Found in: `README.md`
+- **afterEach** - Found in: `testing-guidelines.mdc`
+- **ai** - Found in: `vercel-ai-sdk-best-practices.mdc`
+- **aim** - Found in: `testing-guidelines.mdc`
+- **aims** - Found in: `README.md`
+- **aligned** - Found in: `README.md`
+- **alignment** - Found in: `.cursorrules`, `README.md`
+- **all** - Found in: `.cursorrules`, `accessibility-guidelines.mdc`, `general-typescript-and-react-rules.mdc`
+- **also** - Found in: `README.md`
+- **alt** - Found in: `accessibility-guidelines.mdc`
+- **alternative** - Found in: `.cursorrules`, `accessibility-guidelines.mdc`
+- **analysis** - Found in: `performance-optimization.mdc`
+- **analyzer** - Found in: `performance-optimization.mdc`
+- **analyzing** - Found in: `README.md`
+- **and** - Found in: `.cursorrules`, `README.md`, `accessibility-guidelines.mdc`, `error-handling-patterns.mdc`, `general-typescript-and-react-rules.mdc` and 7 more
+- **any** - Found in: `.cursorrules`
+- **api** - Found in: `next-js-15-async-request-api-rules.mdc`
+- **app** - Found in: `accessibility-guidelines.mdc`, `error-handling-patterns.mdc`, `next-js-15-async-request-api-rules.mdc`, `next-js-15-component-architecture-rules.mdc`, `next-js-15-state-management-rules.mdc` and 5 more
+- **applications** - Found in: `README.md`, `accessibility-guidelines.mdc`, `error-handling-patterns.mdc`, `next-js-15-state-management-rules.mdc`, `performance-optimization.mdc` and 4 more
+- **apply** - Found in: `tailwind-css-best-practices.mdc`
+- **approach** - Found in: `tailwind-css-best-practices.mdc`
+- **approaches** - Found in: `.cursorrules`
+- **appropriate** - Found in: `.cursorrules`, `README.md`, `error-handling-patterns.mdc`, `vercel-ai-sdk-best-practices.mdc`
+- **appropriately** - Found in: `accessibility-guidelines.mdc`, `vercel-ai-sdk-best-practices.mdc`
+- **arbitrary** - Found in: `tailwind-css-best-practices.mdc`
+- **architecture** - Found in: `.cursorrules`, `next-js-15-component-architecture-rules.mdc`
+- **are** - Found in: `.cursorrules`, `README.md`, `accessibility-guidelines.mdc`, `error-handling-patterns.mdc`
+- **aren** - Found in: `performance-optimization.mdc`
+- **aria** - Found in: `accessibility-guidelines.mdc`
+- **assets** - Found in: `performance-optimization.mdc`
+- **associated** - Found in: `accessibility-guidelines.mdc`
+- **async** - Found in: `.cursorrules`, `README.md`, `next-js-15-async-request-api-rules.mdc`, `next-js-15-component-architecture-rules.mdc`, `testing-guidelines.mdc`
+- **asynchronous** - Found in: `error-handling-patterns.mdc`, `next-js-15-async-request-api-rules.mdc`, `testing-guidelines.mdc`
+- **attributes** - Found in: `accessibility-guidelines.mdc`, `testing-guidelines.mdc`
+- **augmented** - Found in: `README.md`
+- **auth** - Found in: `.cursorrules`, `directory-naming-conventions.mdc`
+- **authentication** - Found in: `error-handling-patterns.mdc`, `vercel-ai-sdk-best-practices.mdc`
+- **authorization** - Found in: `error-handling-patterns.mdc`, `vercel-ai-sdk-best-practices.mdc`
+- **automatic** - Found in: `react-19-specific-features.mdc`
+- **auxiliary** - Found in: `.cursorrules`, `general-typescript-and-react-rules.mdc`
+- **await** - Found in: `.cursorrules`, `next-js-15-async-request-api-rules.mdc`, `testing-guidelines.mdc`
+- **aware** - Found in: `README.md`
+- **axe** - Found in: `accessibility-guidelines.mdc`, `testing-guidelines.mdc`
+
+### B
+
+- **Before** - Found in: `.cursorrules`
+- **Benefits** - Found in: `README.md`
+- **Best** - Found in: `.cursorrules`, `README.md`, `tailwind-css-best-practices.mdc`, `vercel-ai-sdk-best-practices.mdc`
+- **Boundaries** - Found in: `error-handling-patterns.mdc`
+- **Break** - Found in: `.cursorrules`
+- **Build** - Found in: `README.md`
+- **banner** - Found in: `accessibility-guidelines.mdc`
+- **before** - Found in: `error-handling-patterns.mdc`
+- **beforeEach** - Found in: `testing-guidelines.mdc`
+- **behavior** - Found in: `testing-guidelines.mdc`
+- **best** - Found in: `.cursorrules`, `README.md`, `general-typescript-and-react-rules.mdc`, `next-js-15-component-architecture-rules.mdc`, `tailwind-css-best-practices.mdc` and 1 more
+- **better** - Found in: `.cursorrules`, `error-handling-patterns.mdc`, `general-typescript-and-react-rules.mdc`, `performance-optimization.mdc`, `react-19-specific-features.mdc` and 2 more
+- **between** - Found in: `testing-guidelines.mdc`
+- **blocks** - Found in: `error-handling-patterns.mdc`, `testing-guidelines.mdc`
+- **boost** - Found in: `README.md`
+- **both** - Found in: `README.md`, `testing-guidelines.mdc`
+- **boundaries** - Found in: `.cursorrules`, `error-handling-patterns.mdc`, `next-js-15-component-architecture-rules.mdc`, `performance-optimization.mdc`, `react-19-specific-features.mdc`
+- **boundary** - Found in: `testing-guidelines.mdc`
+- **breaker** - Found in: `error-handling-patterns.mdc`
+- **brotli** - Found in: `performance-optimization.mdc`
+- **browser** - Found in: `tailwind-css-best-practices.mdc`
+- **build** - Found in: `README.md`
+- **building** - Found in: `README.md`, `next-js-15-component-architecture-rules.mdc`
+- **built** - Found in: `tailwind-css-best-practices.mdc`
+- **bundle** - Found in: `performance-optimization.mdc`
+- **but** - Found in: `error-handling-patterns.mdc`
+- **buttons** - Found in: `accessibility-guidelines.mdc`
+
+### C
+
+- **CDN** - Found in: `performance-optimization.mdc`
+- **CSS** - Found in: `.cursorrules`, `README.md`, `accessibility-guidelines.mdc`, `tailwind-css-best-practices.mdc`
+- **Cache** - Found in: `vercel-ai-sdk-best-practices.mdc`
+- **Can** - Found in: `README.md`
+- **Choose** - Found in: `.cursorrules`
+- **Code** - Found in: `.cursorrules`
+- **Compiler** - Found in: `react-19-specific-features.mdc`
+- **Component** - Found in: `.cursorrules`
+- **Components** - Found in: `.cursorrules`, `README.md`, `error-handling-patterns.mdc`, `next-js-15-component-architecture-rules.mdc`, `performance-optimization.mdc` and 1 more
+- **Configure** - Found in: `tailwind-css-best-practices.mdc`
+- **Consider** - Found in: `.cursorrules`
+- **Consistency** - Found in: `README.md`
+- **Context** - Found in: `react-19-specific-features.mdc`
+- **Conventions** - Found in: `.cursorrules`
+- **Core** - Found in: `performance-optimization.mdc`
+- **Create** - Found in: `tailwind-css-best-practices.mdc`
+- **Cursor** - Found in: `README.md`
+- **Customized** - Found in: `README.md`
+- **Cypress** - Found in: `testing-guidelines.mdc`
+- **cache** - Found in: `performance-optimization.mdc`
+- **caching** - Found in: `performance-optimization.mdc`
+- **callback** - Found in: `vercel-ai-sdk-best-practices.mdc`
+- **calls** - Found in: `error-handling-patterns.mdc`, `testing-guidelines.mdc`
+- **can** - Found in: `README.md`
+- **capabilities** - Found in: `README.md`, `vercel-ai-sdk-best-practices.mdc`
+- **cascading** - Found in: `performance-optimization.mdc`
+- **cases** - Found in: `.cursorrules`, `testing-guidelines.mdc`
+- **catch** - Found in: `error-handling-patterns.mdc`
+- **centralized** - Found in: `error-handling-patterns.mdc`
+- **chat** - Found in: `README.md`, `vercel-ai-sdk-best-practices.mdc`
+- **circuit** - Found in: `error-handling-patterns.mdc`
+- **class** - Found in: `tailwind-css-best-practices.mdc`
+- **classes** - Found in: `tailwind-css-best-practices.mdc`
+- **cleanup** - Found in: `react-19-specific-features.mdc`, `testing-guidelines.mdc`
+- **client** - Found in: `.cursorrules`, `error-handling-patterns.mdc`, `next-js-15-component-architecture-rules.mdc`, `next-js-15-state-management-rules.mdc`, `performance-optimization.mdc` and 2 more
+- **code** - Found in: `.cursorrules`, `README.md`, `general-typescript-and-react-rules.mdc`, `performance-optimization.mdc`, `testing-guidelines.mdc`
+- **codes** - Found in: `error-handling-patterns.mdc`
+- **coding** - Found in: `README.md`, `general-typescript-and-react-rules.mdc`
+- **collapsible** - Found in: `accessibility-guidelines.mdc`
+- **color** - Found in: `accessibility-guidelines.mdc`
+- **colors** - Found in: `tailwind-css-best-practices.mdc`
+- **com** - Found in: `README.md`
+- **compiler** - Found in: `react-19-specific-features.mdc`
+- **completion** - Found in: `README.md`, `vercel-ai-sdk-best-practices.mdc`
+- **compliance** - Found in: `.cursorrules`, `accessibility-guidelines.mdc`
+- **component** - Found in: `error-handling-patterns.mdc`, `next-js-15-component-architecture-rules.mdc`, `performance-optimization.mdc`, `react-19-specific-features.mdc`, `testing-guidelines.mdc`
+- **components** - Found in: `.cursorrules`, `README.md`, `directory-naming-conventions.mdc`, `error-handling-patterns.mdc`, `general-typescript-and-react-rules.mdc` and 5 more
+- **compression** - Found in: `performance-optimization.mdc`
+- **concerning** - Found in: `next-js-15-async-request-api-rules.mdc`
+- **concise** - Found in: `.cursorrules`, `general-typescript-and-react-rules.mdc`
+- **conditions** - Found in: `testing-guidelines.mdc`
+- **config** - Found in: `README.md`, `tailwind-css-best-practices.mdc`
+- **configuration** - Found in: `README.md`, `vercel-ai-sdk-best-practices.mdc`
+- **configurations** - Found in: `README.md`, `tailwind-css-best-practices.mdc`
+- **configured** - Found in: `README.md`
+- **connection** - Found in: `error-handling-patterns.mdc`
+- **connections** - Found in: `error-handling-patterns.mdc`
+- **consistent** - Found in: `README.md`, `directory-naming-conventions.mdc`, `tailwind-css-best-practices.mdc`
+- **const** - Found in: `.cursorrules`, `general-typescript-and-react-rules.mdc`, `next-js-15-async-request-api-rules.mdc`
+- **constraints** - Found in: `.cursorrules`, `tailwind-css-best-practices.mdc`
+- **consuming** - Found in: `react-19-specific-features.mdc`
+- **container** - Found in: `tailwind-css-best-practices.mdc`
+- **containers** - Found in: `tailwind-css-best-practices.mdc`
+- **content** - Found in: `accessibility-guidelines.mdc`, `tailwind-css-best-practices.mdc`
+- **context** - Found in: `.cursorrules`, `README.md`
+- **contexts** - Found in: `next-js-15-state-management-rules.mdc`
+- **contrast** - Found in: `accessibility-guidelines.mdc`
+- **convention** - Found in: `directory-naming-conventions.mdc`
+- **conventions** - Found in: `README.md`, `directory-naming-conventions.mdc`
+- **cookieStore** - Found in: `.cursorrules`, `next-js-15-async-request-api-rules.mdc`
+- **cookies** - Found in: `.cursorrules`, `next-js-15-async-request-api-rules.mdc`
+- **core** - Found in: `.cursorrules`, `accessibility-guidelines.mdc`, `testing-guidelines.mdc`
+- **costs** - Found in: `vercel-ai-sdk-best-practices.mdc`
+- **couple** - Found in: `README.md`
+- **coverage** - Found in: `testing-guidelines.mdc`
+- **create** - Found in: `README.md`
+- **creating** - Found in: `testing-guidelines.mdc`
+- **creation** - Found in: `.cursorrules`
+- **critical** - Found in: `testing-guidelines.mdc`
+- **css** - Found in: `tailwind-css-best-practices.mdc`
+- **current** - Found in: `accessibility-guidelines.mdc`
+- **cursor** - Found in: `README.md`
+- **cursorrules** - Found in: `.cursorrules`, `README.md`
+- **custom** - Found in: `tailwind-css-best-practices.mdc`
+- **cutting** - Found in: `README.md`
+
+### D
+
+- **DRY** - Found in: `.cursorrules`, `general-typescript-and-react-rules.mdc`
+- **Define** - Found in: `.cursorrules`
+- **Defines** - Found in: `next-js-15-state-management-rules.mdc`
+- **Details** - Found in: `README.md`
+- **Determine** - Found in: `.cursorrules`
+- **DevTools** - Found in: `react-19-specific-features.mdc`
+- **Development** - Found in: `README.md`
+- **Dictates** - Found in: `next-js-15-async-request-api-rules.mdc`
+- **Directory** - Found in: `README.md`
+- **Document** - Found in: `react-19-specific-features.mdc`
+- **Don** - Found in: `.cursorrules`, `general-typescript-and-react-rules.mdc`
+- **dark** - Found in: `tailwind-css-best-practices.mdc`
+- **dashes** - Found in: `.cursorrules`, `directory-naming-conventions.mdc`
+- **data** - Found in: `.cursorrules`, `next-js-15-state-management-rules.mdc`, `performance-optimization.mdc`, `testing-guidelines.mdc`
+- **database** - Found in: `error-handling-patterns.mdc`, `performance-optimization.mdc`
+- **date** - Found in: `README.md`
+- **debugging** - Found in: `.cursorrules`, `error-handling-patterns.mdc`, `react-19-specific-features.mdc`, `vercel-ai-sdk-best-practices.mdc`
+- **declarative** - Found in: `.cursorrules`, `general-typescript-and-react-rules.mdc`
+- **decorative** - Found in: `accessibility-guidelines.mdc`
+- **deep** - Found in: `.cursorrules`
+- **default** - Found in: `performance-optimization.mdc`, `tailwind-css-best-practices.mdc`
+- **deferring** - Found in: `performance-optimization.mdc`, `react-19-specific-features.mdc`
+- **define** - Found in: `accessibility-guidelines.mdc`, `tailwind-css-best-practices.mdc`
+- **degradation** - Found in: `error-handling-patterns.mdc`
+- **delivering** - Found in: `.cursorrules`
+- **dependencies** - Found in: `.cursorrules`, `error-handling-patterns.mdc`, `testing-guidelines.mdc`
+- **deprecated** - Found in: `.cursorrules`, `next-js-15-state-management-rules.mdc`
+- **describe** - Found in: `testing-guidelines.mdc`
+- **description** - Found in: `accessibility-guidelines.mdc`, `directory-naming-conventions.mdc`, `error-handling-patterns.mdc`, `general-typescript-and-react-rules.mdc`, `next-js-15-async-request-api-rules.mdc` and 7 more
+- **descriptive** - Found in: `.cursorrules`, `README.md`, `general-typescript-and-react-rules.mdc`
+- **design** - Found in: `.cursorrules`, `README.md`, `accessibility-guidelines.mdc`, `tailwind-css-best-practices.mdc`
+- **designed** - Found in: `README.md`
+- **desired** - Found in: `.cursorrules`
+- **detailed** - Found in: `README.md`
+- **developers** - Found in: `README.md`
+- **development** - Found in: `.cursorrules`, `README.md`, `accessibility-guidelines.mdc`, `error-handling-patterns.mdc`, `general-typescript-and-react-rules.mdc`
+- **dialog** - Found in: `accessibility-guidelines.mdc`
+- **different** - Found in: `error-handling-patterns.mdc`, `testing-guidelines.mdc`
+- **directive** - Found in: `performance-optimization.mdc`, `tailwind-css-best-practices.mdc`
+- **directives** - Found in: `.cursorrules`, `next-js-15-component-architecture-rules.mdc`
+- **directly** - Found in: `react-19-specific-features.mdc`, `tailwind-css-best-practices.mdc`
+- **directories** - Found in: `.cursorrules`, `directory-naming-conventions.mdc`
+- **directory** - Found in: `README.md`, `directory-naming-conventions.mdc`
+- **document** - Found in: `accessibility-guidelines.mdc`
+- **documentation** - Found in: `README.md`
+- **down** - Found in: `.cursorrules`
+- **draftMode** - Found in: `.cursorrules`, `next-js-15-async-request-api-rules.mdc`
+- **drift** - Found in: `README.md`
+- **driven** - Found in: `testing-guidelines.mdc`
+- **dropdown** - Found in: `accessibility-guidelines.mdc`
+- **dummy** - Found in: `testing-guidelines.mdc`
+- **duplication** - Found in: `testing-guidelines.mdc`
+- **during** - Found in: `vercel-ai-sdk-best-practices.mdc`
+- **dynamic** - Found in: `accessibility-guidelines.mdc`, `performance-optimization.mdc`
+
+### E
+
+- **Emphasis** - Found in: `README.md`
+- **Emphasizes** - Found in: `README.md`
+- **Encourages** - Found in: `README.md`
+- **Enforces** - Found in: `directory-naming-conventions.mdc`
+- **Ensure** - Found in: `.cursorrules`, `accessibility-guidelines.mdc`
+- **Ensuring** - Found in: `README.md`
+- **Error** - Found in: `error-handling-patterns.mdc`
+- **Evaluate** - Found in: `.cursorrules`
+- **Extend** - Found in: `tailwind-css-best-practices.mdc`
+- **e2e** - Found in: `testing-guidelines.mdc`
+- **early** - Found in: `.cursorrules`, `general-typescript-and-react-rules.mdc`
+- **edge** - Found in: `.cursorrules`, `README.md`, `testing-guidelines.mdc`
+- **effective** - Found in: `README.md`
+- **element** - Found in: `accessibility-guidelines.mdc`
+- **elements** - Found in: `accessibility-guidelines.mdc`, `testing-guidelines.mdc`
+- **empty** - Found in: `testing-guidelines.mdc`
+- **end** - Found in: `testing-guidelines.mdc`
+- **endpoints** - Found in: `vercel-ai-sdk-best-practices.mdc`
+- **enforcing** - Found in: `README.md`
+- **engineer** - Found in: `.cursorrules`, `README.md`
+- **enhance** - Found in: `README.md`, `accessibility-guidelines.mdc`
+- **enhanced** - Found in: `.cursorrules`, `next-js-15-state-management-rules.mdc`
+- **ensure** - Found in: `README.md`, `accessibility-guidelines.mdc`
+- **ensuring** - Found in: `README.md`
+- **enums** - Found in: `.cursorrules`, `general-typescript-and-react-rules.mdc`
+- **environment** - Found in: `error-handling-patterns.mdc`, `testing-guidelines.mdc`, `vercel-ai-sdk-best-practices.mdc`
+- **error** - Found in: `.cursorrules`, `README.md`, `accessibility-guidelines.mdc`, `error-handling-patterns.mdc`, `next-js-15-component-architecture-rules.mdc` and 4 more
+- **errors** - Found in: `error-handling-patterns.mdc`
+- **etc** - Found in: `.cursorrules`, `accessibility-guidelines.mdc`
+- **event** - Found in: `.cursorrules`, `general-typescript-and-react-rules.mdc`
+- **expanded** - Found in: `accessibility-guidelines.mdc`
+- **expensive** - Found in: `performance-optimization.mdc`
+- **experiences** - Found in: `vercel-ai-sdk-best-practices.mdc`
+- **expert** - Found in: `.cursorrules`, `README.md`
+- **expertise** - Found in: `.cursorrules`
+- **explicit** - Found in: `.cursorrules`
+- **exports** - Found in: `.cursorrules`, `general-typescript-and-react-rules.mdc`
+- **expose** - Found in: `error-handling-patterns.mdc`
+- **external** - Found in: `error-handling-patterns.mdc`, `react-19-specific-features.mdc`, `testing-guidelines.mdc`
+
+### F
+
+- **Favor** - Found in: `.cursorrules`, `next-js-15-component-architecture-rules.mdc`
+- **Follow** - Found in: `.cursorrules`, `general-typescript-and-react-rules.mdc`
+- **Font** - Found in: `performance-optimization.mdc`
+- **Founder** - Found in: `README.md`
+- **factory** - Found in: `testing-guidelines.mdc`
+- **failures** - Found in: `error-handling-patterns.mdc`, `performance-optimization.mdc`
+- **fallback** - Found in: `error-handling-patterns.mdc`
+- **features** - Found in: `README.md`, `error-handling-patterns.mdc`, `performance-optimization.mdc`, `react-19-specific-features.mdc`
+- **fetching** - Found in: `performance-optimization.mdc`
+- **file** - Found in: `README.md`, `error-handling-patterns.mdc`
+- **files** - Found in: `.cursorrules`
+- **fine** - Found in: `README.md`
+- **first** - Found in: `tailwind-css-best-practices.mdc`
+- **flows** - Found in: `testing-guidelines.mdc`
+- **focus** - Found in: `.cursorrules`, `accessibility-guidelines.mdc`, `tailwind-css-best-practices.mdc`, `testing-guidelines.mdc`
+- **follow** - Found in: `.cursorrules`
+- **font** - Found in: `performance-optimization.mdc`
+- **for** - Found in: `.cursorrules`, `README.md`, `accessibility-guidelines.mdc`, `directory-naming-conventions.mdc`, `error-handling-patterns.mdc` and 8 more
+- **form** - Found in: `accessibility-guidelines.mdc`, `error-handling-patterns.mdc`, `react-19-specific-features.mdc`
+- **forwardRef** - Found in: `react-19-specific-features.mdc`
+- **found** - Found in: `error-handling-patterns.mdc`
+- **frameworks** - Found in: `.cursorrules`
+- **from** - Found in: `README.md`, `error-handling-patterns.mdc`, `vercel-ai-sdk-best-practices.mdc`
+- **function** - Found in: `performance-optimization.mdc`, `tailwind-css-best-practices.mdc`
+- **functional** - Found in: `.cursorrules`, `general-typescript-and-react-rules.mdc`
+- **functions** - Found in: `error-handling-patterns.mdc`, `testing-guidelines.mdc`
+
+### G
+
+- **General** - Found in: `.cursorrules`
+- **GitHub** - Found in: `README.md`
+- **Guidelines** - Found in: `react-19-specific-features.mdc`
+- **general** - Found in: `general-typescript-and-react-rules.mdc`
+- **generate** - Found in: `README.md`
+- **generateStaticParams** - Found in: `performance-optimization.mdc`
+- **generating** - Found in: `react-19-specific-features.mdc`
+- **generation** - Found in: `performance-optimization.mdc`
+- **generic** - Found in: `error-handling-patterns.mdc`
+- **github** - Found in: `README.md`
+- **global** - Found in: `error-handling-patterns.mdc`
+- **globs** - Found in: `accessibility-guidelines.mdc`, `directory-naming-conventions.mdc`, `error-handling-patterns.mdc`, `general-typescript-and-react-rules.mdc`, `next-js-15-async-request-api-rules.mdc` and 7 more
+- **graceful** - Found in: `error-handling-patterns.mdc`
+- **group** - Found in: `tailwind-css-best-practices.mdc`, `testing-guidelines.mdc`
+- **guidance** - Found in: `README.md`
+- **guide** - Found in: `README.md`
+- **guidelines** - Found in: `accessibility-guidelines.mdc`, `testing-guidelines.mdc`
+- **gzip** - Found in: `performance-optimization.mdc`
+
+### H
+
+- **HTML** - Found in: `accessibility-guidelines.mdc`, `tailwind-css-best-practices.mdc`
+- **HTTP** - Found in: `error-handling-patterns.mdc`
+- **Handle** - Found in: `.cursorrules`, `next-js-15-async-request-api-rules.mdc`, `vercel-ai-sdk-best-practices.mdc`
+- **Handling** - Found in: `README.md`
+- **handle** - Found in: `.cursorrules`, `general-typescript-and-react-rules.mdc`
+- **handleClick** - Found in: `.cursorrules`, `general-typescript-and-react-rules.mdc`
+- **handleSubmit** - Found in: `.cursorrules`, `general-typescript-and-react-rules.mdc`
+- **handled** - Found in: `next-js-15-async-request-api-rules.mdc`
+- **handlers** - Found in: `.cursorrules`, `general-typescript-and-react-rules.mdc`
+- **handling** - Found in: `.cursorrules`, `README.md`, `error-handling-patterns.mdc`, `react-19-specific-features.mdc`, `vercel-ai-sdk-best-practices.mdc`
+- **hanging** - Found in: `error-handling-patterns.mdc`
+- **hasError** - Found in: `.cursorrules`, `general-typescript-and-react-rules.mdc`
+- **have** - Found in: `accessibility-guidelines.mdc`
+- **headers** - Found in: `.cursorrules`, `next-js-15-async-request-api-rules.mdc`, `performance-optimization.mdc`
+- **headersList** - Found in: `.cursorrules`, `next-js-15-async-request-api-rules.mdc`
+- **heading** - Found in: `accessibility-guidelines.mdc`
+- **help** - Found in: `README.md`
+- **helpers** - Found in: `.cursorrules`, `general-typescript-and-react-rules.mdc`
+- **hidden** - Found in: `accessibility-guidelines.mdc`
+- **hierarchy** - Found in: `accessibility-guidelines.mdc`, `error-handling-patterns.mdc`
+- **high** - Found in: `.cursorrules`, `README.md`
+- **highest** - Found in: `README.md`
+- **hook** - Found in: `react-19-specific-features.mdc`
+- **hooks** - Found in: `react-19-specific-features.mdc`, `testing-guidelines.mdc`
+- **how** - Found in: `next-js-15-async-request-api-rules.mdc`
+- **htmlFor** - Found in: `accessibility-guidelines.mdc`
+- **https** - Found in: `README.md`
+- **hydration** - Found in: `react-19-specific-features.mdc`
+
+### I
+
+- **IDE** - Found in: `README.md`
+- **IDs** - Found in: `react-19-specific-features.mdc`
+- **ISR** - Found in: `performance-optimization.mdc`
+- **Identifies** - Found in: `README.md`
+- **Identify** - Found in: `.cursorrules`
+- **Image** - Found in: `performance-optimization.mdc`
+- **Implement** - Found in: `.cursorrules`, `accessibility-guidelines.mdc`, `error-handling-patterns.mdc`, `general-typescript-and-react-rules.mdc`, `next-js-15-component-architecture-rules.mdc` and 6 more
+- **Implementation** - Found in: `.cursorrules`, `README.md`
+- **Includes** - Found in: `README.md`
+- **Integration** - Found in: `README.md`
+- **icon** - Found in: `accessibility-guidelines.mdc`
+- **identify** - Found in: `testing-guidelines.mdc`
+- **ignored** - Found in: `accessibility-guidelines.mdc`
+- **image** - Found in: `performance-optimization.mdc`
+- **images** - Found in: `accessibility-guidelines.mdc`, `performance-optimization.mdc`
+- **implementing** - Found in: `README.md`
+- **implications** - Found in: `.cursorrules`, `README.md`
+- **implicit** - Found in: `.cursorrules`
+- **imports** - Found in: `performance-optimization.mdc`
+- **improve** - Found in: `performance-optimization.mdc`, `testing-guidelines.mdc`
+- **improved** - Found in: `performance-optimization.mdc`, `react-19-specific-features.mdc`
+- **includes** - Found in: `README.md`
+- **including** - Found in: `README.md`, `error-handling-patterns.mdc`, `next-js-15-state-management-rules.mdc`, `performance-optimization.mdc`, `react-19-specific-features.mdc` and 2 more
+- **inclusive** - Found in: `accessibility-guidelines.mdc`
+- **incorporating** - Found in: `README.md`
+- **incremental** - Found in: `performance-optimization.mdc`
+- **indicators** - Found in: `accessibility-guidelines.mdc`
+- **inference** - Found in: `.cursorrules`, `general-typescript-and-react-rules.mdc`
+- **information** - Found in: `error-handling-patterns.mdc`
+- **informative** - Found in: `error-handling-patterns.mdc`
+- **innovations** - Found in: `README.md`
+- **inputs** - Found in: `accessibility-guidelines.mdc`, `error-handling-patterns.mdc`
+- **inspired** - Found in: `README.md`
+- **instead** - Found in: `.cursorrules`, `error-handling-patterns.mdc`, `general-typescript-and-react-rules.mdc`, `next-js-15-state-management-rules.mdc`
+- **integration** - Found in: `README.md`, `testing-guidelines.mdc`
+- **integrations** - Found in: `error-handling-patterns.mdc`
+- **interactive** - Found in: `accessibility-guidelines.mdc`, `tailwind-css-best-practices.mdc`
+- **interceptors** - Found in: `error-handling-patterns.mdc`
+- **interdependence** - Found in: `testing-guidelines.mdc`
+- **interfaces** - Found in: `.cursorrules`, `README.md`, `general-typescript-and-react-rules.mdc`, `vercel-ai-sdk-best-practices.mdc`
+- **into** - Found in: `.cursorrules`, `README.md`
+- **involved** - Found in: `.cursorrules`, `README.md`
+- **isEnabled** - Found in: `.cursorrules`, `next-js-15-async-request-api-rules.mdc`
+- **isLoading** - Found in: `.cursorrules`, `general-typescript-and-react-rules.mdc`
+
+### J
+
+- **JAWS** - Found in: `accessibility-guidelines.mdc`
+- **JSON** - Found in: `vercel-ai-sdk-best-practices.mdc`
+- **JSX** - Found in: `tailwind-css-best-practices.mdc`
+- **JavaScript** - Found in: `performance-optimization.mdc`
+- **Jest** - Found in: `testing-guidelines.mdc`
+- **js** - Found in: `next-js-15-async-request-api-rules.mdc`, `next-js-15-component-architecture-rules.mdc`, `next-js-15-state-management-rules.mdc`
+
+### K
+
+- **kayladotdev** - Found in: `README.md`
+- **key** - Found in: `react-19-specific-features.mdc`
+- **keyboard** - Found in: `accessibility-guidelines.mdc`
+- **keys** - Found in: `vercel-ai-sdk-best-practices.mdc`
+
+### L
+
+- **Lan** - Found in: `README.md`
+- **Leverage** - Found in: `.cursorrules`, `README.md`, `next-js-15-state-management-rules.mdc`, `react-19-specific-features.mdc`, `tailwind-css-best-practices.mdc`
+- **Libraries** - Found in: `README.md`
+- **Library** - Found in: `testing-guidelines.mdc`
+- **LogRocket** - Found in: `error-handling-patterns.mdc`
+- **label** - Found in: `accessibility-guidelines.mdc`
+- **labelledby** - Found in: `accessibility-guidelines.mdc`
+- **labels** - Found in: `accessibility-guidelines.mdc`
+- **landmark** - Found in: `accessibility-guidelines.mdc`
+- **lang** - Found in: `accessibility-guidelines.mdc`
+- **language** - Found in: `accessibility-guidelines.mdc`
+- **languages** - Found in: `.cursorrules`
+- **large** - Found in: `accessibility-guidelines.mdc`, `performance-optimization.mdc`
+- **latest** - Found in: `README.md`
+- **layer** - Found in: `tailwind-css-best-practices.mdc`
+- **layouts** - Found in: `.cursorrules`, `next-js-15-async-request-api-rules.mdc`
+- **lazy** - Found in: `performance-optimization.mdc`
+- **leaks** - Found in: `react-19-specific-features.mdc`
+- **less** - Found in: `error-handling-patterns.mdc`
+- **levels** - Found in: `error-handling-patterns.mdc`
+- **leveraging** - Found in: `react-19-specific-features.mdc`
+- **like** - Found in: `accessibility-guidelines.mdc`, `error-handling-patterns.mdc`, `react-19-specific-features.mdc`, `tailwind-css-best-practices.mdc`, `testing-guidelines.mdc`
+- **limiting** - Found in: `vercel-ai-sdk-best-practices.mdc`
+- **link** - Found in: `README.md`
+- **links** - Found in: `accessibility-guidelines.mdc`, `performance-optimization.mdc`
+- **list** - Found in: `react-19-specific-features.mdc`
+- **live** - Found in: `accessibility-guidelines.mdc`
+- **loading** - Found in: `performance-optimization.mdc`, `react-19-specific-features.mdc`, `testing-guidelines.mdc`, `vercel-ai-sdk-best-practices.mdc`
+- **logging** - Found in: `error-handling-patterns.mdc`, `vercel-ai-sdk-best-practices.mdc`
+- **logical** - Found in: `.cursorrules`
+- **logically** - Found in: `.cursorrules`, `general-typescript-and-react-rules.mdc`
+- **lowercase** - Found in: `.cursorrules`, `directory-naming-conventions.mdc`
+
+### M
+
+- **Maintain** - Found in: `README.md`
+- **Management** - Found in: `.cursorrules`, `README.md`
+- **Metadata** - Found in: `react-19-specific-features.mdc`
+- **Minimize** - Found in: `.cursorrules`, `next-js-15-component-architecture-rules.mdc`, `next-js-15-state-management-rules.mdc`, `performance-optimization.mdc`
+- **Modern** - Found in: `README.md`
+- **Monitor** - Found in: `performance-optimization.mdc`
+- **main** - Found in: `accessibility-guidelines.mdc`
+- **maintain** - Found in: `performance-optimization.mdc`
+- **maintainability** - Found in: `testing-guidelines.mdc`
+- **maintainable** - Found in: `.cursorrules`, `README.md`
+- **management** - Found in: `.cursorrules`, `accessibility-guidelines.mdc`, `next-js-15-state-management-rules.mdc`, `react-19-specific-features.mdc`, `vercel-ai-sdk-best-practices.mdc`
+- **maps** - Found in: `.cursorrules`, `general-typescript-and-react-rules.mdc`
+- **markup** - Found in: `accessibility-guidelines.mdc`
+- **max** - Found in: `tailwind-css-best-practices.mdc`
+- **md** - Found in: `README.md`
+- **mdc** - Found in: `accessibility-guidelines.mdc`, `directory-naming-conventions.mdc`, `error-handling-patterns.mdc`, `general-typescript-and-react-rules.mdc`, `next-js-15-async-request-api-rules.mdc` and 7 more
+- **mechanisms** - Found in: `error-handling-patterns.mdc`
+- **media** - Found in: `accessibility-guidelines.mdc`
+- **members** - Found in: `README.md`
+- **memo** - Found in: `performance-optimization.mdc`
+- **memoization** - Found in: `react-19-specific-features.mdc`
+- **memory** - Found in: `react-19-specific-features.mdc`
+- **menus** - Found in: `accessibility-guidelines.mdc`
+- **messages** - Found in: `error-handling-patterns.mdc`
+- **messaging** - Found in: `accessibility-guidelines.mdc`
+- **method** - Found in: `.cursorrules`, `next-js-15-state-management-rules.mdc`
+- **metrics** - Found in: `performance-optimization.mdc`
+- **minimum** - Found in: `accessibility-guidelines.mdc`
+- **mobile** - Found in: `tailwind-css-best-practices.mdc`
+- **mocking** - Found in: `testing-guidelines.mdc`
+- **modal** - Found in: `accessibility-guidelines.mdc`
+- **mode** - Found in: `tailwind-css-best-practices.mdc`
+- **models** - Found in: `vercel-ai-sdk-best-practices.mdc`
+- **modern** - Found in: `.cursorrules`, `README.md`
+- **modular** - Found in: `README.md`
+- **modularity** - Found in: `.cursorrules`, `README.md`
+- **monitoring** - Found in: `error-handling-patterns.mdc`, `vercel-ai-sdk-best-practices.mdc`
+- **more** - Found in: `error-handling-patterns.mdc`
+- **most** - Found in: `README.md`
+- **motion** - Found in: `accessibility-guidelines.mdc`
+- **multiple** - Found in: `testing-guidelines.mdc`
+- **mutations** - Found in: `react-19-specific-features.mdc`
+
+### N
+
+- **NODE_ENV** - Found in: `tailwind-css-best-practices.mdc`
+- **NVDA** - Found in: `accessibility-guidelines.mdc`
+- **Naming** - Found in: `.cursorrules`
+- **Next** - Found in: `.cursorrules`, `README.md`, `accessibility-guidelines.mdc`, `error-handling-patterns.mdc`, `next-js-15-async-request-api-rules.mdc` and 7 more
+- **Note** - Found in: `.cursorrules`
+- **named** - Found in: `.cursorrules`
+- **names** - Found in: `.cursorrules`, `general-typescript-and-react-rules.mdc`
+- **naming** - Found in: `README.md`, `directory-naming-conventions.mdc`
+- **navigate** - Found in: `README.md`
+- **navigation** - Found in: `accessibility-guidelines.mdc`
+- **necessary** - Found in: `.cursorrules`, `accessibility-guidelines.mdc`, `testing-guidelines.mdc`
+- **needed** - Found in: `vercel-ai-sdk-best-practices.mdc`
+- **needing** - Found in: `react-19-specific-features.mdc`
+- **needs** - Found in: `tailwind-css-best-practices.mdc`
+- **new** - Found in: `.cursorrules`, `README.md`, `next-js-15-state-management-rules.mdc`, `react-19-specific-features.mdc`
+- **newest** - Found in: `README.md`
+- **next** - Found in: `next-js-15-async-request-api-rules.mdc`, `next-js-15-component-architecture-rules.mdc`, `next-js-15-state-management-rules.mdc`, `performance-optimization.mdc`
+- **non** - Found in: `performance-optimization.mdc`, `react-19-specific-features.mdc`
+- **normal** - Found in: `accessibility-guidelines.mdc`
+- **not** - Found in: `error-handling-patterns.mdc`
+- **nuqs** - Found in: `.cursorrules`, `next-js-15-state-management-rules.mdc`
+
+### O
+
+- **Optimization** - Found in: `performance-optimization.mdc`
+- **Optimize** - Found in: `.cursorrules`, `next-js-15-component-architecture-rules.mdc`, `performance-optimization.mdc`, `tailwind-css-best-practices.mdc`
+- **Overview** - Found in: `README.md`
+- **objects** - Found in: `testing-guidelines.mdc`
+- **occur** - Found in: `error-handling-patterns.mdc`
+- **offering** - Found in: `README.md`
+- **official** - Found in: `README.md`
+- **onChunk** - Found in: `vercel-ai-sdk-best-practices.mdc`
+- **onFinish** - Found in: `vercel-ai-sdk-best-practices.mdc`
+- **only** - Found in: `accessibility-guidelines.mdc`, `tailwind-css-best-practices.mdc`, `testing-guidelines.mdc`
+- **operations** - Found in: `.cursorrules`, `error-handling-patterns.mdc`, `next-js-15-component-architecture-rules.mdc`, `performance-optimization.mdc`
+- **operator** - Found in: `.cursorrules`, `general-typescript-and-react-rules.mdc`
+- **optimistic** - Found in: `performance-optimization.mdc`, `react-19-specific-features.mdc`
+- **optimization** - Found in: `performance-optimization.mdc`, `tailwind-css-best-practices.mdc`
+- **optimizations** - Found in: `README.md`, `react-19-specific-features.mdc`
+- **optimize** - Found in: `README.md`
+- **optimized** - Found in: `performance-optimization.mdc`
+- **order** - Found in: `accessibility-guidelines.mdc`
+- **organization** - Found in: `accessibility-guidelines.mdc`, `testing-guidelines.mdc`
+- **original** - Found in: `README.md`
+- **outcome** - Found in: `.cursorrules`
+- **over** - Found in: `.cursorrules`, `general-typescript-and-react-rules.mdc`
+- **overriding** - Found in: `tailwind-css-best-practices.mdc`
+- **own** - Found in: `README.md`
+
+### P
+
+- **Performance** - Found in: `performance-optimization.mdc`
+- **Plan** - Found in: `.cursorrules`
+- **Planning** - Found in: `.cursorrules`, `README.md`
+- **Playwright** - Found in: `testing-guidelines.mdc`
+- **Practices** - Found in: `.cursorrules`, `README.md`
+- **Prefer** - Found in: `.cursorrules`, `general-typescript-and-react-rules.mdc`, `vercel-ai-sdk-best-practices.mdc`
+- **Prefix** - Found in: `.cursorrules`, `general-typescript-and-react-rules.mdc`
+- **Principles** - Found in: `.cursorrules`
+- **Process** - Found in: `.cursorrules`, `README.md`
+- **Promises** - Found in: `react-19-specific-features.mdc`
+- **Prompt** - Found in: `README.md`
+- **Provide** - Found in: `accessibility-guidelines.mdc`
+- **packages** - Found in: `README.md`
+- **page** - Found in: `accessibility-guidelines.mdc`, `testing-guidelines.mdc`
+- **pages** - Found in: `.cursorrules`, `error-handling-patterns.mdc`, `next-js-15-async-request-api-rules.mdc`, `performance-optimization.mdc`
+- **pagination** - Found in: `performance-optimization.mdc`
+- **pairing** - Found in: `accessibility-guidelines.mdc`
+- **parameterized** - Found in: `testing-guidelines.mdc`
+- **params** - Found in: `.cursorrules`, `next-js-15-async-request-api-rules.mdc`
+- **party** - Found in: `error-handling-patterns.mdc`
+- **passing** - Found in: `error-handling-patterns.mdc`
+- **paths** - Found in: `tailwind-css-best-practices.mdc`, `testing-guidelines.mdc`
+- **pattern** - Found in: `testing-guidelines.mdc`
+- **patterns** - Found in: `.cursorrules`, `error-handling-patterns.mdc`, `general-typescript-and-react-rules.mdc`, `react-19-specific-features.mdc`, `tailwind-css-best-practices.mdc` and 1 more
+- **peer** - Found in: `tailwind-css-best-practices.mdc`
+- **perceived** - Found in: `performance-optimization.mdc`
+- **performance** - Found in: `.cursorrules`, `README.md`, `next-js-15-component-architecture-rules.mdc`, `performance-optimization.mdc`, `react-19-specific-features.mdc` and 2 more
+- **planning** - Found in: `README.md`
+- **plugins** - Found in: `tailwind-css-best-practices.mdc`
+- **pooling** - Found in: `error-handling-patterns.mdc`
+- **positioning** - Found in: `accessibility-guidelines.mdc`
+- **possible** - Found in: `.cursorrules`, `next-js-15-component-architecture-rules.mdc`, `tailwind-css-best-practices.mdc`, `testing-guidelines.mdc`
+- **powered** - Found in: `README.md`
+- **practices** - Found in: `.cursorrules`, `README.md`, `general-typescript-and-react-rules.mdc`, `next-js-15-component-architecture-rules.mdc`, `tailwind-css-best-practices.mdc` and 1 more
+- **pre** - Found in: `README.md`
+- **precise** - Found in: `.cursorrules`
+- **prefer** - Found in: `tailwind-css-best-practices.mdc`
+- **preferably** - Found in: `accessibility-guidelines.mdc`
+- **prefers** - Found in: `accessibility-guidelines.mdc`
+- **prefetch** - Found in: `performance-optimization.mdc`
+- **prefixes** - Found in: `tailwind-css-best-practices.mdc`
+- **preflight** - Found in: `tailwind-css-best-practices.mdc`
+- **preload** - Found in: `performance-optimization.mdc`
+- **prevent** - Found in: `error-handling-patterns.mdc`, `performance-optimization.mdc`, `react-19-specific-features.mdc`, `testing-guidelines.mdc`
+- **principle** - Found in: `.cursorrules`, `general-typescript-and-react-rules.mdc`
+- **principles** - Found in: `general-typescript-and-react-rules.mdc`
+- **problem** - Found in: `.cursorrules`
+- **process** - Found in: `README.md`
+- **processes** - Found in: `README.md`
+- **processing** - Found in: `error-handling-patterns.mdc`
+- **production** - Found in: `error-handling-patterns.mdc`, `tailwind-css-best-practices.mdc`
+- **productivity** - Found in: `README.md`
+- **programming** - Found in: `.cursorrules`, `general-typescript-and-react-rules.mdc`
+- **project** - Found in: `.cursorrules`, `README.md`, `directory-naming-conventions.mdc`, `general-typescript-and-react-rules.mdc`, `tailwind-css-best-practices.mdc`
+- **prompt** - Found in: `README.md`
+- **prop** - Found in: `react-19-specific-features.mdc`
+- **proper** - Found in: `.cursorrules`, `README.md`, `accessibility-guidelines.mdc`, `error-handling-patterns.mdc`, `general-typescript-and-react-rules.mdc` and 6 more
+- **properly** - Found in: `accessibility-guidelines.mdc`, `tailwind-css-best-practices.mdc`
+- **properties** - Found in: `.cursorrules`, `next-js-15-state-management-rules.mdc`
+- **props** - Found in: `.cursorrules`, `next-js-15-async-request-api-rules.mdc`
+- **provides** - Found in: `README.md`
+- **purging** - Found in: `tailwind-css-best-practices.mdc`
+- **purposes** - Found in: `accessibility-guidelines.mdc`
+
+### Q
+
+- **quality** - Found in: `.cursorrules`, `README.md`
+- **query** - Found in: `accessibility-guidelines.mdc`, `performance-optimization.mdc`
+- **quota** - Found in: `vercel-ai-sdk-best-practices.mdc`
+
+### R
+
+- **README** - Found in: `README.md`
+- **RSC** - Found in: `.cursorrules`, `next-js-15-component-architecture-rules.mdc`, `performance-optimization.mdc`
+- **Radix** - Found in: `.cursorrules`, `README.md`
+- **React** - Found in: `.cursorrules`, `README.md`, `accessibility-guidelines.mdc`, `error-handling-patterns.mdc`, `general-typescript-and-react-rules.mdc` and 6 more
+- **Repeat** - Found in: `.cursorrules`, `general-typescript-and-react-rules.mdc`
+- **Request** - Found in: `.cursorrules`
+- **Router** - Found in: `.cursorrules`, `README.md`, `next-js-15-component-architecture-rules.mdc`
+- **rate** - Found in: `vercel-ai-sdk-best-practices.mdc`
+- **rated** - Found in: `README.md`
+- **rather** - Found in: `tailwind-css-best-practices.mdc`, `testing-guidelines.mdc`
+- **react** - Found in: `general-typescript-and-react-rules.mdc`, `react-19-specific-features.mdc`
+- **readability** - Found in: `.cursorrules`, `general-typescript-and-react-rules.mdc`
+- **readable** - Found in: `.cursorrules`, `general-typescript-and-react-rules.mdc`
+- **reader** - Found in: `tailwind-css-best-practices.mdc`
+- **readers** - Found in: `accessibility-guidelines.mdc`
+- **reading** - Found in: `accessibility-guidelines.mdc`
+- **real** - Found in: `error-handling-patterns.mdc`, `vercel-ai-sdk-best-practices.mdc`
+- **realistic** - Found in: `testing-guidelines.mdc`
+- **recommended** - Found in: `next-js-15-state-management-rules.mdc`
+- **recovery** - Found in: `error-handling-patterns.mdc`
+- **reduce** - Found in: `performance-optimization.mdc`, `testing-guidelines.mdc`, `vercel-ai-sdk-best-practices.mdc`
+- **reduced** - Found in: `accessibility-guidelines.mdc`
+- **reducing** - Found in: `README.md`
+- **ref** - Found in: `react-19-specific-features.mdc`
+- **reference** - Found in: `tailwind-css-best-practices.mdc`
+- **regeneration** - Found in: `performance-optimization.mdc`
+- **regions** - Found in: `accessibility-guidelines.mdc`
+- **regression** - Found in: `testing-guidelines.mdc`
+- **related** - Found in: `testing-guidelines.mdc`
+- **relevant** - Found in: `README.md`
+- **render** - Found in: `performance-optimization.mdc`
+- **rendering** - Found in: `README.md`, `error-handling-patterns.mdc`, `performance-optimization.mdc`, `react-19-specific-features.mdc`
+- **repeated** - Found in: `tailwind-css-best-practices.mdc`
+- **request** - Found in: `.cursorrules`, `next-js-15-async-request-api-rules.mdc`
+- **requests** - Found in: `README.md`, `error-handling-patterns.mdc`, `next-js-15-async-request-api-rules.mdc`
+- **requirements** - Found in: `.cursorrules`, `README.md`
+- **reset** - Found in: `tailwind-css-best-practices.mdc`
+- **resizing** - Found in: `accessibility-guidelines.mdc`
+- **responding** - Found in: `.cursorrules`
+- **responses** - Found in: `error-handling-patterns.mdc`, `vercel-ai-sdk-best-practices.mdc`
+- **responsive** - Found in: `tailwind-css-best-practices.mdc`, `testing-guidelines.mdc`
+- **responsiveness** - Found in: `performance-optimization.mdc`
+- **retry** - Found in: `error-handling-patterns.mdc`
+- **returns** - Found in: `.cursorrules`, `general-typescript-and-react-rules.mdc`
+- **reusability** - Found in: `.cursorrules`
+- **revalidate** - Found in: `performance-optimization.mdc`
+- **rich** - Found in: `README.md`, `tailwind-css-best-practices.mdc`
+- **robust** - Found in: `README.md`
+- **role** - Found in: `accessibility-guidelines.mdc`
+- **roles** - Found in: `accessibility-guidelines.mdc`
+- **routes** - Found in: `performance-optimization.mdc`
+- **rules** - Found in: `general-typescript-and-react-rules.mdc`, `next-js-15-async-request-api-rules.mdc`, `next-js-15-component-architecture-rules.mdc`, `next-js-15-state-management-rules.mdc`
+- **runtime** - Found in: `.cursorrules`, `next-js-15-async-request-api-rules.mdc`
+
+### S
+
+- **SDK** - Found in: `.cursorrules`, `README.md`, `vercel-ai-sdk-best-practices.mdc`
+- **SEO** - Found in: `react-19-specific-features.mdc`
+- **Sardo** - Found in: `README.md`
+- **Sentry** - Found in: `error-handling-patterns.mdc`
+- **Server** - Found in: `.cursorrules`, `README.md`, `error-handling-patterns.mdc`, `next-js-15-component-architecture-rules.mdc`, `performance-optimization.mdc` and 1 more
+- **Shadcn** - Found in: `.cursorrules`, `README.md`
+- **Solution** - Found in: `.cursorrules`, `README.md`
+- **Specifies** - Found in: `next-js-15-component-architecture-rules.mdc`
+- **State** - Found in: `.cursorrules`, `README.md`
+- **Strategy** - Found in: `.cursorrules`, `README.md`
+- **Streamlined** - Found in: `README.md`
+- **Structure** - Found in: `.cursorrules`, `general-typescript-and-react-rules.mdc`
+- **Style** - Found in: `.cursorrules`
+- **Suspense** - Found in: `.cursorrules`, `README.md`, `next-js-15-component-architecture-rules.mdc`
+- **Synopsis** - Found in: `README.md`
+- **safety** - Found in: `.cursorrules`, `README.md`, `general-typescript-and-react-rules.mdc`
+- **satisfies** - Found in: `.cursorrules`, `general-typescript-and-react-rules.mdc`
+- **scalable** - Found in: `README.md`
+- **scenarios** - Found in: `error-handling-patterns.mdc`, `testing-guidelines.mdc`
+- **scope** - Found in: `accessibility-guidelines.mdc`
+- **screen** - Found in: `accessibility-guidelines.mdc`, `tailwind-css-best-practices.mdc`
+- **screens** - Found in: `performance-optimization.mdc`
+- **sdk** - Found in: `vercel-ai-sdk-best-practices.mdc`
+- **searchParams** - Found in: `.cursorrules`, `next-js-15-async-request-api-rules.mdc`
+- **sections** - Found in: `accessibility-guidelines.mdc`
+- **security** - Found in: `vercel-ai-sdk-best-practices.mdc`
+- **selecting** - Found in: `testing-guidelines.mdc`
+- **semantic** - Found in: `accessibility-guidelines.mdc`
+- **senior** - Found in: `.cursorrules`, `README.md`
+- **sensitive** - Found in: `error-handling-patterns.mdc`, `vercel-ai-sdk-best-practices.mdc`
+- **sensitivity** - Found in: `accessibility-guidelines.mdc`
+- **serialization** - Found in: `error-handling-patterns.mdc`
+- **server** - Found in: `README.md`, `error-handling-patterns.mdc`, `next-js-15-state-management-rules.mdc`, `performance-optimization.mdc`, `react-19-specific-features.mdc` and 1 more
+- **service** - Found in: `error-handling-patterns.mdc`
+- **services** - Found in: `error-handling-patterns.mdc`
+- **set** - Found in: `README.md`
+- **sets** - Found in: `performance-optimization.mdc`
+- **setup** - Found in: `testing-guidelines.mdc`
+- **sharing** - Found in: `react-19-specific-features.mdc`
+- **sharkqwy** - Found in: `README.md`
+- **should** - Found in: `accessibility-guidelines.mdc`, `next-js-15-async-request-api-rules.mdc`
+- **side** - Found in: `.cursorrules`, `README.md`, `next-js-15-state-management-rules.mdc`, `performance-optimization.mdc`, `react-19-specific-features.mdc` and 1 more
+- **similar** - Found in: `testing-guidelines.mdc`
+- **simple** - Found in: `testing-guidelines.mdc`
+- **sizes** - Found in: `testing-guidelines.mdc`
+- **skeleton** - Found in: `performance-optimization.mdc`
+- **skip** - Found in: `accessibility-guidelines.mdc`
+- **smoothStream** - Found in: `vercel-ai-sdk-best-practices.mdc`
+- **smoother** - Found in: `vercel-ai-sdk-best-practices.mdc`
+- **snapshot** - Found in: `testing-guidelines.mdc`
+- **social** - Found in: `react-19-specific-features.mdc`
+- **software** - Found in: `.cursorrules`, `README.md`
+- **solution** - Found in: `.cursorrules`, `README.md`
+- **solutions** - Found in: `.cursorrules`, `README.md`
+- **spacing** - Found in: `tailwind-css-best-practices.mdc`
+- **sparingly** - Found in: `tailwind-css-best-practices.mdc`, `testing-guidelines.mdc`
+- **specialization** - Found in: `README.md`
+- **specializing** - Found in: `.cursorrules`
+- **specific** - Found in: `README.md`, `error-handling-patterns.mdc`, `react-19-specific-features.mdc`, `tailwind-css-best-practices.mdc`
+- **specifically** - Found in: `README.md`, `next-js-15-async-request-api-rules.mdc`
+- **speed** - Found in: `README.md`
+- **splitting** - Found in: `performance-optimization.mdc`
+- **stable** - Found in: `testing-guidelines.mdc`
+- **standards** - Found in: `README.md`, `accessibility-guidelines.mdc`
+- **startTransition** - Found in: `react-19-specific-features.mdc`
+- **state** - Found in: `.cursorrules`, `next-js-15-state-management-rules.mdc`, `react-19-specific-features.mdc`
+- **states** - Found in: `error-handling-patterns.mdc`, `react-19-specific-features.mdc`, `tailwind-css-best-practices.mdc`, `testing-guidelines.mdc`, `vercel-ai-sdk-best-practices.mdc`
+- **static** - Found in: `performance-optimization.mdc`
+- **status** - Found in: `README.md`, `error-handling-patterns.mdc`
+- **steps** - Found in: `.cursorrules`
+- **stores** - Found in: `react-19-specific-features.mdc`
+- **strategies** - Found in: `README.md`, `error-handling-patterns.mdc`, `next-js-15-state-management-rules.mdc`, `performance-optimization.mdc`, `react-19-specific-features.mdc` and 1 more
+- **streamObject** - Found in: `vercel-ai-sdk-best-practices.mdc`
+- **streamText** - Found in: `vercel-ai-sdk-best-practices.mdc`
+- **streaming** - Found in: `README.md`, `error-handling-patterns.mdc`, `vercel-ai-sdk-best-practices.mdc`
+- **streamlined** - Found in: `README.md`
+- **structure** - Found in: `accessibility-guidelines.mdc`, `next-js-15-component-architecture-rules.mdc`
+- **structured** - Found in: `vercel-ai-sdk-best-practices.mdc`
+- **styles** - Found in: `README.md`, `tailwind-css-best-practices.mdc`
+- **styling** - Found in: `tailwind-css-best-practices.mdc`
+- **subcomponents** - Found in: `.cursorrules`, `general-typescript-and-react-rules.mdc`
+- **submissions** - Found in: `error-handling-patterns.mdc`
+- **subscribing** - Found in: `react-19-specific-features.mdc`
+- **success** - Found in: `testing-guidelines.mdc`
+- **such** - Found in: `README.md`
+- **sufficient** - Found in: `accessibility-guidelines.mdc`
+- **suggestions** - Found in: `README.md`
+- **system** - Found in: `README.md`
+
+### T
+
+- **Tailwind** - Found in: `.cursorrules`, `README.md`, `tailwind-css-best-practices.mdc`
+- **Test** - Found in: `accessibility-guidelines.mdc`, `testing-guidelines.mdc`
+- **Testing** - Found in: `testing-guidelines.mdc`
+- **The** - Found in: `README.md`
+- **This** - Found in: `README.md`
+- **TypeScript** - Found in: `.cursorrules`, `README.md`, `general-typescript-and-react-rules.mdc`
+- **tabindex** - Found in: `accessibility-guidelines.mdc`
+- **table** - Found in: `accessibility-guidelines.mdc`
+- **tailwind** - Found in: `tailwind-css-best-practices.mdc`
+- **tailwindcss** - Found in: `tailwind-css-best-practices.mdc`
+- **targets** - Found in: `testing-guidelines.mdc`
+- **task** - Found in: `.cursorrules`, `README.md`
+- **tbody** - Found in: `accessibility-guidelines.mdc`
+- **team** - Found in: `README.md`
+- **teardown** - Found in: `testing-guidelines.mdc`
+- **technologies** - Found in: `README.md`
+- **technology** - Found in: `README.md`
+- **test** - Found in: `testing-guidelines.mdc`
+- **testid** - Found in: `testing-guidelines.mdc`
+- **testing** - Found in: `.cursorrules`, `README.md`, `accessibility-guidelines.mdc`, `testing-guidelines.mdc`
+- **tests** - Found in: `testing-guidelines.mdc`
+- **text** - Found in: `README.md`, `accessibility-guidelines.mdc`, `tailwind-css-best-practices.mdc`, `vercel-ai-sdk-best-practices.mdc`
+- **than** - Found in: `tailwind-css-best-practices.mdc`, `testing-guidelines.mdc`
+- **that** - Found in: `accessibility-guidelines.mdc`, `error-handling-patterns.mdc`, `performance-optimization.mdc`
+- **the** - Found in: `.cursorrules`, `README.md`, `directory-naming-conventions.mdc`, `error-handling-patterns.mdc`, `general-typescript-and-react-rules.mdc` and 3 more
+- **thead** - Found in: `accessibility-guidelines.mdc`
+- **theme** - Found in: `tailwind-css-best-practices.mdc`
+- **themes** - Found in: `tailwind-css-best-practices.mdc`
+- **these** - Found in: `.cursorrules`
+- **they** - Found in: `error-handling-patterns.mdc`
+- **third** - Found in: `error-handling-patterns.mdc`
+- **this** - Found in: `README.md`
+- **thoughtful** - Found in: `.cursorrules`
+- **throughout** - Found in: `README.md`
+- **time** - Found in: `error-handling-patterns.mdc`, `vercel-ai-sdk-best-practices.mdc`
+- **timeout** - Found in: `error-handling-patterns.mdc`
+- **to** - Found in: `tailwind-css-best-practices.mdc`
+- **tokens** - Found in: `tailwind-css-best-practices.mdc`
+- **tools** - Found in: `accessibility-guidelines.mdc`, `error-handling-patterns.mdc`, `testing-guidelines.mdc`
+- **tracking** - Found in: `error-handling-patterns.mdc`
+- **transient** - Found in: `error-handling-patterns.mdc`
+- **trapping** - Found in: `accessibility-guidelines.mdc`
+- **trees** - Found in: `error-handling-patterns.mdc`
+- **true** - Found in: `accessibility-guidelines.mdc`
+- **try** - Found in: `error-handling-patterns.mdc`
+- **tsx** - Found in: `error-handling-patterns.mdc`, `general-typescript-and-react-rules.mdc`, `performance-optimization.mdc`
+- **tunes** - Found in: `README.md`
+- **tweet** - Found in: `README.md`
+- **type** - Found in: `.cursorrules`, `README.md`, `general-typescript-and-react-rules.mdc`
+- **types** - Found in: `.cursorrules`, `general-typescript-and-react-rules.mdc`, `testing-guidelines.mdc`
+- **typescript** - Found in: `.cursorrules`, `general-typescript-and-react-rules.mdc`, `next-js-15-async-request-api-rules.mdc`
+- **typography** - Found in: `tailwind-css-best-practices.mdc`
+
+### U
+
+- **UI** - Found in: `.cursorrules`, `README.md`, `error-handling-patterns.mdc`, `performance-optimization.mdc`, `react-19-specific-features.mdc` and 2 more
+- **URL** - Found in: `.cursorrules`, `next-js-15-state-management-rules.mdc`
+- **Usage** - Found in: `.cursorrules`, `README.md`
+- **Use** - Found in: `.cursorrules`, `accessibility-guidelines.mdc`, `directory-naming-conventions.mdc`, `error-handling-patterns.mdc`, `general-typescript-and-react-rules.mdc` and 7 more
+- **Utilization** - Found in: `README.md`
+- **unique** - Found in: `react-19-specific-features.mdc`
+- **unit** - Found in: `testing-guidelines.mdc`
+- **untested** - Found in: `testing-guidelines.mdc`
+- **unused** - Found in: `tailwind-css-best-practices.mdc`
+- **updates** - Found in: `accessibility-guidelines.mdc`, `performance-optimization.mdc`, `react-19-specific-features.mdc`, `vercel-ai-sdk-best-practices.mdc`
+- **uploads** - Found in: `error-handling-patterns.mdc`
+- **urgent** - Found in: `performance-optimization.mdc`, `react-19-specific-features.mdc`
+- **usage** - Found in: `README.md`, `performance-optimization.mdc`, `react-19-specific-features.mdc`
+- **use** - Found in: `.cursorrules`, `README.md`, `general-typescript-and-react-rules.mdc`, `next-js-15-async-request-api-rules.mdc`, `next-js-15-component-architecture-rules.mdc` and 2 more
+- **useActionState** - Found in: `.cursorrules`, `README.md`, `next-js-15-state-management-rules.mdc`, `react-19-specific-features.mdc`
+- **useChat** - Found in: `vercel-ai-sdk-best-practices.mdc`
+- **useCompletion** - Found in: `vercel-ai-sdk-best-practices.mdc`
+- **useDeferredValue** - Found in: `performance-optimization.mdc`, `react-19-specific-features.mdc`
+- **useEffect** - Found in: `react-19-specific-features.mdc`
+- **useFormState** - Found in: `.cursorrules`, `next-js-15-state-management-rules.mdc`
+- **useFormStatus** - Found in: `.cursorrules`, `README.md`, `next-js-15-state-management-rules.mdc`, `react-19-specific-features.mdc`
+- **useId** - Found in: `react-19-specific-features.mdc`
+- **useOptimistic** - Found in: `performance-optimization.mdc`, `react-19-specific-features.mdc`
+- **useSyncExternalStore** - Found in: `react-19-specific-features.mdc`
+- **useTransition** - Found in: `performance-optimization.mdc`
+- **user** - Found in: `README.md`, `error-handling-patterns.mdc`, `testing-guidelines.mdc`
+- **users** - Found in: `accessibility-guidelines.mdc`, `error-handling-patterns.mdc`
+- **using** - Found in: `README.md`, `accessibility-guidelines.mdc`, `tailwind-css-best-practices.mdc`, `vercel-ai-sdk-best-practices.mdc`
+- **utilities** - Found in: `tailwind-css-best-practices.mdc`
+- **utility** - Found in: `tailwind-css-best-practices.mdc`, `testing-guidelines.mdc`
+- **utilized** - Found in: `README.md`
+
+### V
+
+- **Vercel** - Found in: `.cursorrules`, `README.md`, `vercel-ai-sdk-best-practices.mdc`
+- **Verify** - Found in: `.cursorrules`
+- **Vitals** - Found in: `.cursorrules`, `next-js-15-component-architecture-rules.mdc`, `performance-optimization.mdc`
+- **VoiceOver** - Found in: `accessibility-guidelines.mdc`
+- **v0prompt** - Found in: `README.md`
+- **validation** - Found in: `.cursorrules`, `error-handling-patterns.mdc`, `general-typescript-and-react-rules.mdc`
+- **values** - Found in: `tailwind-css-best-practices.mdc`
+- **variables** - Found in: `vercel-ai-sdk-best-practices.mdc`
+- **variant** - Found in: `tailwind-css-best-practices.mdc`
+- **variants** - Found in: `tailwind-css-best-practices.mdc`
+- **verbose** - Found in: `error-handling-patterns.mdc`
+- **verbs** - Found in: `.cursorrules`, `general-typescript-and-react-rules.mdc`
+- **vercel** - Found in: `vercel-ai-sdk-best-practices.mdc`
+- **versions** - Found in: `.cursorrules`, `next-js-15-async-request-api-rules.mdc`
+- **viewport** - Found in: `testing-guidelines.mdc`
+- **visual** - Found in: `testing-guidelines.mdc`
+
+### W
+
+- **WCAG** - Found in: `accessibility-guidelines.mdc`
+- **Walkthroughs** - Found in: `README.md`
+- **Web** - Found in: `.cursorrules`, `README.md`, `next-js-15-component-architecture-rules.mdc`, `performance-optimization.mdc`
+- **WebSocket** - Found in: `error-handling-patterns.mdc`
+- **What** - Found in: `README.md`
+- **With** - Found in: `README.md`
+- **Workflow** - Found in: `README.md`
+- **Write** - Found in: `.cursorrules`, `general-typescript-and-react-rules.mdc`
+- **web** - Found in: `.cursorrules`, `README.md`
+- **when** - Found in: `accessibility-guidelines.mdc`, `error-handling-patterns.mdc`, `tailwind-css-best-practices.mdc`, `testing-guidelines.mdc`, `vercel-ai-sdk-best-practices.mdc`
+- **where** - Found in: `.cursorrules`, `next-js-15-component-architecture-rules.mdc`
+- **width** - Found in: `tailwind-css-best-practices.mdc`
+- **with** - Found in: `.cursorrules`, `README.md`, `accessibility-guidelines.mdc`, `directory-naming-conventions.mdc`, `error-handling-patterns.mdc` and 7 more
+- **within** - Found in: `next-js-15-async-request-api-rules.mdc`, `next-js-15-component-architecture-rules.mdc`, `tailwind-css-best-practices.mdc`
+- **without** - Found in: `react-19-specific-features.mdc`
+- **wizard** - Found in: `.cursorrules`, `directory-naming-conventions.mdc`
+- **workflow** - Found in: `accessibility-guidelines.mdc`
+- **workflows** - Found in: `README.md`
+- **works** - Found in: `accessibility-guidelines.mdc`
+- **wrapper** - Found in: `error-handling-patterns.mdc`
+
+### Y
+
+- **You** - Found in: `.cursorrules`, `README.md`
+- **Yourself** - Found in: `.cursorrules`, `general-typescript-and-react-rules.mdc`
+- **you** - Found in: `README.md`
+- **your** - Found in: `README.md`
+
+### Z
+
+- **zoom** - Found in: `accessibility-guidelines.mdc`
+
+
+---
+*Generated: 2025-11-15T12:57:09.594553*

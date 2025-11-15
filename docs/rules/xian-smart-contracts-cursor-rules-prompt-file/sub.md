@@ -1,0 +1,936 @@
+# Merged Keywords: rules/xian-smart-contracts-cursor-rules-prompt-file
+
+**Path**: `rules/xian-smart-contracts-cursor-rules-prompt-file/`
+
+This file contains all keywords extracted from files in this directory.
+
+**Total Unique Keywords**: 844
+
+## Keyword Index (A-Z)
+
+
+### A
+
+- **AI** - Found in: `README.md`
+- **ALL** - Found in: `.cursorrules`
+- **API** - Found in: `.cursorrules`
+- **APPROACH** - Found in: `.cursorrules`
+- **About** - Found in: `README.md`
+- **Access** - Found in: `.cursorrules`, `README.md`
+- **ActionPerformed** - Found in: `.cursorrules`
+- **After** - Found in: `.cursorrules`
+- **All** - Found in: `.cursorrules`
+- **Applications** - Found in: `README.md`
+- **Approval** - Found in: `.cursorrules`
+- **ApprovalEvent** - Found in: `.cursorrules`
+- **Architecture** - Found in: `README.md`
+- **Arguments** - Found in: `.cursorrules`
+- **Assert** - Found in: `.cursorrules`
+- **Assertions** - Found in: `.cursorrules`
+- **Attack** - Found in: `.cursorrules`
+- **Authorization** - Found in: `.cursorrules`
+- **Available** - Found in: `.cursorrules`
+- **about** - Found in: `README.md`
+- **accept** - Found in: `.cursorrules`
+- **access** - Found in: `.cursorrules`
+- **accessible** - Found in: `README.md`
+- **account** - Found in: `.cursorrules`
+- **accounts** - Found in: `.cursorrules`
+- **actions** - Found in: `.cursorrules`, `README.md`
+- **admin** - Found in: `.cursorrules`
+- **admin_function** - Found in: `.cursorrules`
+- **after** - Found in: `.cursorrules`
+- **again** - Found in: `.cursorrules`
+- **against** - Found in: `.cursorrules`
+- **alice** - Found in: `.cursorrules`
+- **all** - Found in: `.cursorrules`
+- **allowed** - Found in: `.cursorrules`
+- **already** - Found in: `.cursorrules`
+- **also** - Found in: `.cursorrules`
+- **amount** - Found in: `.cursorrules`
+- **and** - Found in: `.cursorrules`, `README.md`
+- **another** - Found in: `.cursorrules`
+- **any** - Found in: `.cursorrules`
+- **anything** - Found in: `.cursorrules`
+- **applications** - Found in: `README.md`
+- **appropriately** - Found in: `.cursorrules`
+- **are** - Found in: `.cursorrules`, `README.md`
+- **aren** - Found in: `.cursorrules`
+- **args** - Found in: `.cursorrules`
+- **arguments** - Found in: `.cursorrules`
+- **arithmetic** - Found in: `.cursorrules`
+- **around** - Found in: `.cursorrules`
+- **assert** - Found in: `.cursorrules`
+- **assertEqual** - Found in: `.cursorrules`
+- **assertIn** - Found in: `.cursorrules`
+- **assertRaises** - Found in: `.cursorrules`
+- **assertTrue** - Found in: `.cursorrules`
+- **atomically** - Found in: `.cursorrules`
+- **attack** - Found in: `.cursorrules`
+- **attacker** - Found in: `.cursorrules`
+- **attacks** - Found in: `.cursorrules`
+- **authorization** - Found in: `.cursorrules`
+- **authorized** - Found in: `.cursorrules`
+- **automatically** - Found in: `.cursorrules`
+- **autonomous** - Found in: `README.md`
+- **available** - Found in: `.cursorrules`
+
+### B
+
+- **BUT** - Found in: `.cursorrules`
+- **Balance** - Found in: `.cursorrules`
+- **Based** - Found in: `.cursorrules`
+- **Basic** - Found in: `.cursorrules`
+- **Be** - Found in: `README.md`
+- **Best** - Found in: `.cursorrules`
+- **Bitcoin** - Found in: `.cursorrules`
+- **Blockchain** - Found in: `.cursorrules`
+- **Bootstrap** - Found in: `.cursorrules`
+- **Boundary** - Found in: `.cursorrules`
+- **Build** - Found in: `README.md`
+- **Built** - Found in: `.cursorrules`
+- **Burn** - Found in: `.cursorrules`
+- **Bypass** - Found in: `.cursorrules`
+- **balance** - Found in: `.cursorrules`
+- **balances** - Found in: `.cursorrules`
+- **based** - Found in: `.cursorrules`, `README.md`
+- **before** - Found in: `.cursorrules`
+- **begin** - Found in: `.cursorrules`
+- **behavior** - Found in: `.cursorrules`
+- **best** - Found in: `README.md`
+- **between** - Found in: `.cursorrules`
+- **bit** - Found in: `.cursorrules`
+- **blacklisting** - Found in: `.cursorrules`
+- **block** - Found in: `.cursorrules`
+- **block_hash** - Found in: `.cursorrules`
+- **block_num** - Found in: `.cursorrules`
+- **blockchain** - Found in: `.cursorrules`, `README.md`
+- **bob** - Found in: `.cursorrules`
+- **both** - Found in: `.cursorrules`
+- **boundaries** - Found in: `.cursorrules`
+- **boundary** - Found in: `.cursorrules`
+- **bridge** - Found in: `.cursorrules`
+- **built** - Found in: `.cursorrules`
+- **bytes** - Found in: `.cursorrules`
+
+### C
+
+- **CORRECT** - Found in: `.cursorrules`
+- **Call** - Found in: `.cursorrules`
+- **Can** - Found in: `.cursorrules`, `README.md`
+- **Cannot** - Found in: `.cursorrules`
+- **Capturing** - Found in: `.cursorrules`
+- **Cases** - Found in: `.cursorrules`
+- **Chain** - Found in: `README.md`
+- **Changes** - Found in: `.cursorrules`
+- **Check** - Found in: `.cursorrules`
+- **Checks** - Found in: `.cursorrules`
+- **Clean** - Found in: `.cursorrules`
+- **Client** - Found in: `.cursorrules`
+- **Clone** - Found in: `README.md`
+- **Collectibles** - Found in: `README.md`
+- **Common** - Found in: `.cursorrules`
+- **Compare** - Found in: `.cursorrules`
+- **Comprehensive** - Found in: `README.md`
+- **Conditions** - Found in: `.cursorrules`
+- **Constructor** - Found in: `.cursorrules`
+- **Context** - Found in: `.cursorrules`
+- **Contract** - Found in: `.cursorrules`
+- **Contracting** - Found in: `README.md`
+- **ContractingClient** - Found in: `.cursorrules`
+- **Contracts** - Found in: `.cursorrules`, `README.md`
+- **Control** - Found in: `.cursorrules`
+- **Conventions** - Found in: `.cursorrules`
+- **Create** - Found in: `.cursorrules`, `README.md`
+- **Crypto** - Found in: `.cursorrules`
+- **Cursor** - Found in: `.cursorrules`, `README.md`
+- **call** - Found in: `.cursorrules`
+- **callable** - Found in: `.cursorrules`
+- **called** - Found in: `.cursorrules`
+- **caller** - Found in: `.cursorrules`
+- **calling** - Found in: `.cursorrules`
+- **calls** - Found in: `.cursorrules`
+- **can** - Found in: `.cursorrules`
+- **cannot** - Found in: `.cursorrules`
+- **capture** - Found in: `.cursorrules`
+- **cases** - Found in: `.cursorrules`
+- **chain** - Found in: `.cursorrules`, `README.md`
+- **chain_id** - Found in: `.cursorrules`
+- **change** - Found in: `.cursorrules`
+- **change_metadata** - Found in: `.cursorrules`
+- **changed** - Found in: `.cursorrules`
+- **changes** - Found in: `.cursorrules`, `README.md`
+- **characters** - Found in: `.cursorrules`
+- **check** - Found in: `.cursorrules`
+- **checking** - Found in: `.cursorrules`
+- **checks** - Found in: `.cursorrules`
+- **clarity** - Found in: `.cursorrules`
+- **class** - Found in: `.cursorrules`
+- **clear** - Found in: `.cursorrules`
+- **client** - Found in: `.cursorrules`
+- **code** - Found in: `.cursorrules`
+- **coding** - Found in: `README.md`
+- **collectible** - Found in: `README.md`
+- **com** - Found in: `README.md`
+- **commit** - Found in: `.cursorrules`
+- **common** - Found in: `.cursorrules`
+- **comparison** - Found in: `.cursorrules`
+- **complete** - Found in: `.cursorrules`
+- **complex** - Found in: `.cursorrules`
+- **con_** - Found in: `.cursorrules`
+- **con_my_token** - Found in: `.cursorrules`
+- **condition** - Found in: `.cursorrules`
+- **conditional** - Found in: `.cursorrules`
+- **conditions** - Found in: `.cursorrules`
+- **consistency** - Found in: `.cursorrules`
+- **consistent** - Found in: `.cursorrules`
+- **constant** - Found in: `.cursorrules`
+- **construct** - Found in: `.cursorrules`
+- **constructor_args** - Found in: `.cursorrules`
+- **contain** - Found in: `.cursorrules`
+- **contract** - Found in: `.cursorrules`, `README.md`
+- **contract_name** - Found in: `.cursorrules`
+- **contracting** - Found in: `.cursorrules`, `README.md`
+- **contracts** - Found in: `.cursorrules`, `README.md`
+- **conventions** - Found in: `.cursorrules`
+- **correct** - Found in: `.cursorrules`
+- **correctly** - Found in: `.cursorrules`
+- **created** - Found in: `.cursorrules`
+- **creation** - Found in: `.cursorrules`
+- **crypto** - Found in: `.cursorrules`
+- **cryptographic** - Found in: `.cursorrules`, `README.md`
+- **ctx** - Found in: `.cursorrules`
+- **currency** - Found in: `.cursorrules`
+- **current** - Found in: `.cursorrules`
+- **current_time** - Found in: `.cursorrules`
+- **cursorrules** - Found in: `.cursorrules`, `README.md`
+
+### D
+
+- **DAOs** - Found in: `README.md`
+- **DO** - Found in: `.cursorrules`
+- **Datetime** - Found in: `.cursorrules`
+- **DeFi** - Found in: `README.md`
+- **Default** - Found in: `.cursorrules`
+- **Define** - Found in: `.cursorrules`
+- **Defining** - Found in: `.cursorrules`
+- **Delimiters** - Found in: `.cursorrules`
+- **Deploy** - Found in: `README.md`
+- **Develop** - Found in: `README.md`
+- **Development** - Found in: `.cursorrules`
+- **Digital** - Found in: `README.md`
+- **Documentation** - Found in: `README.md`
+- **Does** - Found in: `.cursorrules`
+- **Driven** - Found in: `README.md`
+- **Dynamic** - Found in: `.cursorrules`
+- **data** - Found in: `.cursorrules`
+- **data_indexed** - Found in: `.cursorrules`
+- **dates** - Found in: `.cursorrules`
+- **datetime** - Found in: `.cursorrules`
+- **day** - Found in: `.cursorrules`
+- **deadline** - Found in: `.cursorrules`
+- **deadlines** - Found in: `.cursorrules`
+- **decentralized** - Found in: `README.md`
+- **decimal** - Found in: `.cursorrules`
+- **decorator** - Found in: `.cursorrules`
+- **decorators** - Found in: `.cursorrules`
+- **decreased** - Found in: `.cursorrules`
+- **def** - Found in: `.cursorrules`
+- **default** - Found in: `.cursorrules`
+- **default_value** - Found in: `.cursorrules`
+- **define** - Found in: `.cursorrules`
+- **defined** - Found in: `.cursorrules`
+- **defines** - Found in: `.cursorrules`
+- **dependent** - Found in: `.cursorrules`
+- **deployed** - Found in: `.cursorrules`
+- **deployer** - Found in: `.cursorrules`
+- **deployer_vk** - Found in: `.cursorrules`
+- **descriptive** - Found in: `.cursorrules`
+- **destroyed** - Found in: `.cursorrules`
+- **determined** - Found in: `.cursorrules`
+- **developers** - Found in: `README.md`
+- **developing** - Found in: `README.md`
+- **development** - Found in: `README.md`
+- **dictionary** - Found in: `.cursorrules`
+- **different** - Found in: `.cursorrules`
+- **digital** - Found in: `.cursorrules`, `README.md`
+- **direct** - Found in: `README.md`
+- **directly** - Found in: `.cursorrules`
+- **divide** - Found in: `.cursorrules`
+- **docs** - Found in: `README.md`
+- **done** - Found in: `.cursorrules`
+- **dynamic** - Found in: `.cursorrules`
+
+### E
+
+- **Each** - Found in: `.cursorrules`
+- **Ed25519** - Found in: `.cursorrules`
+- **Edge** - Found in: `.cursorrules`
+- **Emit** - Found in: `.cursorrules`
+- **Emitting** - Found in: `.cursorrules`
+- **Employs** - Found in: `.cursorrules`
+- **Enforce** - Found in: `.cursorrules`
+- **Ensure** - Found in: `.cursorrules`
+- **Environment** - Found in: `.cursorrules`
+- **Error** - Found in: `.cursorrules`
+- **Event** - Found in: `.cursorrules`, `README.md`
+- **Events** - Found in: `.cursorrules`
+- **Example** - Found in: `.cursorrules`
+- **Except** - Found in: `.cursorrules`
+- **Exception** - Found in: `.cursorrules`
+- **Exploits** - Found in: `.cursorrules`
+- **each** - Found in: `.cursorrules`
+- **ease** - Found in: `README.md`
+- **economies** - Found in: `README.md`
+- **edge** - Found in: `.cursorrules`
+- **effects** - Found in: `.cursorrules`
+- **else** - Found in: `.cursorrules`
+- **emissions** - Found in: `.cursorrules`
+- **emitted** - Found in: `.cursorrules`
+- **empty** - Found in: `.cursorrules`
+- **enables** - Found in: `README.md`
+- **encode** - Found in: `.cursorrules`
+- **end** - Found in: `.cursorrules`
+- **enforce** - Found in: `.cursorrules`
+- **enforce_interface** - Found in: `.cursorrules`
+- **ensure** - Found in: `.cursorrules`
+- **ensures** - Found in: `.cursorrules`
+- **ensuring** - Found in: `README.md`
+- **entry** - Found in: `.cursorrules`
+- **env** - Found in: `.cursorrules`
+- **environment** - Found in: `.cursorrules`, `README.md`
+- **error** - Found in: `.cursorrules`
+- **event** - Found in: `.cursorrules`, `README.md`
+- **events** - Found in: `.cursorrules`, `README.md`
+- **exactly** - Found in: `.cursorrules`
+- **example** - Found in: `.cursorrules`
+- **except** - Found in: `.cursorrules`
+- **exchanges** - Found in: `README.md`
+- **execute** - Found in: `.cursorrules`
+- **executed** - Found in: `.cursorrules`
+- **executing** - Found in: `.cursorrules`
+- **execution** - Found in: `.cursorrules`
+- **expected** - Found in: `.cursorrules`
+- **expire** - Found in: `.cursorrules`
+- **export** - Found in: `.cursorrules`
+- **exported** - Found in: `.cursorrules`
+- **external** - Found in: `.cursorrules`
+- **extremely** - Found in: `.cursorrules`
+
+### F
+
+- **Features** - Found in: `README.md`
+- **File** - Found in: `README.md`
+- **Flush** - Found in: `.cursorrules`
+- **Follow** - Found in: `.cursorrules`
+- **For** - Found in: `.cursorrules`, `README.md`
+- **Foreign** - Found in: `.cursorrules`
+- **ForeignHash** - Found in: `.cursorrules`
+- **ForeignVariable** - Found in: `.cursorrules`
+- **Framework** - Found in: `README.md`
+- **Front** - Found in: `.cursorrules`
+- **Func** - Found in: `.cursorrules`
+- **Function** - Found in: `.cursorrules`
+- **Functions** - Found in: `.cursorrules`
+- **fail** - Found in: `.cursorrules`
+- **familiar** - Found in: `README.md`
+- **farming** - Found in: `README.md`
+- **field** - Found in: `.cursorrules`
+- **file** - Found in: `README.md`
+- **final** - Found in: `.cursorrules`
+- **finance** - Found in: `README.md`
+- **first** - Found in: `.cursorrules`, `README.md`
+- **float** - Found in: `.cursorrules`
+- **flush** - Found in: `.cursorrules`
+- **follow** - Found in: `.cursorrules`
+- **followed** - Found in: `README.md`
+- **for** - Found in: `.cursorrules`, `README.md`
+- **foreign_contract** - Found in: `.cursorrules`
+- **foreign_name** - Found in: `.cursorrules`
+- **foundation** - Found in: `.cursorrules`
+- **foundation_owner** - Found in: `.cursorrules`
+- **framework** - Found in: `.cursorrules`, `README.md`
+- **from** - Found in: `.cursorrules`
+- **frontrunning** - Found in: `.cursorrules`
+- **function** - Found in: `.cursorrules`
+- **function_name** - Found in: `.cursorrules`
+- **functionality** - Found in: `.cursorrules`
+- **functions** - Found in: `.cursorrules`, `README.md`
+
+### G
+
+- **GIVEN** - Found in: `.cursorrules`
+- **Gaming** - Found in: `README.md`
+- **Generate** - Found in: `.cursorrules`
+- **Get** - Found in: `.cursorrules`
+- **Getting** - Found in: `README.md`
+- **GitHub** - Found in: `README.md`
+- **Given** - Found in: `.cursorrules`
+- **Group** - Found in: `.cursorrules`
+- **game** - Found in: `README.md`
+- **games** - Found in: `README.md`
+- **get** - Found in: `.cursorrules`
+- **get_contract** - Found in: `.cursorrules`
+- **get_value** - Found in: `.cursorrules`
+- **getattr** - Found in: `.cursorrules`
+- **github** - Found in: `README.md`
+- **given** - Found in: `.cursorrules`
+- **globally** - Found in: `.cursorrules`
+- **granted** - Found in: `.cursorrules`
+- **guards** - Found in: `.cursorrules`
+- **guidance** - Found in: `README.md`
+
+### H
+
+- **Handling** - Found in: `.cursorrules`
+- **Hash** - Found in: `.cursorrules`
+- **Hashes** - Found in: `README.md`
+- **Hashlib** - Found in: `.cursorrules`
+- **Helps** - Found in: `.cursorrules`
+- **handling** - Found in: `.cursorrules`, `README.md`
+- **has** - Found in: `.cursorrules`
+- **hash** - Found in: `.cursorrules`
+- **hash_result** - Found in: `.cursorrules`
+- **hashing** - Found in: `README.md`
+- **hashlib** - Found in: `.cursorrules`
+- **hello** - Found in: `.cursorrules`
+- **hex** - Found in: `.cursorrules`
+- **hexadecimal** - Found in: `.cursorrules`
+- **hood** - Found in: `.cursorrules`
+- **hour** - Found in: `.cursorrules`
+- **https** - Found in: `README.md`
+
+### I
+
+- **ID** - Found in: `.cursorrules`
+- **IMPORT** - Found in: `.cursorrules`
+- **Identity** - Found in: `README.md`
+- **If** - Found in: `.cursorrules`
+- **Illegal** - Found in: `.cursorrules`
+- **Implement** - Found in: `.cursorrules`
+- **Importing** - Found in: `.cursorrules`
+- **Imports** - Found in: `.cursorrules`
+- **In** - Found in: `.cursorrules`
+- **Include** - Found in: `.cursorrules`
+- **Information** - Found in: `.cursorrules`
+- **Initial** - Found in: `.cursorrules`
+- **Initialize** - Found in: `.cursorrules`
+- **Install** - Found in: `README.md`
+- **Integer** - Found in: `.cursorrules`
+- **Interaction** - Found in: `.cursorrules`
+- **Introduction** - Found in: `README.md`
+- **It** - Found in: `.cursorrules`
+- **identify** - Found in: `.cursorrules`
+- **identity** - Found in: `.cursorrules`, `README.md`
+- **idx** - Found in: `.cursorrules`
+- **illegal** - Found in: `.cursorrules`
+- **import** - Found in: `.cursorrules`
+- **import_module** - Found in: `.cursorrules`
+- **important** - Found in: `.cursorrules`
+- **importing** - Found in: `.cursorrules`
+- **importlib** - Found in: `.cursorrules`
+- **imports** - Found in: `.cursorrules`
+- **including** - Found in: `README.md`
+- **increment** - Found in: `.cursorrules`
+- **indexed** - Found in: `.cursorrules`
+- **information** - Found in: `README.md`
+- **inherits** - Found in: `.cursorrules`
+- **initial** - Found in: `.cursorrules`
+- **initialization** - Found in: `.cursorrules`
+- **initiated** - Found in: `.cursorrules`
+- **inputs** - Found in: `.cursorrules`
+- **ins** - Found in: `.cursorrules`
+- **install** - Found in: `README.md`
+- **instance** - Found in: `.cursorrules`
+- **instead** - Found in: `.cursorrules`
+- **int** - Found in: `.cursorrules`
+- **integers** - Found in: `.cursorrules`
+- **interact_with_token** - Found in: `.cursorrules`
+- **interface** - Found in: `.cursorrules`
+- **internally** - Found in: `.cursorrules`
+- **invalid** - Found in: `.cursorrules`
+- **is** - Found in: `.cursorrules`
+- **is_valid** - Found in: `.cursorrules`
+- **isolate** - Found in: `.cursorrules`
+- **isolation** - Found in: `.cursorrules`
+- **itself** - Found in: `.cursorrules`
+
+### K
+
+- **Key** - Found in: `README.md`
+- **key** - Found in: `.cursorrules`
+- **key1** - Found in: `.cursorrules`
+- **key2** - Found in: `.cursorrules`
+- **keys** - Found in: `.cursorrules`
+
+### L
+
+- **Lamden** - Found in: `.cursorrules`
+- **Learn** - Found in: `README.md`
+- **Library** - Found in: `README.md`
+- **Load** - Found in: `.cursorrules`
+- **LogEvent** - Found in: `.cursorrules`
+- **languages** - Found in: `README.md`
+- **large** - Found in: `.cursorrules`
+- **len** - Found in: `.cursorrules`
+- **lending** - Found in: `README.md`
+- **letters** - Found in: `.cursorrules`
+- **level** - Found in: `.cursorrules`
+- **libraries** - Found in: `.cursorrules`
+- **library** - Found in: `.cursorrules`
+- **like** - Found in: `.cursorrules`
+- **logic** - Found in: `.cursorrules`
+- **lowercase** - Found in: `.cursorrules`
+
+### M
+
+- **Main** - Found in: `.cursorrules`
+- **Management** - Found in: `.cursorrules`, `README.md`
+- **Mint** - Found in: `.cursorrules`
+- **Modules** - Found in: `.cursorrules`
+- **More** - Found in: `README.md`
+- **making** - Found in: `README.md`
+- **malformed** - Found in: `.cursorrules`
+- **management** - Found in: `README.md`
+- **marketplaces** - Found in: `README.md`
+- **match** - Found in: `.cursorrules`
+- **max** - Found in: `.cursorrules`
+- **may** - Found in: `.cursorrules`
+- **md** - Found in: `README.md`
+- **mechanisms** - Found in: `.cursorrules`, `README.md`
+- **mention** - Found in: `.cursorrules`
+- **message** - Found in: `.cursorrules`
+- **messages** - Found in: `.cursorrules`
+- **metadata** - Found in: `.cursorrules`
+- **method** - Found in: `.cursorrules`
+- **methods** - Found in: `.cursorrules`
+- **millions** - Found in: `README.md`
+- **min** - Found in: `.cursorrules`
+- **modern** - Found in: `README.md`
+- **modified** - Found in: `.cursorrules`
+- **modify** - Found in: `.cursorrules`
+- **modules** - Found in: `.cursorrules`
+- **month** - Found in: `.cursorrules`
+- **more** - Found in: `README.md`
+- **moves** - Found in: `.cursorrules`
+- **msg** - Found in: `.cursorrules`
+- **must** - Found in: `.cursorrules`
+- **my_contract** - Found in: `.cursorrules`
+- **my_hash** - Found in: `.cursorrules`
+- **my_var** - Found in: `.cursorrules`
+
+### N
+
+- **NEVER** - Found in: `.cursorrules`
+- **NEW** - Found in: `.cursorrules`
+- **NFT** - Found in: `README.md`
+- **NFTs** - Found in: `README.md`
+- **NOT** - Found in: `.cursorrules`
+- **Naming** - Found in: `.cursorrules`
+- **Native** - Found in: `README.md`
+- **Network** - Found in: `README.md`
+- **Never** - Found in: `.cursorrules`
+- **No** - Found in: `.cursorrules`
+- **name** - Found in: `.cursorrules`
+- **names** - Found in: `.cursorrules`
+- **naming** - Found in: `.cursorrules`
+- **native** - Found in: `.cursorrules`, `README.md`
+- **needs** - Found in: `.cursorrules`
+- **negative** - Found in: `.cursorrules`
+- **nested** - Found in: `.cursorrules`
+- **network** - Found in: `README.md`
+- **new_owner** - Found in: `.cursorrules`
+- **non** - Found in: `.cursorrules`
+- **nonce** - Found in: `.cursorrules`
+- **not** - Found in: `.cursorrules`
+- **now** - Found in: `.cursorrules`
+- **number** - Found in: `.cursorrules`
+- **numbers** - Found in: `.cursorrules`
+
+### O
+
+- **OR** - Found in: `.cursorrules`
+- **Official** - Found in: `README.md`
+- **Only** - Found in: `.cursorrules`
+- **Optional** - Found in: `.cursorrules`
+- **Organization** - Found in: `.cursorrules`
+- **Other** - Found in: `.cursorrules`
+- **Overflow** - Found in: `.cursorrules`
+- **Owner** - Found in: `.cursorrules`
+- **object** - Found in: `.cursorrules`
+- **on** - Found in: `.cursorrules`
+- **once** - Found in: `.cursorrules`
+- **one** - Found in: `.cursorrules`
+- **only** - Found in: `.cursorrules`
+- **open** - Found in: `.cursorrules`
+- **operation** - Found in: `.cursorrules`
+- **operations** - Found in: `.cursorrules`
+- **operator** - Found in: `.cursorrules`
+- **operators** - Found in: `.cursorrules`
+- **optional** - Found in: `.cursorrules`
+- **ordering** - Found in: `.cursorrules`
+- **org** - Found in: `README.md`
+- **organizations** - Found in: `README.md`
+- **original** - Found in: `.cursorrules`
+- **other** - Found in: `.cursorrules`, `README.md`
+- **otherwise** - Found in: `.cursorrules`
+- **owner** - Found in: `.cursorrules`
+
+### P
+
+- **Pass** - Found in: `.cursorrules`
+- **Perform** - Found in: `.cursorrules`
+- **Practices** - Found in: `.cursorrules`
+- **Prohibited** - Found in: `.cursorrules`
+- **Protection** - Found in: `.cursorrules`
+- **Provides** - Found in: `.cursorrules`
+- **PyNaCl** - Found in: `.cursorrules`
+- **Python** - Found in: `.cursorrules`, `README.md`
+- **param** - Found in: `.cursorrules`
+- **param1** - Found in: `.cursorrules`
+- **parameter** - Found in: `.cursorrules`
+- **parameters** - Found in: `.cursorrules`
+- **params** - Found in: `.cursorrules`
+- **pass** - Found in: `.cursorrules`
+- **path** - Found in: `.cursorrules`
+- **paths** - Found in: `.cursorrules`
+- **pattern** - Found in: `.cursorrules`
+- **patterns** - Found in: `README.md`
+- **perform** - Found in: `.cursorrules`
+- **permission** - Found in: `.cursorrules`
+- **permissions** - Found in: `.cursorrules`
+- **permit** - Found in: `.cursorrules`
+- **permits** - Found in: `.cursorrules`
+- **person** - Found in: `.cursorrules`
+- **pip** - Found in: `README.md`
+- **platform** - Found in: `README.md`
+- **platforms** - Found in: `README.md`
+- **point** - Found in: `.cursorrules`
+- **positive** - Found in: `.cursorrules`
+- **possible** - Found in: `.cursorrules`
+- **potential** - Found in: `.cursorrules`
+- **powerful** - Found in: `README.md`
+- **practices** - Found in: `README.md`
+- **preferred** - Found in: `.cursorrules`
+- **prefix** - Found in: `.cursorrules`
+- **prevent** - Found in: `.cursorrules`
+- **prevents** - Found in: `.cursorrules`
+- **private** - Found in: `.cursorrules`
+- **privileged** - Found in: `.cursorrules`
+- **proper** - Found in: `.cursorrules`
+- **properly** - Found in: `.cursorrules`
+- **protections** - Found in: `.cursorrules`
+- **protocols** - Found in: `README.md`
+- **provided** - Found in: `.cursorrules`, `README.md`
+- **provides** - Found in: `.cursorrules`, `README.md`
+- **public** - Found in: `.cursorrules`
+- **public_key** - Found in: `.cursorrules`
+- **pure** - Found in: `README.md`
+- **python** - Found in: `.cursorrules`
+
+### Q
+
+- **querying** - Found in: `.cursorrules`
+
+### R
+
+- **README** - Found in: `README.md`
+- **RNG** - Found in: `.cursorrules`
+- **Random** - Found in: `.cursorrules`
+- **Reentrancy** - Found in: `.cursorrules`
+- **Remains** - Found in: `.cursorrules`
+- **Replay** - Found in: `.cursorrules`
+- **Repository** - Found in: `README.md`
+- **Return** - Found in: `.cursorrules`
+- **Returns** - Found in: `.cursorrules`
+- **Rich** - Found in: `README.md`
+- **Rules** - Found in: `.cursorrules`, `README.md`
+- **Running** - Found in: `.cursorrules`
+- **randint** - Found in: `.cursorrules`
+- **random** - Found in: `.cursorrules`
+- **randomness** - Found in: `.cursorrules`
+- **read** - Found in: `.cursorrules`
+- **reasons** - Found in: `.cursorrules`
+- **receiver** - Found in: `.cursorrules`
+- **recipient** - Found in: `.cursorrules`
+- **refer** - Found in: `.cursorrules`
+- **regular_user** - Found in: `.cursorrules`
+- **replay** - Found in: `.cursorrules`
+- **require** - Found in: `.cursorrules`, `README.md`
+- **restricted** - Found in: `.cursorrules`
+- **result** - Found in: `.cursorrules`
+- **results** - Found in: `.cursorrules`
+- **retrieve** - Found in: `.cursorrules`
+- **return** - Found in: `.cursorrules`
+- **return_full_output** - Found in: `.cursorrules`
+- **reused** - Found in: `.cursorrules`
+- **reveal** - Found in: `.cursorrules`
+- **runtime** - Found in: `.cursorrules`
+
+### S
+
+- **SHA2** - Found in: `.cursorrules`
+- **SHA256** - Found in: `.cursorrules`
+- **SHA3** - Found in: `.cursorrules`
+- **Security** - Found in: `.cursorrules`
+- **Seed** - Found in: `.cursorrules`
+- **Set** - Found in: `.cursorrules`, `README.md`
+- **Setting** - Found in: `.cursorrules`
+- **Signature** - Found in: `.cursorrules`
+- **Signer** - Found in: `.cursorrules`
+- **Simple** - Found in: `README.md`
+- **Smart** - Found in: `.cursorrules`, `README.md`
+- **Solutions** - Found in: `README.md`
+- **Specify** - Found in: `.cursorrules`
+- **Specifying** - Found in: `.cursorrules`
+- **Standard** - Found in: `README.md`
+- **Started** - Found in: `README.md`
+- **State** - Found in: `.cursorrules`, `README.md`
+- **StateChange** - Found in: `.cursorrules`
+- **Static** - Found in: `.cursorrules`
+- **Store** - Found in: `.cursorrules`
+- **Structure** - Found in: `.cursorrules`
+- **Summary** - Found in: `.cursorrules`
+- **Supply** - Found in: `README.md`
+- **Supports** - Found in: `.cursorrules`
+- **same** - Found in: `.cursorrules`
+- **scenario** - Found in: `.cursorrules`
+- **schema** - Found in: `.cursorrules`
+- **scheme** - Found in: `.cursorrules`
+- **security** - Found in: `.cursorrules`
+- **seed** - Found in: `.cursorrules`
+- **self** - Found in: `.cursorrules`, `README.md`
+- **sender** - Found in: `.cursorrules`
+- **sent** - Found in: `.cursorrules`
+- **set** - Found in: `.cursorrules`
+- **setUp** - Found in: `.cursorrules`
+- **set_value** - Found in: `.cursorrules`
+- **setting** - Found in: `.cursorrules`
+- **setup** - Found in: `.cursorrules`
+- **sha256** - Found in: `.cursorrules`
+- **sha256_result** - Found in: `.cursorrules`
+- **sha3** - Found in: `.cursorrules`
+- **should** - Found in: `.cursorrules`
+- **side** - Found in: `.cursorrules`
+- **sign_msg** - Found in: `.cursorrules`
+- **signature** - Found in: `.cursorrules`
+- **signatures** - Found in: `.cursorrules`
+- **signed** - Found in: `.cursorrules`
+- **signer** - Found in: `.cursorrules`
+- **signers** - Found in: `.cursorrules`
+- **significant** - Found in: `.cursorrules`
+- **simplified** - Found in: `.cursorrules`
+- **singular** - Found in: `.cursorrules`
+- **smart** - Found in: `README.md`
+- **solutions** - Found in: `README.md`
+- **some_arg** - Found in: `.cursorrules`
+- **some_contract** - Found in: `.cursorrules`
+- **some_fn** - Found in: `.cursorrules`
+- **some_function** - Found in: `.cursorrules`
+- **some_signer** - Found in: `.cursorrules`
+- **some_value** - Found in: `.cursorrules`
+- **source** - Found in: `.cursorrules`
+- **sovereign** - Found in: `README.md`
+- **specialized** - Found in: `README.md`
+- **specified** - Found in: `.cursorrules`
+- **spender** - Found in: `.cursorrules`
+- **spending** - Found in: `.cursorrules`
+- **standard** - Found in: `.cursorrules`
+- **start** - Found in: `.cursorrules`, `README.md`
+- **state** - Found in: `.cursorrules`, `README.md`
+- **statements** - Found in: `.cursorrules`
+- **stdlib** - Found in: `.cursorrules`
+- **store** - Found in: `.cursorrules`
+- **str** - Found in: `.cursorrules`
+- **string** - Found in: `.cursorrules`
+- **strings** - Found in: `.cursorrules`
+- **structure** - Found in: `README.md`
+- **structured** - Found in: `.cursorrules`
+- **submission** - Found in: `.cursorrules`
+- **submission_block_hash** - Found in: `.cursorrules`
+- **submission_block_num** - Found in: `.cursorrules`
+- **submission_time** - Found in: `.cursorrules`
+- **submit** - Found in: `.cursorrules`
+- **succeed** - Found in: `.cursorrules`
+- **supply** - Found in: `README.md`
+- **supports** - Found in: `README.md`
+- **syntax** - Found in: `.cursorrules`
+- **system** - Found in: `.cursorrules`
+- **systems** - Found in: `README.md`
+
+### T
+
+- **TAU** - Found in: `.cursorrules`
+- **TEST** - Found in: `.cursorrules`
+- **THE** - Found in: `.cursorrules`
+- **THEN** - Found in: `.cursorrules`
+- **Telegram** - Found in: `README.md`
+- **Test** - Found in: `.cursorrules`, `README.md`
+- **TestCase** - Found in: `.cursorrules`
+- **TestMyContract** - Found in: `.cursorrules`
+- **Testing** - Found in: `.cursorrules`, `README.md`
+- **Tests** - Found in: `.cursorrules`
+- **The** - Found in: `.cursorrules`
+- **Then** - Found in: `.cursorrules`
+- **This** - Found in: `.cursorrules`, `README.md`
+- **Time** - Found in: `.cursorrules`
+- **To** - Found in: `README.md`
+- **Transfer** - Found in: `.cursorrules`
+- **TransferEvent** - Found in: `.cursorrules`
+- **True** - Found in: `.cursorrules`
+- **Try** - Found in: `.cursorrules`
+- **Trying** - Found in: `.cursorrules`
+- **Types** - Found in: `.cursorrules`
+- **tampered** - Found in: `.cursorrules`
+- **tearDown** - Found in: `.cursorrules`
+- **templates** - Found in: `README.md`
+- **test** - Found in: `.cursorrules`
+- **test_authorization_checks** - Found in: `.cursorrules`
+- **test_change_metadata_unauthorized** - Found in: `.cursorrules`
+- **test_edge_cases** - Found in: `.cursorrules`
+- **test_event_emission** - Found in: `.cursorrules`
+- **test_front_running_protection** - Found in: `.cursorrules`
+- **test_integer_boundaries** - Found in: `.cursorrules`
+- **test_no_reentrancy_vulnerability** - Found in: `.cursorrules`
+- **test_permit_double_spending** - Found in: `.cursorrules`
+- **test_signature_validation** - Found in: `.cursorrules`
+- **test_time_sensitive_function** - Found in: `.cursorrules`
+- **test_transfer_balances** - Found in: `.cursorrules`
+- **test_transfer_success** - Found in: `.cursorrules`
+- **testing** - Found in: `.cursorrules`, `README.md`
+- **tests** - Found in: `.cursorrules`
+- **text_hash** - Found in: `.cursorrules`
+- **than** - Found in: `.cursorrules`
+- **that** - Found in: `.cursorrules`, `README.md`
+- **the** - Found in: `.cursorrules`, `README.md`
+- **their** - Found in: `.cursorrules`
+- **these** - Found in: `.cursorrules`
+- **they** - Found in: `.cursorrules`
+- **this** - Found in: `.cursorrules`
+- **thoroughly** - Found in: `.cursorrules`
+- **through** - Found in: `.cursorrules`
+- **throughout** - Found in: `.cursorrules`
+- **time** - Found in: `.cursorrules`
+- **time_sensitive_operation** - Found in: `.cursorrules`
+- **timestamps** - Found in: `.cursorrules`
+- **to** - Found in: `.cursorrules`
+- **token** - Found in: `.cursorrules`, `README.md`
+- **token_balances** - Found in: `.cursorrules`
+- **token_contract** - Found in: `.cursorrules`
+- **tokens** - Found in: `.cursorrules`
+- **top** - Found in: `.cursorrules`
+- **track** - Found in: `README.md`
+- **tracking** - Found in: `README.md`
+- **transaction** - Found in: `.cursorrules`
+- **transactions** - Found in: `.cursorrules`
+- **transfer** - Found in: `.cursorrules`
+- **transferable** - Found in: `.cursorrules`
+- **transfers** - Found in: `.cursorrules`
+- **transparent** - Found in: `README.md`
+- **transpilation** - Found in: `.cursorrules`, `README.md`
+- **treasury** - Found in: `README.md`
+- **trigger** - Found in: `README.md`
+- **try** - Found in: `.cursorrules`
+- **trying** - Found in: `.cursorrules`
+- **tuple** - Found in: `.cursorrules`
+- **type** - Found in: `.cursorrules`
+- **types** - Found in: `.cursorrules`
+
+### U
+
+- **USE** - Found in: `.cursorrules`
+- **Underflow** - Found in: `.cursorrules`
+- **Unlike** - Found in: `README.md`
+- **Up** - Found in: `.cursorrules`
+- **Use** - Found in: `.cursorrules`, `README.md`
+- **Used** - Found in: `.cursorrules`, `README.md`
+- **Useful** - Found in: `.cursorrules`
+- **under** - Found in: `.cursorrules`
+- **underscores** - Found in: `.cursorrules`
+- **unexpected** - Found in: `.cursorrules`
+- **unittest** - Found in: `.cursorrules`, `README.md`
+- **updated** - Found in: `.cursorrules`
+- **updates** - Found in: `.cursorrules`
+- **updating** - Found in: `.cursorrules`
+- **usage** - Found in: `.cursorrules`
+- **use** - Found in: `.cursorrules`
+- **used** - Found in: `.cursorrules`
+- **useful** - Found in: `.cursorrules`
+- **user** - Found in: `.cursorrules`
+- **users** - Found in: `.cursorrules`
+- **using** - Found in: `.cursorrules`, `README.md`
+- **utilities** - Found in: `README.md`
+
+### V
+
+- **Validation** - Found in: `.cursorrules`
+- **Var** - Found in: `.cursorrules`
+- **Variable** - Found in: `.cursorrules`
+- **Variables** - Found in: `.cursorrules`, `README.md`
+- **Verify** - Found in: `.cursorrules`
+- **Verifying** - Found in: `.cursorrules`
+- **Vulnerabilities** - Found in: `.cursorrules`
+- **valid** - Found in: `.cursorrules`
+- **validation** - Found in: `.cursorrules`
+- **value** - Found in: `.cursorrules`
+- **values** - Found in: `.cursorrules`
+- **variable** - Found in: `.cursorrules`
+- **variables** - Found in: `.cursorrules`
+- **verification** - Found in: `.cursorrules`
+- **verify** - Found in: `.cursorrules`
+- **verify_signature** - Found in: `.cursorrules`
+- **version** - Found in: `.cursorrules`
+- **via** - Found in: `.cursorrules`
+- **voting** - Found in: `README.md`
+- **vulnerabilities** - Found in: `.cursorrules`
+
+### W
+
+- **WHEN** - Found in: `.cursorrules`
+- **WITHIN** - Found in: `.cursorrules`
+- **What** - Found in: `README.md`
+- **When** - Found in: `.cursorrules`
+- **Write** - Found in: `README.md`
+- **wallet** - Found in: `.cursorrules`
+- **was** - Found in: `.cursorrules`
+- **way** - Found in: `.cursorrules`
+- **what** - Found in: `.cursorrules`
+- **when** - Found in: `.cursorrules`, `README.md`
+- **who** - Found in: `.cursorrules`
+- **will** - Found in: `.cursorrules`
+- **with** - Found in: `.cursorrules`, `README.md`
+- **within** - Found in: `.cursorrules`
+- **without** - Found in: `.cursorrules`, `README.md`
+- **work** - Found in: `.cursorrules`
+- **works** - Found in: `.cursorrules`
+- **world** - Found in: `.cursorrules`
+- **worldwide** - Found in: `README.md`
+- **write** - Found in: `README.md`
+- **written** - Found in: `.cursorrules`
+
+### X
+
+- **XIAN** - Found in: `.cursorrules`
+- **Xian** - Found in: `.cursorrules`, `README.md`
+- **xian** - Found in: `README.md`
+- **xian_network** - Found in: `README.md`
+
+### Y
+
+- **You** - Found in: `.cursorrules`
+- **year** - Found in: `.cursorrules`
+- **yet** - Found in: `README.md`
+- **yield** - Found in: `README.md`
+- **your** - Found in: `.cursorrules`, `README.md`
+
+### Z
+
+- **zero** - Found in: `.cursorrules`
+
+### _
+
+- **_private_var** - Found in: `.cursorrules`
+
+
+---
+*Generated: 2025-11-15T12:57:10.406336*

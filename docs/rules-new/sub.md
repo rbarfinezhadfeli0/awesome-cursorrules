@@ -1,0 +1,1627 @@
+# Merged Keywords: rules-new
+
+**Path**: `rules-new/`
+
+This file contains all keywords extracted from files in this directory.
+
+**Total Unique Keywords**: 1782
+
+## Keyword Index (A-Z)
+
+
+### A
+
+- **ABI** - Found in: `rust.mdc`
+- **ALL_CAPS** - Found in: `cpp.mdc`
+- **ALWAYS** - Found in: `beefreeSDK.mdc`
+- **ANCHOR_WALLET** - Found in: `rust.mdc`
+- **API** - Found in: `beefreeSDK.mdc`, `cpp.mdc`, `fastapi.mdc`, `gitflow.mdc`, `medusa.mdc` and 4 more
+- **APIs** - Found in: `clean-code.mdc`, `fastapi.mdc`, `node-express.mdc`, `python.mdc`
+- **ARIA** - Found in: `react.mdc`
+- **Accessibility** - Found in: `react.mdc`
+- **AccountInfo** - Found in: `rust.mdc`
+- **Accounts** - Found in: `rust.mdc`
+- **Acquisition** - Found in: `cpp.mdc`
+- **Act** - Found in: `cpp.mdc`
+- **Actions** - Found in: `rust.mdc`
+- **Add** - Found in: `cpp.mdc`, `nativescript.mdc`, `rust.mdc`
+- **Adding** - Found in: `gitflow.mdc`
+- **Additional** - Found in: `medusa.mdc`
+- **Admin** - Found in: `medusa.mdc`
+- **After** - Found in: `gitflow.mdc`
+- **Airdrop** - Found in: `rust.mdc`
+- **Alembic** - Found in: `python.mdc`
+- **All** - Found in: `gitflow.mdc`
+- **Always** - Found in: `beefreeSDK.mdc`, `codequality.mdc`, `cpp.mdc`, `medusa.mdc`, `nativescript.mdc` and 1 more
+- **Anchor** - Found in: `rust.mdc`
+- **AnchorDeserialize** - Found in: `rust.mdc`
+- **AnchorSerialize** - Found in: `rust.mdc`
+- **Angular** - Found in: `nativescript.mdc`
+- **AnyUIKitDelegate** - Found in: `nativescript.mdc`
+- **Apologies** - Found in: `codequality.mdc`
+- **App** - Found in: `nextjs.mdc`
+- **App_Resources** - Found in: `nativescript.mdc`
+- **Apply** - Found in: `clean-code.mdc`
+- **Arrange** - Found in: `cpp.mdc`
+- **Assert** - Found in: `cpp.mdc`
+- **Auth** - Found in: `beefreeSDK.mdc`
+- **Authentication** - Found in: `beefreeSDK.mdc`, `fastapi.mdc`, `node-express.mdc`, `python.mdc`
+- **Authorization** - Found in: `beefreeSDK.mdc`
+- **Auto** - Found in: `beefreeSDK.mdc`
+- **Autosave** - Found in: `beefreeSDK.mdc`
+- **Avoid** - Found in: `clean-code.mdc`, `codequality.mdc`, `cpp.mdc`, `nativescript.mdc`, `react.mdc` and 4 more
+- **abbreviations** - Found in: `clean-code.mdc`, `cpp.mdc`
+- **about** - Found in: `codequality.mdc`
+- **absolute** - Found in: `beefreeSDK.mdc`, `python.mdc`
+- **abstract** - Found in: `cpp.mdc`
+- **abstraction** - Found in: `clean-code.mdc`, `cpp.mdc`
+- **abuse** - Found in: `cpp.mdc`
+- **accepts** - Found in: `gitflow.mdc`
+- **access** - Found in: `fastapi.mdc`, `node-express.mdc`, `python.mdc`, `rust.mdc`, `typescript.mdc`
+- **accessibility** - Found in: `react.mdc`, `tailwind.mdc`
+- **account** - Found in: `rust.mdc`
+- **account_info** - Found in: `rust.mdc`
+- **accounts** - Found in: `rust.mdc`
+- **action** - Found in: `svelte.mdc`
+- **actions** - Found in: `svelte.mdc`, `vue.mdc`
+- **actual** - Found in: `codequality.mdc`
+- **actualX** - Found in: `cpp.mdc`
+- **actually** - Found in: `beefreeSDK.mdc`
+- **add** - Found in: `beefreeSDK.mdc`, `medusa.mdc`
+- **addVariant** - Found in: `nativescript.mdc`
+- **adding** - Found in: `medusa.mdc`
+- **admin** - Found in: `medusa.mdc`
+- **administrators** - Found in: `gitflow.mdc`
+- **affect** - Found in: `nativescript.mdc`
+- **after** - Found in: `gitflow.mdc`, `nativescript.mdc`
+- **again** - Found in: `beefreeSDK.mdc`
+- **against** - Found in: `rust.mdc`
+- **aggregations** - Found in: `database.mdc`
+- **algorithms** - Found in: `clean-code.mdc`, `cpp.mdc`
+- **aliases** - Found in: `medusa.mdc`
+- **alignment** - Found in: `tailwind.mdc`
+- **all** - Found in: `beefreeSDK.mdc`, `codequality.mdc`, `cpp.mdc`, `nativescript.mdc`, `python.mdc` and 1 more
+- **already** - Found in: `codequality.mdc`
+- **alt** - Found in: `react.mdc`
+- **always** - Found in: `medusa.mdc`, `nativescript.mdc`
+- **alwaysApply** - Found in: `cpp.mdc`
+- **ampHtml** - Found in: `beefreeSDK.mdc`
+- **anchor** - Found in: `rust.mdc`
+- **anchorProvider** - Found in: `rust.mdc`
+- **and** - Found in: `beefreeSDK.mdc`, `clean-code.mdc`, `codequality.mdc`, `cpp.mdc`, `database.mdc` and 13 more
+- **android** - Found in: `nativescript.mdc`
+- **animations** - Found in: `svelte.mdc`, `tailwind.mdc`
+- **any** - Found in: `beefreeSDK.mdc`, `cpp.mdc`, `gitflow.mdc`, `medusa.mdc`, `typescript.mdc`
+- **anything** - Found in: `cpp.mdc`
+- **api** - Found in: `beefreeSDK.mdc`, `fastapi.mdc`
+- **apis** - Found in: `beefreeSDK.mdc`
+- **apologies** - Found in: `codequality.mdc`
+- **app** - Found in: `beefreeSDK.mdc`, `fastapi.mdc`, `nativescript.mdc`, `nextjs.mdc`
+- **appearance** - Found in: `beefreeSDK.mdc`
+- **application** - Found in: `beefreeSDK.mdc`, `python.mdc`
+- **applications** - Found in: `beefreeSDK.mdc`, `medusa.mdc`, `nativescript.mdc`, `react.mdc`, `svelte.mdc` and 2 more
+- **applied** - Found in: `gitflow.mdc`
+- **apply** - Found in: `tailwind.mdc`
+- **approach** - Found in: `tailwind.mdc`
+- **appropriate** - Found in: `beefreeSDK.mdc`, `nextjs.mdc`, `react.mdc`
+- **appropriately** - Found in: `beefreeSDK.mdc`, `nextjs.mdc`, `react.mdc`
+- **approvals** - Found in: `gitflow.mdc`
+- **architecture** - Found in: `cpp.mdc`
+- **are** - Found in: `beefreeSDK.mdc`, `codequality.mdc`, `cpp.mdc`, `medusa.mdc`, `rust.mdc`
+- **arguments** - Found in: `cpp.mdc`
+- **arrangements** - Found in: `nativescript.mdc`
+- **arrays** - Found in: `cpp.mdc`, `react.mdc`
+
+### B
+
+- **BEE_CLIENT_ID** - Found in: `beefreeSDK.mdc`
+- **BEE_CLIENT_SECRET** - Found in: `beefreeSDK.mdc`
+- **Basic** - Found in: `beefreeSDK.mdc`, `cpp.mdc`
+- **Bearer** - Found in: `beefreeSDK.mdc`
+- **Beefree** - Found in: `beefreeSDK.mdc`
+- **BeefreeEditor** - Found in: `beefreeSDK.mdc`
+- **BeefreeSDK** - Found in: `beefreeSDK.mdc`
+- **Best** - Found in: `beefreeSDK.mdc`, `database.mdc`, `fastapi.mdc`, `nativescript.mdc`, `nextjs.mdc` and 8 more
+- **Black** - Found in: `python.mdc`
+- **Blueprints** - Found in: `python.mdc`
+- **Borsh** - Found in: `rust.mdc`
+- **Boundaries** - Found in: `react.mdc`
+- **Branch** - Found in: `gitflow.mdc`
+- **Branches** - Found in: `gitflow.mdc`
+- **Browser** - Found in: `beefreeSDK.mdc`
+- **Bug** - Found in: `gitflow.mdc`
+- **Build** - Found in: `svelte.mdc`, `vue.mdc`
+- **Builder** - Found in: `beefreeSDK.mdc`, `typescript.mdc`
+- **Bump** - Found in: `gitflow.mdc`
+- **ButtonProps** - Found in: `typescript.mdc`
+- **back** - Found in: `gitflow.mdc`
+- **backend** - Found in: `beefreeSDK.mdc`, `node-express.mdc`
+- **background** - Found in: `fastapi.mdc`, `python.mdc`
+- **backups** - Found in: `database.mdc`
+- **backwards** - Found in: `gitflow.mdc`
+- **bare** - Found in: `rust.mdc`
+- **barrel** - Found in: `typescript.mdc`
+- **based** - Found in: `cpp.mdc`, `fastapi.mdc`, `node-express.mdc`, `python.mdc`, `rust.mdc`
+- **bash** - Found in: `beefreeSDK.mdc`
+- **batching** - Found in: `database.mdc`
+- **bcrypt** - Found in: `python.mdc`
+- **bee** - Found in: `beefreeSDK.mdc`
+- **beeConfig** - Found in: `beefreeSDK.mdc`
+- **beefree** - Found in: `beefreeSDK.mdc`
+- **beefreeSDK** - Found in: `beefreeSDK.mdc`
+- **beefreeSDKInstance** - Found in: `beefreeSDK.mdc`
+- **before** - Found in: `beefreeSDK.mdc`, `clean-code.mdc`, `codequality.mdc`, `gitflow.mdc`, `rust.mdc`
+- **behavior** - Found in: `beefreeSDK.mdc`
+- **best** - Found in: `beefreeSDK.mdc`, `database.mdc`, `fastapi.mdc`, `medusa.mdc`, `nativescript.mdc` and 9 more
+- **better** - Found in: `beefreeSDK.mdc`
+- **between** - Found in: `rust.mdc`
+- **bindings** - Found in: `nativescript.mdc`, `svelte.mdc`
+- **blank** - Found in: `cpp.mdc`
+- **blocks** - Found in: `cpp.mdc`, `python.mdc`, `svelte.mdc`, `typescript.mdc`
+- **body** - Found in: `beefreeSDK.mdc`
+- **boolean** - Found in: `cpp.mdc`
+- **border** - Found in: `beefreeSDK.mdc`
+- **borderRadius** - Found in: `beefreeSDK.mdc`
+- **bottom** - Found in: `beefreeSDK.mdc`
+- **boundaries** - Found in: `nextjs.mdc`, `typescript.mdc`
+- **branch** - Found in: `clean-code.mdc`, `gitflow.mdc`
+- **branches** - Found in: `gitflow.mdc`
+- **breakpoints** - Found in: `tailwind.mdc`
+- **bug** - Found in: `gitflow.mdc`
+- **bugs** - Found in: `clean-code.mdc`
+- **build** - Found in: `cpp.mdc`, `rust.mdc`, `svelte.mdc`, `vue.mdc`
+- **building** - Found in: `beefreeSDK.mdc`, `fastapi.mdc`, `medusa.mdc`
+- **built** - Found in: `typescript.mdc`
+- **bump** - Found in: `rust.mdc`
+- **bundle** - Found in: `tailwind.mdc`
+- **business** - Found in: `beefreeSDK.mdc`
+- **but** - Found in: `nativescript.mdc`, `rust.mdc`
+
+### C
+
+- **CD** - Found in: `fastapi.mdc`, `node-express.mdc`, `python.mdc`, `rust.mdc`
+- **CI** - Found in: `fastapi.mdc`, `gitflow.mdc`, `node-express.mdc`, `python.mdc`, `rust.mdc`
+- **CMake** - Found in: `cpp.mdc`
+- **CMakeLists** - Found in: `cpp.mdc`
+- **CORS** - Found in: `fastapi.mdc`, `node-express.mdc`, `python.mdc`
+- **CPI** - Found in: `rust.mdc`
+- **CPIs** - Found in: `rust.mdc`
+- **CSRF** - Found in: `python.mdc`
+- **CSS** - Found in: `beefreeSDK.mdc`, `nativescript.mdc`, `tailwind.mdc`
+- **Caching** - Found in: `python.mdc`
+- **Callback** - Found in: `beefreeSDK.mdc`
+- **Carefully** - Found in: `rust.mdc`
+- **Cargo** - Found in: `rust.mdc`
+- **Chai** - Found in: `rust.mdc`
+- **Change** - Found in: `beefreeSDK.mdc`
+- **Changes** - Found in: `beefreeSDK.mdc`, `codequality.mdc`
+- **Check** - Found in: `python.mdc`
+- **Checks** - Found in: `codequality.mdc`
+- **Chunk** - Found in: `codequality.mdc`
+- **Classes** - Found in: `cpp.mdc`
+- **Clean** - Found in: `clean-code.mdc`, `nativescript.mdc`
+- **Close** - Found in: `rust.mdc`
+- **Co** - Found in: `typescript.mdc`
+- **Code** - Found in: `beefreeSDK.mdc`, `clean-code.mdc`, `codequality.mdc`, `gitflow.mdc`, `nativescript.mdc` and 3 more
+- **Colors** - Found in: `tailwind.mdc`
+- **Comments** - Found in: `clean-code.mdc`
+- **Commit** - Found in: `gitflow.mdc`, `rust.mdc`
+- **Company** - Found in: `beefreeSDK.mdc`
+- **Complete** - Found in: `beefreeSDK.mdc`
+- **Component** - Found in: `beefreeSDK.mdc`, `react.mdc`, `svelte.mdc`, `tailwind.mdc`, `vue.mdc`
+- **Components** - Found in: `nextjs.mdc`, `tailwind.mdc`
+- **Composition** - Found in: `vue.mdc`
+- **Concurrency** - Found in: `cpp.mdc`
+- **Configuration** - Found in: `beefreeSDK.mdc`
+- **Configure** - Found in: `beefreeSDK.mdc`, `database.mdc`, `node-express.mdc`, `svelte.mdc`, `tailwind.mdc` and 1 more
+- **Confirmations** - Found in: `codequality.mdc`
+- **Console** - Found in: `beefreeSDK.mdc`
+- **Constants** - Found in: `clean-code.mdc`
+- **Container** - Found in: `beefreeSDK.mdc`
+- **Contains** - Found in: `gitflow.mdc`
+- **Content** - Found in: `beefreeSDK.mdc`
+- **Context** - Found in: `nextjs.mdc`, `react.mdc`
+- **Control** - Found in: `clean-code.mdc`, `gitflow.mdc`
+- **Conventions** - Found in: `nativescript.mdc`, `typescript.mdc`
+- **Convert** - Found in: `beefreeSDK.mdc`
+- **Create** - Found in: `beefreeSDK.mdc`, `cpp.mdc`, `gitflow.mdc`, `python.mdc`, `typescript.mdc`
+- **Cross** - Found in: `rust.mdc`
+- **Current** - Found in: `codequality.mdc`
+- **Custom** - Found in: `beefreeSDK.mdc`, `rust.mdc`
+- **Customization** - Found in: `beefreeSDK.mdc`, `medusa.mdc`
+- **Customizations** - Found in: `beefreeSDK.mdc`
+- **Customize** - Found in: `beefreeSDK.mdc`
+- **Customized** - Found in: `beefreeSDK.mdc`
+- **caching** - Found in: `database.mdc`, `fastapi.mdc`, `nextjs.mdc`, `node-express.mdc`, `python.mdc` and 2 more
+- **call** - Found in: `beefreeSDK.mdc`
+- **callback** - Found in: `beefreeSDK.mdc`
+- **callbacks** - Found in: `typescript.mdc`
+- **calling** - Found in: `medusa.mdc`
+- **calls** - Found in: `rust.mdc`
+- **camelCase** - Found in: `cpp.mdc`, `medusa.mdc`, `typescript.mdc`
+- **can** - Found in: `medusa.mdc`, `typescript.mdc`
+- **canDelete** - Found in: `cpp.mdc`
+- **canX** - Found in: `cpp.mdc`
+- **cargo** - Found in: `rust.mdc`
+- **cascades** - Found in: `database.mdc`
+- **case** - Found in: `medusa.mdc`
+- **cases** - Found in: `clean-code.mdc`, `python.mdc`, `react.mdc`
+- **casting** - Found in: `rust.mdc`
+- **catch** - Found in: `beefreeSDK.mdc`, `cpp.mdc`, `typescript.mdc`
+- **central** - Found in: `rust.mdc`
+- **certain** - Found in: `clean-code.mdc`
+- **chain** - Found in: `rust.mdc`
+- **chance** - Found in: `codequality.mdc`
+- **change** - Found in: `beefreeSDK.mdc`, `cpp.mdc`
+- **changes** - Found in: `beefreeSDK.mdc`, `codequality.mdc`, `gitflow.mdc`, `nativescript.mdc`, `rust.mdc`
+- **characters** - Found in: `python.mdc`
+- **charset** - Found in: `beefreeSDK.mdc`
+- **check** - Found in: `beefreeSDK.mdc`
+- **checked** - Found in: `rust.mdc`
+- **checking** - Found in: `cpp.mdc`, `typescript.mdc`
+- **checks** - Found in: `cpp.mdc`, `gitflow.mdc`, `rust.mdc`
+- **chore** - Found in: `gitflow.mdc`
+- **chrono** - Found in: `cpp.mdc`
+- **chunk** - Found in: `codequality.mdc`
+- **clarity** - Found in: `beefreeSDK.mdc`
+- **class** - Found in: `beefreeSDK.mdc`, `nativescript.mdc`, `react.mdc`
+- **classes** - Found in: `clean-code.mdc`, `cpp.mdc`, `nativescript.mdc`, `python.mdc`, `tailwind.mdc`
+- **clauses** - Found in: `typescript.mdc`
+- **clean** - Found in: `beefreeSDK.mdc`, `clean-code.mdc`, `nativescript.mdc`, `svelte.mdc`, `vue.mdc`
+- **cleaner** - Found in: `clean-code.mdc`
+- **cleanup** - Found in: `react.mdc`
+- **clear** - Found in: `beefreeSDK.mdc`, `clean-code.mdc`, `codequality.mdc`, `rust.mdc`
+- **clearly** - Found in: `cpp.mdc`
+- **cli** - Found in: `rust.mdc`
+- **client** - Found in: `beefreeSDK.mdc`, `database.mdc`, `nextjs.mdc`
+- **client_id** - Found in: `beefreeSDK.mdc`
+- **client_secret** - Found in: `beefreeSDK.mdc`
+- **clippy** - Found in: `rust.mdc`
+- **close** - Found in: `react.mdc`, `rust.mdc`, `typescript.mdc`
+- **closing** - Found in: `beefreeSDK.mdc`
+
+### D
+
+- **DOCTYPE** - Found in: `beefreeSDK.mdc`
+- **DRY** - Found in: `clean-code.mdc`
+- **Data** - Found in: `cpp.mdc`, `medusa.mdc`, `nextjs.mdc`
+- **Database** - Found in: `database.mdc`, `fastapi.mdc`, `node-express.mdc`, `python.mdc`
+- **Date** - Found in: `beefreeSDK.mdc`
+- **Declare** - Found in: `cpp.mdc`
+- **Define** - Found in: `database.mdc`, `python.mdc`, `rust.mdc`
+- **Delete** - Found in: `gitflow.mdc`
+- **Dependencies** - Found in: `beefreeSDK.mdc`, `python.mdc`
+- **Deploy** - Found in: `rust.mdc`
+- **Deployment** - Found in: `fastapi.mdc`, `node-express.mdc`
+- **Design** - Found in: `database.mdc`, `fastapi.mdc`, `node-express.mdc`, `python.mdc`, `tailwind.mdc`
+- **Detection** - Found in: `beefreeSDK.mdc`
+- **Dev** - Found in: `beefreeSDK.mdc`, `rust.mdc`
+- **Development** - Found in: `python.mdc`
+- **Display** - Found in: `beefreeSDK.mdc`
+- **Do** - Found in: `codequality.mdc`, `rust.mdc`
+- **Docker** - Found in: `fastapi.mdc`, `node-express.mdc`
+- **Document** - Found in: `clean-code.mdc`, `database.mdc`, `fastapi.mdc`, `node-express.mdc`, `python.mdc` and 4 more
+- **Documentation** - Found in: `beefreeSDK.mdc`, `fastapi.mdc`, `gitflow.mdc`, `medusa.mdc`, `python.mdc` and 1 more
+- **Don** - Found in: `clean-code.mdc`, `codequality.mdc`, `cpp.mdc`, `medusa.mdc`
+- **Doxygen** - Found in: `cpp.mdc`
+- **dark** - Found in: `nativescript.mdc`, `tailwind.mdc`
+- **darkMode** - Found in: `nativescript.mdc`
+- **dashes** - Found in: `nextjs.mdc`
+- **data** - Found in: `beefreeSDK.mdc`, `cpp.mdc`, `database.mdc`, `medusa.mdc`, `nextjs.mdc` and 3 more
+- **database** - Found in: `database.mdc`, `fastapi.mdc`, `node-express.mdc`, `python.mdc`
+- **date** - Found in: `gitflow.mdc`, `rust.mdc`
+- **ddd** - Found in: `beefreeSDK.mdc`
+- **debt** - Found in: `clean-code.mdc`
+- **debugging** - Found in: `rust.mdc`
+- **declarations** - Found in: `svelte.mdc`, `vue.mdc`
+- **declare** - Found in: `cpp.mdc`, `nativescript.mdc`
+- **declare_id** - Found in: `rust.mdc`
+- **decoration** - Found in: `tailwind.mdc`
+- **dedicated** - Found in: `beefreeSDK.mdc`, `clean-code.mdc`, `typescript.mdc`
+- **deep** - Found in: `medusa.mdc`
+- **deeply** - Found in: `nativescript.mdc`
+- **default** - Found in: `beefreeSDK.mdc`, `cpp.mdc`, `nextjs.mdc`, `python.mdc`
+- **define** - Found in: `cpp.mdc`, `medusa.mdc`, `rust.mdc`
+- **definition** - Found in: `cpp.mdc`
+- **definitions** - Found in: `database.mdc`, `rust.mdc`, `typescript.mdc`, `vue.mdc`
+- **delegate** - Found in: `nativescript.mdc`
+- **delegates** - Found in: `nativescript.mdc`
+- **deletions** - Found in: `gitflow.mdc`
+- **delivered** - Found in: `gitflow.mdc`
+- **demo** - Found in: `beefreeSDK.mdc`
+- **dependencies** - Found in: `beefreeSDK.mdc`, `cpp.mdc`, `python.mdc`
+- **dependency** - Found in: `fastapi.mdc`, `python.mdc`, `react.mdc`, `typescript.mdc`
+- **deploy** - Found in: `rust.mdc`
+- **deployed** - Found in: `rust.mdc`
+- **deployment** - Found in: `fastapi.mdc`, `node-express.mdc`, `rust.mdc`
+- **deploys** - Found in: `rust.mdc`
+- **derivation** - Found in: `rust.mdc`
+- **derive** - Found in: `rust.mdc`
+- **derived** - Found in: `svelte.mdc`
+- **description** - Found in: `beefreeSDK.mdc`, `clean-code.mdc`, `codequality.mdc`, `cpp.mdc`, `database.mdc` and 13 more
+- **descriptive** - Found in: `clean-code.mdc`, `gitflow.mdc`, `typescript.mdc`
+- **descriptively** - Found in: `nativescript.mdc`
+- **deserialization** - Found in: `rust.mdc`
+- **deserialize** - Found in: `rust.mdc`
+- **deserializing** - Found in: `rust.mdc`
+- **design** - Found in: `database.mdc`, `tailwind.mdc`
+- **details** - Found in: `clean-code.mdc`
+- **dev** - Found in: `python.mdc`
+- **develop** - Found in: `gitflow.mdc`
+- **development** - Found in: `gitflow.mdc`, `medusa.mdc`, `node-express.mdc`, `python.mdc`, `rust.mdc` and 3 more
+- **device** - Found in: `beefreeSDK.mdc`
+- **devnet** - Found in: `rust.mdc`
+- **different** - Found in: `tailwind.mdc`
+- **direct** - Found in: `gitflow.mdc`, `nativescript.mdc`
+- **directly** - Found in: `gitflow.mdc`
+- **directories** - Found in: `cpp.mdc`, `nextjs.mdc`
+- **directory** - Found in: `cpp.mdc`, `fastapi.mdc`, `nextjs.mdc`, `node-express.mdc`, `python.mdc` and 2 more
+- **discriminated** - Found in: `typescript.mdc`
+- **discuss** - Found in: `codequality.mdc`
+- **dispatching** - Found in: `svelte.mdc`
+- **display** - Found in: `beefreeSDK.mdc`
+- **div** - Found in: `beefreeSDK.mdc`
+- **doc** - Found in: `cpp.mdc`, `rust.mdc`
+- **docs** - Found in: `beefreeSDK.mdc`, `gitflow.mdc`, `medusa.mdc`
+- **docstrings** - Found in: `fastapi.mdc`, `python.mdc`
+- **document** - Found in: `beefreeSDK.mdc`, `cpp.mdc`
+- **documentation** - Found in: `beefreeSDK.mdc`, `codequality.mdc`, `cpp.mdc`, `fastapi.mdc`, `gitflow.mdc` and 2 more
+- **documenting** - Found in: `clean-code.mdc`
+- **does** - Found in: `clean-code.mdc`
+- **doesn** - Found in: `cpp.mdc`
+- **domain** - Found in: `fastapi.mdc`, `node-express.mdc`, `typescript.mdc`
+- **don** - Found in: `cpp.mdc`, `medusa.mdc`
+- **done** - Found in: `clean-code.mdc`
+- **dotenv** - Found in: `beefreeSDK.mdc`
+- **doubles** - Found in: `cpp.mdc`
+- **drilling** - Found in: `react.mdc`
+- **duck** - Found in: `python.mdc`
+- **duplication** - Found in: `nativescript.mdc`
+- **during** - Found in: `nativescript.mdc`, `nextjs.mdc`
+- **dynamic** - Found in: `nextjs.mdc`
+
+### E
+
+- **ENTIRE** - Found in: `beefreeSDK.mdc`
+- **ES** - Found in: `beefreeSDK.mdc`
+- **Each** - Found in: `clean-code.mdc`
+- **Early** - Found in: `cpp.mdc`
+- **Edits** - Found in: `codequality.mdc`
+- **Email** - Found in: `beefreeSDK.mdc`
+- **Enable** - Found in: `typescript.mdc`
+- **Encapsulation** - Found in: `clean-code.mdc`
+- **Endpoint** - Found in: `beefreeSDK.mdc`
+- **English** - Found in: `cpp.mdc`
+- **Ensure** - Found in: `beefreeSDK.mdc`, `react.mdc`
+- **Enter** - Found in: `beefreeSDK.mdc`
+- **Environment** - Found in: `beefreeSDK.mdc`
+- **Error** - Found in: `beefreeSDK.mdc`, `python.mdc`, `react.mdc`, `typescript.mdc`
+- **ErrorCode** - Found in: `rust.mdc`
+- **Example** - Found in: `beefreeSDK.mdc`, `cpp.mdc`, `gitflow.mdc`
+- **Examples** - Found in: `beefreeSDK.mdc`
+- **Except** - Found in: `cpp.mdc`
+- **Exceptions** - Found in: `cpp.mdc`
+- **Existing** - Found in: `codequality.mdc`
+- **Experience** - Found in: `beefreeSDK.mdc`
+- **Export** - Found in: `typescript.mdc`
+- **Expose** - Found in: `clean-code.mdc`
+- **Express** - Found in: `node-express.mdc`
+- **Extend** - Found in: `tailwind.mdc`
+- **Extract** - Found in: `clean-code.mdc`, `react.mdc`
+- **Extraction** - Found in: `cpp.mdc`
+- **each** - Found in: `cpp.mdc`, `gitflow.mdc`, `rust.mdc`
+- **early** - Found in: `clean-code.mdc`
+- **easy** - Found in: `nativescript.mdc`
+- **edge** - Found in: `clean-code.mdc`, `python.mdc`, `react.mdc`
+- **editor** - Found in: `beefreeSDK.mdc`
+- **edits** - Found in: `codequality.mdc`
+- **effectively** - Found in: `tailwind.mdc`
+- **effects** - Found in: `clean-code.mdc`
+- **efficiently** - Found in: `nativescript.mdc`
+- **element** - Found in: `beefreeSDK.mdc`
+- **elements** - Found in: `nativescript.mdc`, `react.mdc`
+- **else** - Found in: `beefreeSDK.mdc`, `cpp.mdc`
+- **elsewhere** - Found in: `nativescript.mdc`
+- **email** - Found in: `beefreeSDK.mdc`
+- **emailData** - Found in: `beefreeSDK.mdc`
+- **emailName** - Found in: `beefreeSDK.mdc`
+- **emit** - Found in: `vue.mdc`
+- **emphasis** - Found in: `nativescript.mdc`
+- **empty** - Found in: `beefreeSDK.mdc`
+- **encapsulate** - Found in: `cpp.mdc`
+- **encapsulation** - Found in: `typescript.mdc`
+- **encryption** - Found in: `database.mdc`, `node-express.mdc`
+- **end** - Found in: `beefreeSDK.mdc`, `nextjs.mdc`, `rust.mdc`
+- **endpoint** - Found in: `beefreeSDK.mdc`
+- **engineer** - Found in: `medusa.mdc`
+- **ensure** - Found in: `beefreeSDK.mdc`, `clean-code.mdc`, `cpp.mdc`, `nativescript.mdc`
+- **entrypoint** - Found in: `rust.mdc`
+- **enums** - Found in: `database.mdc`, `rust.mdc`
+- **env** - Found in: `beefreeSDK.mdc`, `rust.mdc`
+- **environment** - Found in: `cpp.mdc`, `fastapi.mdc`, `node-express.mdc`, `python.mdc`, `svelte.mdc` and 1 more
+- **environments** - Found in: `python.mdc`, `rust.mdc`
+- **err** - Found in: `cpp.mdc`
+- **error** - Found in: `beefreeSDK.mdc`, `clean-code.mdc`, `cpp.mdc`, `fastapi.mdc`, `nextjs.mdc` and 6 more
+- **errorMessage** - Found in: `beefreeSDK.mdc`
+- **errors** - Found in: `beefreeSDK.mdc`, `cpp.mdc`, `database.mdc`, `fastapi.mdc`, `medusa.mdc` and 6 more
+- **essential** - Found in: `beefreeSDK.mdc`
+- **etc** - Found in: `beefreeSDK.mdc`, `cpp.mdc`, `gitflow.mdc`
+- **event** - Found in: `svelte.mdc`, `vue.mdc`
+- **every** - Found in: `rust.mdc`
+- **evidence** - Found in: `codequality.mdc`
+- **exactly** - Found in: `clean-code.mdc`
+- **example** - Found in: `beefreeSDK.mdc`, `nativescript.mdc`
+- **examples** - Found in: `rust.mdc`
+- **exceeds** - Found in: `nativescript.mdc`
+- **except** - Found in: `python.mdc`
+- **exception** - Found in: `cpp.mdc`, `python.mdc`
+- **exceptions** - Found in: `cpp.mdc`
+- **execute** - Found in: `cpp.mdc`
+- **executeX** - Found in: `cpp.mdc`
+- **existing** - Found in: `beefreeSDK.mdc`, `codequality.mdc`
+- **exists** - Found in: `clean-code.mdc`
+- **expect** - Found in: `cpp.mdc`
+- **expectations** - Found in: `rust.mdc`
+- **expected** - Found in: `cpp.mdc`, `rust.mdc`
+- **expectedX** - Found in: `cpp.mdc`
+- **expensive** - Found in: `cpp.mdc`, `react.mdc`
+- **expert** - Found in: `medusa.mdc`
+- **expertise** - Found in: `medusa.mdc`
+- **explain** - Found in: `clean-code.mdc`
+- **explanations** - Found in: `codequality.mdc`
+- **explicit** - Found in: `rust.mdc`, `typescript.mdc`
+- **explicitly** - Found in: `codequality.mdc`, `nextjs.mdc`
+- **export** - Found in: `beefreeSDK.mdc`
+- **exports** - Found in: `react.mdc`, `typescript.mdc`
+- **expose** - Found in: `beefreeSDK.mdc`
+- **express** - Found in: `beefreeSDK.mdc`, `node-express.mdc`
+- **extend** - Found in: `medusa.mdc`
+- **extending** - Found in: `nativescript.mdc`
+- **extension** - Found in: `tailwind.mdc`
+
+### F
+
+- **FR** - Found in: `beefreeSDK.mdc`
+- **Factory** - Found in: `typescript.mdc`
+- **Failed** - Found in: `beefreeSDK.mdc`
+- **FastAPI** - Found in: `fastapi.mdc`
+- **Favor** - Found in: `nativescript.mdc`, `nextjs.mdc`
+- **Feedback** - Found in: `codequality.mdc`
+- **Fetching** - Found in: `nextjs.mdc`
+- **File** - Found in: `codequality.mdc`
+- **First** - Found in: `beefreeSDK.mdc`
+- **Five** - Found in: `cpp.mdc`
+- **Fix** - Found in: `clean-code.mdc`, `cpp.mdc`, `gitflow.mdc`
+- **Flask** - Found in: `python.mdc`
+- **Flexbox** - Found in: `tailwind.mdc`
+- **Follow** - Found in: `cpp.mdc`, `database.mdc`, `node-express.mdc`, `python.mdc`, `react.mdc` and 3 more
+- **For** - Found in: `beefreeSDK.mdc`, `nativescript.mdc`, `rust.mdc`
+- **Format** - Found in: `gitflow.mdc`, `rust.mdc`
+- **Formatting** - Found in: `gitflow.mdc`
+- **Forms** - Found in: `nextjs.mdc`, `react.mdc`, `svelte.mdc`, `vue.mdc`
+- **Framework** - Found in: `nativescript.mdc`, `rust.mdc`
+- **Functionality** - Found in: `beefreeSDK.mdc`
+- **Functions** - Found in: `beefreeSDK.mdc`, `clean-code.mdc`, `cpp.mdc`, `typescript.mdc`
+- **factory** - Found in: `python.mdc`
+- **fail** - Found in: `typescript.mdc`
+- **failed** - Found in: `beefreeSDK.mdc`, `rust.mdc`
+- **failures** - Found in: `beefreeSDK.mdc`, `cpp.mdc`
+- **fallback** - Found in: `nextjs.mdc`, `react.mdc`
+- **false** - Found in: `cpp.mdc`
+- **fastapi** - Found in: `fastapi.mdc`
+- **feat** - Found in: `gitflow.mdc`
+- **feature** - Found in: `gitflow.mdc`, `medusa.mdc`
+- **features** - Found in: `gitflow.mdc`
+- **feedback** - Found in: `codequality.mdc`
+- **fetch** - Found in: `beefreeSDK.mdc`
+- **fetching** - Found in: `nextjs.mdc`
+- **field** - Found in: `database.mdc`, `medusa.mdc`
+- **fields** - Found in: `medusa.mdc`, `vue.mdc`
+- **file** - Found in: `beefreeSDK.mdc`, `clean-code.mdc`, `codequality.mdc`, `cpp.mdc`, `nextjs.mdc` and 2 more
+- **files** - Found in: `codequality.mdc`, `cpp.mdc`, `medusa.mdc`, `nativescript.mdc`, `python.mdc` and 1 more
+- **filesystem** - Found in: `cpp.mdc`
+- **filtering** - Found in: `database.mdc`
+- **find** - Found in: `cpp.mdc`
+- **first** - Found in: `tailwind.mdc`
+- **first_name** - Found in: `beefreeSDK.mdc`
+- **fix** - Found in: `beefreeSDK.mdc`, `gitflow.mdc`
+- **fixed** - Found in: `rust.mdc`
+- **fixes** - Found in: `gitflow.mdc`
+- **fixing** - Found in: `clean-code.mdc`
+- **fixtures** - Found in: `fastapi.mdc`, `python.mdc`
+- **flexible** - Found in: `nativescript.mdc`
+- **floating** - Found in: `rust.mdc`
+- **flows** - Found in: `react.mdc`
+- **fmt** - Found in: `rust.mdc`
+- **focus** - Found in: `react.mdc`
+- **focused** - Found in: `clean-code.mdc`, `react.mdc`, `svelte.mdc`, `vue.mdc`
+- **focusing** - Found in: `database.mdc`
+- **folder** - Found in: `clean-code.mdc`, `nativescript.mdc`
+- **following** - Found in: `beefreeSDK.mdc`
+- **font** - Found in: `tailwind.mdc`
+- **fonts** - Found in: `tailwind.mdc`
+- **for** - Found in: `beefreeSDK.mdc`, `clean-code.mdc`, `codequality.mdc`, `cpp.mdc`, `fastapi.mdc` and 12 more
+- **for_each** - Found in: `cpp.mdc`
+- **force** - Found in: `gitflow.mdc`
+- **form** - Found in: `nextjs.mdc`, `react.mdc`, `svelte.mdc`, `vue.mdc`
+- **format** - Found in: `beefreeSDK.mdc`, `nextjs.mdc`
+- **formats** - Found in: `node-express.mdc`, `python.mdc`
+- **formatting** - Found in: `python.mdc`
+- **forms** - Found in: `react.mdc`
+- **forwarding** - Found in: `svelte.mdc`
+- **found** - Found in: `clean-code.mdc`
+- **foundational** - Found in: `cpp.mdc`
+- **framework** - Found in: `beefreeSDK.mdc`, `medusa.mdc`, `rust.mdc`
+- **friendly** - Found in: `beefreeSDK.mdc`, `react.mdc`
+- **from** - Found in: `beefreeSDK.mdc`, `cpp.mdc`, `gitflow.mdc`, `medusa.mdc`, `python.mdc` and 1 more
+- **front** - Found in: `rust.mdc`
+- **frontend** - Found in: `beefreeSDK.mdc`
+- **full** - Found in: `beefreeSDK.mdc`, `medusa.mdc`
+- **function** - Found in: `beefreeSDK.mdc`, `clean-code.mdc`, `cpp.mdc`, `medusa.mdc`, `python.mdc` and 2 more
+- **functional** - Found in: `react.mdc`
+- **functionalities** - Found in: `codequality.mdc`
+- **functionality** - Found in: `beefreeSDK.mdc`, `gitflow.mdc`
+- **functions** - Found in: `beefreeSDK.mdc`, `clean-code.mdc`, `cpp.mdc`, `database.mdc`, `python.mdc` and 2 more
+
+### G
+
+- **General** - Found in: `medusa.mdc`
+- **Generate** - Found in: `python.mdc`
+- **Git** - Found in: `python.mdc`
+- **GitHub** - Found in: `rust.mdc`
+- **Gitflow** - Found in: `gitflow.mdc`
+- **Given** - Found in: `cpp.mdc`
+- **Google** - Found in: `python.mdc`
+- **Grid** - Found in: `tailwind.mdc`
+- **GridLayout** - Found in: `nativescript.mdc`
+- **Group** - Found in: `react.mdc`, `rust.mdc`, `tailwind.mdc`
+- **Guidelines** - Found in: `beefreeSDK.mdc`, `clean-code.mdc`, `codequality.mdc`, `cpp.mdc`
+- **garbage** - Found in: `nativescript.mdc`
+- **generic** - Found in: `python.mdc`
+- **generics** - Found in: `typescript.mdc`
+- **getBeeToken** - Found in: `beefreeSDK.mdc`
+- **getElementById** - Found in: `beefreeSDK.mdc`
+- **getItem** - Found in: `beefreeSDK.mdc`
+- **getbee** - Found in: `beefreeSDK.mdc`
+- **getters** - Found in: `cpp.mdc`, `vue.mdc`
+- **getting** - Found in: `beefreeSDK.mdc`
+- **git** - Found in: `gitflow.mdc`
+- **gitflow** - Found in: `gitflow.mdc`
+- **github** - Found in: `beefreeSDK.mdc`
+- **give** - Found in: `codequality.mdc`
+- **giving** - Found in: `codequality.mdc`
+- **global** - Found in: `cpp.mdc`
+- **globs** - Found in: `beefreeSDK.mdc`, `clean-code.mdc`, `codequality.mdc`, `cpp.mdc`, `database.mdc` and 12 more
+- **goes** - Found in: `beefreeSDK.mdc`
+- **gracefully** - Found in: `beefreeSDK.mdc`, `react.mdc`
+- **gradient** - Found in: `tailwind.mdc`
+- **guards** - Found in: `typescript.mdc`, `vue.mdc`
+- **guide** - Found in: `svelte.mdc`, `vue.mdc`
+- **guidelines** - Found in: `python.mdc`, `tailwind.mdc`
+
+### H
+
+- **HTML** - Found in: `beefreeSDK.mdc`, `react.mdc`
+- **HTMLDivElement** - Found in: `beefreeSDK.mdc`
+- **HTTP** - Found in: `fastapi.mdc`, `python.mdc`
+- **HTTPS** - Found in: `python.mdc`
+- **Handle** - Found in: `beefreeSDK.mdc`, `database.mdc`, `fastapi.mdc`, `nextjs.mdc`, `node-express.mdc` and 7 more
+- **Handling** - Found in: `beefreeSDK.mdc`, `python.mdc`, `react.mdc`, `rust.mdc`, `typescript.mdc`
+- **Hash** - Found in: `python.mdc`
+- **Hello** - Found in: `beefreeSDK.mdc`
+- **Hide** - Found in: `clean-code.mdc`
+- **Hints** - Found in: `python.mdc`
+- **Hooks** - Found in: `react.mdc`
+- **Hotfix** - Found in: `gitflow.mdc`
+- **handle** - Found in: `beefreeSDK.mdc`, `cpp.mdc`
+- **handler** - Found in: `cpp.mdc`
+- **handlers** - Found in: `python.mdc`, `rust.mdc`
+- **handling** - Found in: `beefreeSDK.mdc`, `fastapi.mdc`, `nextjs.mdc`, `node-express.mdc`, `svelte.mdc` and 2 more
+- **hard** - Found in: `clean-code.mdc`
+- **hardcode** - Found in: `rust.mdc`
+- **has** - Found in: `medusa.mdc`
+- **hasError** - Found in: `cpp.mdc`, `typescript.mdc`
+- **hasX** - Found in: `cpp.mdc`
+- **hashing** - Found in: `fastapi.mdc`, `node-express.mdc`
+- **have** - Found in: `medusa.mdc`
+- **head** - Found in: `beefreeSDK.mdc`
+- **header** - Found in: `cpp.mdc`
+- **headers** - Found in: `beefreeSDK.mdc`, `fastapi.mdc`, `node-express.mdc`
+- **health** - Found in: `database.mdc`
+- **heavy** - Found in: `nativescript.mdc`, `python.mdc`
+- **height** - Found in: `beefreeSDK.mdc`, `tailwind.mdc`
+- **helpers** - Found in: `nextjs.mdc`, `rust.mdc`
+- **helpful** - Found in: `beefreeSDK.mdc`
+- **here** - Found in: `beefreeSDK.mdc`
+- **hidden** - Found in: `nativescript.mdc`
+- **hierarchy** - Found in: `clean-code.mdc`
+- **high** - Found in: `node-express.mdc`
+- **hints** - Found in: `fastapi.mdc`, `python.mdc`
+- **hooks** - Found in: `nativescript.mdc`, `python.mdc`, `react.mdc`, `vue.mdc`
+- **hotfix** - Found in: `gitflow.mdc`
+- **hover** - Found in: `tailwind.mdc`
+- **how** - Found in: `clean-code.mdc`
+- **hpp** - Found in: `cpp.mdc`
+- **html** - Found in: `beefreeSDK.mdc`
+- **htmlContent** - Found in: `beefreeSDK.mdc`
+- **htmlFile** - Found in: `beefreeSDK.mdc`
+- **http** - Found in: `beefreeSDK.mdc`
+- **https** - Found in: `beefreeSDK.mdc`, `medusa.mdc`
+- **human** - Found in: `clean-code.mdc`
+
+### I
+
+- **ID** - Found in: `rust.mdc`
+- **IDL** - Found in: `rust.mdc`
+- **IDLs** - Found in: `rust.mdc`
+- **IDs** - Found in: `medusa.mdc`
+- **IPFS** - Found in: `rust.mdc`
+- **If** - Found in: `clean-code.mdc`, `cpp.mdc`, `medusa.mdc`
+- **Implement** - Found in: `beefreeSDK.mdc`, `database.mdc`, `fastapi.mdc`, `nextjs.mdc`, `node-express.mdc` and 6 more
+- **Implementation** - Found in: `beefreeSDK.mdc`, `codequality.mdc`
+- **Import** - Found in: `beefreeSDK.mdc`, `python.mdc`
+- **Imported** - Found in: `beefreeSDK.mdc`
+- **Importer** - Found in: `beefreeSDK.mdc`
+- **In** - Found in: `medusa.mdc`
+- **Include** - Found in: `gitflow.mdc`, `rust.mdc`
+- **Information** - Found in: `codequality.mdc`
+- **Init** - Found in: `rust.mdc`
+- **Initialization** - Found in: `beefreeSDK.mdc`, `cpp.mdc`
+- **Initialize** - Found in: `beefreeSDK.mdc`
+- **Install** - Found in: `beefreeSDK.mdc`
+- **Installation** - Found in: `beefreeSDK.mdc`
+- **Integration** - Found in: `beefreeSDK.mdc`, `node-express.mdc`, `svelte.mdc`, `vue.mdc`
+- **Inventions** - Found in: `codequality.mdc`
+- **Invocation** - Found in: `rust.mdc`
+- **Is** - Found in: `cpp.mdc`
+- **iOS** - Found in: `nativescript.mdc`
+- **idl** - Found in: `rust.mdc`
+- **images** - Found in: `nativescript.mdc`, `nextjs.mdc`, `react.mdc`
+- **immutability** - Found in: `cpp.mdc`
+- **immutable** - Found in: `typescript.mdc`
+- **implement** - Found in: `beefreeSDK.mdc`
+- **implementation** - Found in: `clean-code.mdc`, `codequality.mdc`, `cpp.mdc`, `svelte.mdc`
+- **implementations** - Found in: `codequality.mdc`
+- **import** - Found in: `beefreeSDK.mdc`, `nativescript.mdc`, `python.mdc`
+- **importHtmlTemplate** - Found in: `beefreeSDK.mdc`
+- **imported** - Found in: `beefreeSDK.mdc`
+- **importedTemplate** - Found in: `beefreeSDK.mdc`
+- **importer** - Found in: `beefreeSDK.mdc`
+- **importing** - Found in: `medusa.mdc`
+- **imports** - Found in: `python.mdc`, `react.mdc`
+- **improve** - Found in: `beefreeSDK.mdc`
+- **include** - Found in: `beefreeSDK.mdc`, `cpp.mdc`, `rust.mdc`
+- **including** - Found in: `beefreeSDK.mdc`
+- **incompatible** - Found in: `gitflow.mdc`
+- **index** - Found in: `nativescript.mdc`, `typescript.mdc`
+- **indexes** - Found in: `database.mdc`
+- **indexing** - Found in: `database.mdc`, `python.mdc`
+- **indicators** - Found in: `beefreeSDK.mdc`
+- **inference** - Found in: `svelte.mdc`, `vue.mdc`
+- **information** - Found in: `codequality.mdc`
+- **inheritance** - Found in: `cpp.mdc`, `fastapi.mdc`, `react.mdc`
+- **init** - Found in: `rust.mdc`
+- **initial** - Found in: `beefreeSDK.mdc`
+- **initialization** - Found in: `beefreeSDK.mdc`
+- **initialize** - Found in: `beefreeSDK.mdc`, `rust.mdc`
+- **initializeBeefree** - Found in: `beefreeSDK.mdc`
+- **initializeEditor** - Found in: `beefreeSDK.mdc`
+- **initialized** - Found in: `beefreeSDK.mdc`
+- **initializing** - Found in: `beefreeSDK.mdc`
+- **injection** - Found in: `fastapi.mdc`, `typescript.mdc`
+- **inline** - Found in: `python.mdc`
+- **innerHTML** - Found in: `beefreeSDK.mdc`
+- **input** - Found in: `cpp.mdc`, `fastapi.mdc`, `medusa.mdc`, `node-express.mdc`
+- **inputX** - Found in: `cpp.mdc`
+- **inputs** - Found in: `beefreeSDK.mdc`, `python.mdc`, `react.mdc`
+- **inspect** - Found in: `rust.mdc`
+- **install** - Found in: `beefreeSDK.mdc`
+- **installation** - Found in: `beefreeSDK.mdc`
+- **installed** - Found in: `rust.mdc`
+- **instances** - Found in: `nativescript.mdc`
+- **instead** - Found in: `codequality.mdc`, `cpp.mdc`, `medusa.mdc`, `nativescript.mdc`, `python.mdc`
+- **instruction** - Found in: `rust.mdc`
+- **instructions** - Found in: `codequality.mdc`, `cpp.mdc`, `rust.mdc`
+- **integration** - Found in: `beefreeSDK.mdc`, `cpp.mdc`, `database.mdc`, `fastapi.mdc`, `node-express.mdc` and 4 more
+- **interactions** - Found in: `react.mdc`
+- **interface** - Found in: `cpp.mdc`
+- **interfaces** - Found in: `clean-code.mdc`, `cpp.mdc`, `nextjs.mdc`, `typescript.mdc`
+- **internal** - Found in: `cpp.mdc`
+- **internationalization** - Found in: `beefreeSDK.mdc`
+- **intersections** - Found in: `typescript.mdc`
+- **into** - Found in: `beefreeSDK.mdc`, `clean-code.mdc`, `cpp.mdc`, `gitflow.mdc`, `react.mdc` and 1 more
+- **invent** - Found in: `codequality.mdc`
+- **ios** - Found in: `nativescript.mdc`
+- **iosButtonStyle** - Found in: `nativescript.mdc`
+- **isLoading** - Found in: `cpp.mdc`, `typescript.mdc`
+- **isX** - Found in: `cpp.mdc`
+- **is_signer** - Found in: `rust.mdc`
+- **is_writable** - Found in: `rust.mdc`
+- **isort** - Found in: `python.mdc`
+- **issue** - Found in: `gitflow.mdc`
+- **issues** - Found in: `database.mdc`, `gitflow.mdc`
+- **itemTemplateSelector** - Found in: `nativescript.mdc`
+
+### J
+
+- **JS** - Found in: `medusa.mdc`
+- **JSON** - Found in: `beefreeSDK.mdc`, `rust.mdc`
+- **JWT** - Found in: `fastapi.mdc`, `node-express.mdc`
+- **Jinja2** - Found in: `python.mdc`
+- **javascript** - Found in: `beefreeSDK.mdc`
+- **job** - Found in: `medusa.mdc`
+- **joins** - Found in: `database.mdc`
+- **json** - Found in: `beefreeSDK.mdc`, `nativescript.mdc`, `typescript.mdc`
+- **jsonFile** - Found in: `beefreeSDK.mdc`
+- **jsx** - Found in: `beefreeSDK.mdc`, `medusa.mdc`, `react.mdc`, `tailwind.mdc`
+- **just** - Found in: `beefreeSDK.mdc`
+
+### K
+
+- **Keep** - Found in: `beefreeSDK.mdc`, `clean-code.mdc`, `fastapi.mdc`, `node-express.mdc`, `python.mdc` and 6 more
+- **Key** - Found in: `beefreeSDK.mdc`, `nativescript.mdc`
+- **keep** - Found in: `nativescript.mdc`
+- **key** - Found in: `medusa.mdc`, `react.mdc`, `rust.mdc`, `svelte.mdc`, `vue.mdc`
+- **keyboard** - Found in: `react.mdc`
+- **keypairs** - Found in: `rust.mdc`
+- **keys** - Found in: `rust.mdc`
+- **known** - Found in: `cpp.mdc`
+
+### L
+
+- **Language** - Found in: `beefreeSDK.mdc`
+- **Last** - Found in: `beefreeSDK.mdc`
+- **Layout** - Found in: `tailwind.mdc`
+- **Leave** - Found in: `clean-code.mdc`
+- **Less** - Found in: `cpp.mdc`
+- **Leverage** - Found in: `nativescript.mdc`, `typescript.mdc`
+- **Library** - Found in: `cpp.mdc`, `react.mdc`
+- **Links** - Found in: `beefreeSDK.mdc`, `codequality.mdc`
+- **ListView** - Found in: `nativescript.mdc`
+- **Load** - Found in: `beefreeSDK.mdc`
+- **Loaded** - Found in: `beefreeSDK.mdc`
+- **Loading** - Found in: `beefreeSDK.mdc`
+- **Log** - Found in: `react.mdc`
+- **Login** - Found in: `python.mdc`
+- **label** - Found in: `beefreeSDK.mdc`
+- **lambda** - Found in: `cpp.mdc`
+- **lang** - Found in: `beefreeSDK.mdc`
+- **language** - Found in: `beefreeSDK.mdc`
+- **large** - Found in: `react.mdc`, `rust.mdc`
+- **last_name** - Found in: `beefreeSDK.mdc`
+- **latest** - Found in: `gitflow.mdc`
+- **layout** - Found in: `nativescript.mdc`, `python.mdc`, `rust.mdc`
+- **layouts** - Found in: `nativescript.mdc`, `svelte.mdc`
+- **lazy** - Found in: `nextjs.mdc`, `react.mdc`, `svelte.mdc`, `vue.mdc`
+- **leaks** - Found in: `cpp.mdc`, `nativescript.mdc`
+- **leave** - Found in: `cpp.mdc`
+- **left** - Found in: `beefreeSDK.mdc`
+- **length** - Found in: `python.mdc`
+- **let** - Found in: `nativescript.mdc`
+- **level** - Found in: `cpp.mdc`
+- **leverage** - Found in: `nativescript.mdc`
+- **lib** - Found in: `cpp.mdc`, `nextjs.mdc`, `rust.mdc`
+- **libraries** - Found in: `cpp.mdc`, `react.mdc`, `svelte.mdc`
+- **library** - Found in: `cpp.mdc`
+- **lifecycle** - Found in: `nativescript.mdc`, `svelte.mdc`, `vue.mdc`
+- **lightweight** - Found in: `rust.mdc`
+- **like** - Found in: `cpp.mdc`, `nativescript.mdc`
+- **limiting** - Found in: `fastapi.mdc`, `node-express.mdc`, `python.mdc`
+- **line** - Found in: `python.mdc`, `tailwind.mdc`
+- **linear** - Found in: `nativescript.mdc`
+- **lines** - Found in: `cpp.mdc`, `nativescript.mdc`
+- **link** - Found in: `beefreeSDK.mdc`
+- **links** - Found in: `beefreeSDK.mdc`, `codequality.mdc`
+- **lint** - Found in: `rust.mdc`
+- **listen** - Found in: `beefreeSDK.mdc`
+- **lists** - Found in: `react.mdc`
+- **llms** - Found in: `medusa.mdc`
+- **load** - Found in: `beefreeSDK.mdc`, `rust.mdc`
+- **loading** - Found in: `beefreeSDK.mdc`, `database.mdc`, `nextjs.mdc`, `react.mdc`, `rust.mdc` and 2 more
+- **local** - Found in: `react.mdc`, `rust.mdc`
+- **localStorage** - Found in: `beefreeSDK.mdc`
+- **localhost** - Found in: `beefreeSDK.mdc`
+- **localnet** - Found in: `rust.mdc`
+- **locate** - Found in: `typescript.mdc`
+- **lock** - Found in: `rust.mdc`
+- **lock_guard** - Found in: `cpp.mdc`
+- **log** - Found in: `beefreeSDK.mdc`
+- **logMessages** - Found in: `rust.mdc`
+- **logging** - Found in: `fastapi.mdc`, `node-express.mdc`, `python.mdc`
+- **logic** - Found in: `beefreeSDK.mdc`, `clean-code.mdc`, `react.mdc`, `rust.mdc`, `svelte.mdc` and 1 more
+- **logical** - Found in: `clean-code.mdc`, `cpp.mdc`
+- **logically** - Found in: `cpp.mdc`
+- **loginV2** - Found in: `beefreeSDK.mdc`
+- **logs** - Found in: `rust.mdc`
+- **longer** - Found in: `beefreeSDK.mdc`
+- **loops** - Found in: `cpp.mdc`, `rust.mdc`
+- **loss** - Found in: `beefreeSDK.mdc`
+- **lowercase** - Found in: `nextjs.mdc`
+
+### M
+
+- **MAJOR** - Found in: `gitflow.mdc`
+- **MINOR** - Found in: `gitflow.mdc`
+- **Magic** - Found in: `clean-code.mdc`
+- **Main** - Found in: `gitflow.mdc`
+- **Maintain** - Found in: `clean-code.mdc`, `rust.mdc`
+- **Maintenance** - Found in: `clean-code.mdc`, `gitflow.mdc`
+- **Make** - Found in: `clean-code.mdc`, `codequality.mdc`, `cpp.mdc`
+- **Makefile** - Found in: `cpp.mdc`
+- **Management** - Found in: `cpp.mdc`, `nextjs.mdc`, `react.mdc`, `svelte.mdc`, `vue.mdc`
+- **Manual** - Found in: `rust.mdc`
+- **Mark** - Found in: `nextjs.mdc`
+- **Maximum** - Found in: `python.mdc`
+- **Meaningful** - Found in: `clean-code.mdc`
+- **Medusa** - Found in: `medusa.mdc`
+- **MedusaError** - Found in: `medusa.mdc`
+- **MedusaService** - Found in: `medusa.mdc`
+- **Memory** - Found in: `cpp.mdc`
+- **Merge** - Found in: `beefreeSDK.mdc`, `gitflow.mdc`
+- **Message** - Found in: `beefreeSDK.mdc`
+- **Messages** - Found in: `gitflow.mdc`
+- **Minimize** - Found in: `nativescript.mdc`, `nextjs.mdc`, `rust.mdc`, `tailwind.mdc`
+- **Mocha** - Found in: `rust.mdc`
+- **Model** - Found in: `medusa.mdc`
+- **Models** - Found in: `database.mdc`, `fastapi.mdc`
+- **Module** - Found in: `typescript.mdc`
+- **Monitor** - Found in: `database.mdc`, `fastapi.mdc`, `python.mdc`, `tailwind.mdc`
+- **Move** - Found in: `clean-code.mdc`
+- **Must** - Found in: `gitflow.mdc`
+- **Mut** - Found in: `rust.mdc`
+- **MyCustomDelegate** - Found in: `nativescript.mdc`
+- **MyProgram** - Found in: `rust.mdc`
+- **macros** - Found in: `cpp.mdc`, `rust.mdc`
+- **made** - Found in: `beefreeSDK.mdc`, `codequality.mdc`
+- **magic** - Found in: `cpp.mdc`
+- **main** - Found in: `beefreeSDK.mdc`, `gitflow.mdc`, `rust.mdc`
+- **mainnet** - Found in: `rust.mdc`
+- **maintainability** - Found in: `beefreeSDK.mdc`, `nativescript.mdc`
+- **maintainable** - Found in: `clean-code.mdc`
+- **make** - Found in: `clean-code.mdc`, `codequality.mdc`, `medusa.mdc`
+- **manage** - Found in: `beefreeSDK.mdc`
+- **management** - Found in: `beefreeSDK.mdc`, `cpp.mdc`, `fastapi.mdc`, `nativescript.mdc`, `node-express.mdc` and 3 more
+- **manipulation** - Found in: `nativescript.mdc`
+- **manual** - Found in: `rust.mdc`
+- **map** - Found in: `cpp.mdc`
+- **mapped** - Found in: `typescript.mdc`
+- **margin** - Found in: `beefreeSDK.mdc`, `tailwind.mdc`
+- **markup** - Found in: `svelte.mdc`
+- **master** - Found in: `gitflow.mdc`
+- **math** - Found in: `rust.mdc`
+- **mdc** - Found in: `beefreeSDK.mdc`, `clean-code.mdc`, `codequality.mdc`, `cpp.mdc`, `database.mdc` and 13 more
+- **meaningful** - Found in: `clean-code.mdc`
+- **medusa** - Found in: `medusa.mdc`
+- **medusajs** - Found in: `medusa.mdc`
+- **member** - Found in: `cpp.mdc`
+- **memo** - Found in: `react.mdc`
+- **memoization** - Found in: `react.mdc`
+- **memory** - Found in: `cpp.mdc`, `nativescript.mdc`, `rust.mdc`
+- **merge** - Found in: `beefreeSDK.mdc`, `gitflow.mdc`
+- **mergeTags** - Found in: `beefreeSDK.mdc`
+- **merges** - Found in: `gitflow.mdc`
+- **merging** - Found in: `gitflow.mdc`
+- **message** - Found in: `beefreeSDK.mdc`
+- **messages** - Found in: `beefreeSDK.mdc`, `clean-code.mdc`, `python.mdc`, `react.mdc`
+- **meta** - Found in: `beefreeSDK.mdc`, `vue.mdc`
+- **metal** - Found in: `rust.mdc`
+- **method** - Found in: `beefreeSDK.mdc`
+- **methods** - Found in: `cpp.mdc`, `fastapi.mdc`, `medusa.mdc`, `nativescript.mdc`, `svelte.mdc` and 2 more
+- **metrics** - Found in: `database.mdc`, `fastapi.mdc`
+- **mid** - Found in: `rust.mdc`
+- **middleware** - Found in: `fastapi.mdc`, `node-express.mdc`
+- **migrations** - Found in: `database.mdc`, `fastapi.mdc`, `node-express.mdc`, `python.mdc`
+- **mind** - Found in: `tailwind.mdc`
+- **minimal** - Found in: `vue.mdc`
+- **minimize** - Found in: `nativescript.mdc`
+- **minimum** - Found in: `gitflow.mdc`
+- **missing** - Found in: `gitflow.mdc`
+- **mistakes** - Found in: `codequality.mdc`
+- **mobile** - Found in: `nativescript.mdc`, `tailwind.mdc`
+- **mock** - Found in: `python.mdc`, `react.mdc`
+- **mockX** - Found in: `cpp.mdc`
+- **mocking** - Found in: `fastapi.mdc`, `node-express.mdc`, `python.mdc`, `svelte.mdc`, `vue.mdc`
+- **mode** - Found in: `tailwind.mdc`, `typescript.mdc`
+- **model** - Found in: `database.mdc`, `medusa.mdc`, `vue.mdc`
+- **models** - Found in: `fastapi.mdc`, `medusa.mdc`, `python.mdc`
+- **modern** - Found in: `cpp.mdc`, `fastapi.mdc`, `medusa.mdc`, `python.mdc`, `react.mdc` and 4 more
+- **modifications** - Found in: `codequality.mdc`
+- **modifying** - Found in: `nativescript.mdc`
+- **modular** - Found in: `cpp.mdc`, `nativescript.mdc`, `svelte.mdc`, `vue.mdc`
+- **module** - Found in: `cpp.mdc`, `fastapi.mdc`, `medusa.mdc`, `node-express.mdc`, `python.mdc` and 1 more
+- **modules** - Found in: `python.mdc`, `rust.mdc`
+- **monitor** - Found in: `beefreeSDK.mdc`
+- **monitoring** - Found in: `fastapi.mdc`, `node-express.mdc`
+- **more** - Found in: `nativescript.mdc`
+- **msg** - Found in: `rust.mdc`
+- **multiple** - Found in: `beefreeSDK.mdc`, `codequality.mdc`, `cpp.mdc`
+- **must** - Found in: `gitflow.mdc`
+- **mut** - Found in: `rust.mdc`
+- **mutex** - Found in: `cpp.mdc`
+
+### N
+
+- **Name** - Found in: `beefreeSDK.mdc`, `cpp.mdc`, `nativescript.mdc`
+- **Names** - Found in: `clean-code.mdc`
+- **Naming** - Found in: `gitflow.mdc`, `nativescript.mdc`, `typescript.mdc`
+- **NativeClass** - Found in: `nativescript.mdc`
+- **NativeScript** - Found in: `nativescript.mdc`
+- **Network** - Found in: `rust.mdc`
+- **Never** - Found in: `beefreeSDK.mdc`, `codequality.mdc`, `gitflow.mdc`, `rust.mdc`
+- **New** - Found in: `gitflow.mdc`
+- **Next** - Found in: `nextjs.mdc`
+- **No** - Found in: `codequality.mdc`, `gitflow.mdc`
+- **Node** - Found in: `node-express.mdc`
+- **Nomenclature** - Found in: `cpp.mdc`
+- **None** - Found in: `python.mdc`
+- **Numbers** - Found in: `clean-code.mdc`
+- **name** - Found in: `beefreeSDK.mdc`, `gitflow.mdc`, `nativescript.mdc`
+- **named** - Found in: `clean-code.mdc`, `cpp.mdc`
+- **names** - Found in: `clean-code.mdc`, `cpp.mdc`, `medusa.mdc`, `typescript.mdc`
+- **namespace** - Found in: `cpp.mdc`
+- **namespaces** - Found in: `cpp.mdc`
+- **naming** - Found in: `clean-code.mdc`, `database.mdc`, `python.mdc`, `react.mdc`, `svelte.mdc` and 2 more
+- **native** - Found in: `beefreeSDK.mdc`, `nativescript.mdc`
+- **nativescript** - Found in: `nativescript.mdc`
+- **navigating** - Found in: `beefreeSDK.mdc`
+- **navigation** - Found in: `react.mdc`, `svelte.mdc`, `vue.mdc`
+- **necessary** - Found in: `cpp.mdc`, `react.mdc`, `typescript.mdc`
+- **needed** - Found in: `beefreeSDK.mdc`, `codequality.mdc`, `nativescript.mdc`, `nextjs.mdc`, `react.mdc` and 1 more
+- **needs** - Found in: `clean-code.mdc`
+- **nested** - Found in: `clean-code.mdc`, `react.mdc`
+- **nesting** - Found in: `cpp.mdc`, `nativescript.mdc`
+- **never** - Found in: `rust.mdc`
+- **new** - Found in: `beefreeSDK.mdc`, `gitflow.mdc`, `nativescript.mdc`
+- **nextjs** - Found in: `nextjs.mdc`
+- **node** - Found in: `node-express.mdc`, `rust.mdc`
+- **non** - Found in: `clean-code.mdc`, `cpp.mdc`, `nextjs.mdc`
+- **normalization** - Found in: `database.mdc`
+- **not** - Found in: `beefreeSDK.mdc`, `codequality.mdc`, `cpp.mdc`, `nativescript.mdc`, `rust.mdc`
+- **now** - Found in: `beefreeSDK.mdc`
+- **npm** - Found in: `beefreeSDK.mdc`
+- **null** - Found in: `beefreeSDK.mdc`, `cpp.mdc`, `typescript.mdc`
+- **nullptr** - Found in: `cpp.mdc`
+- **number** - Found in: `beefreeSDK.mdc`, `gitflow.mdc`
+- **numbers** - Found in: `cpp.mdc`, `gitflow.mdc`
+
+### O
+
+- **OAuth** - Found in: `node-express.mdc`, `python.mdc`
+- **OAuth2** - Found in: `fastapi.mdc`
+- **ODM** - Found in: `node-express.mdc`
+- **ODR** - Found in: `cpp.mdc`
+- **ORM** - Found in: `fastapi.mdc`, `node-express.mdc`, `python.mdc`
+- **OWASP** - Found in: `python.mdc`
+- **ObjCProtocols** - Found in: `nativescript.mdc`
+- **Observable** - Found in: `nativescript.mdc`
+- **ObservableArray** - Found in: `nativescript.mdc`
+- **Only** - Found in: `gitflow.mdc`, `medusa.mdc`, `nativescript.mdc`
+- **OpenAPI** - Found in: `fastapi.mdc`
+- **Optimization** - Found in: `beefreeSDK.mdc`, `nativescript.mdc`
+- **Optimize** - Found in: `nativescript.mdc`, `nextjs.mdc`, `tailwind.mdc`
+- **Optional** - Found in: `beefreeSDK.mdc`, `python.mdc`
+- **Options** - Found in: `vue.mdc`
+- **Organization** - Found in: `beefreeSDK.mdc`, `react.mdc`, `typescript.mdc`
+- **Organize** - Found in: `clean-code.mdc`, `cpp.mdc`, `nativescript.mdc`, `python.mdc`, `rust.mdc`
+- **Other** - Found in: `beefreeSDK.mdc`
+- **Otherwise** - Found in: `cpp.mdc`
+- **Over** - Found in: `clean-code.mdc`
+- **object** - Found in: `cpp.mdc`, `typescript.mdc`
+- **obvious** - Found in: `clean-code.mdc`
+- **off** - Found in: `rust.mdc`
+- **official** - Found in: `beefreeSDK.mdc`
+- **onAutoSave** - Found in: `beefreeSDK.mdc`
+- **onChange** - Found in: `beefreeSDK.mdc`
+- **onError** - Found in: `beefreeSDK.mdc`
+- **onSave** - Found in: `beefreeSDK.mdc`
+- **onSend** - Found in: `beefreeSDK.mdc`
+- **one** - Found in: `clean-code.mdc`, `cpp.mdc`, `medusa.mdc`
+- **ones** - Found in: `react.mdc`
+- **only** - Found in: `beefreeSDK.mdc`, `medusa.mdc`, `react.mdc`
+- **opacity** - Found in: `tailwind.mdc`
+- **operations** - Found in: `beefreeSDK.mdc`, `cpp.mdc`, `fastapi.mdc`, `gitflow.mdc`, `node-express.mdc` and 4 more
+- **optimal** - Found in: `nativescript.mdc`
+- **optimization** - Found in: `database.mdc`, `fastapi.mdc`, `node-express.mdc`, `python.mdc`, `svelte.mdc` and 1 more
+- **optimizations** - Found in: `nativescript.mdc`
+- **optimize** - Found in: `react.mdc`
+- **optional** - Found in: `beefreeSDK.mdc`, `cpp.mdc`
+- **oracles** - Found in: `rust.mdc`
+- **organization** - Found in: `fastapi.mdc`, `node-express.mdc`
+- **organize** - Found in: `cpp.mdc`
+- **organized** - Found in: `fastapi.mdc`, `nativescript.mdc`, `node-express.mdc`, `svelte.mdc`, `tailwind.mdc` and 1 more
+- **organizing** - Found in: `typescript.mdc`
+- **oriented** - Found in: `gitflow.mdc`
+- **other** - Found in: `beefreeSDK.mdc`, `codequality.mdc`, `cpp.mdc`, `medusa.mdc`
+- **out** - Found in: `rust.mdc`
+- **output** - Found in: `cpp.mdc`
+- **over** - Found in: `cpp.mdc`, `python.mdc`, `react.mdc`, `tailwind.mdc`, `typescript.mdc` and 1 more
+- **overhead** - Found in: `nativescript.mdc`
+- **overloads** - Found in: `typescript.mdc`
+
+### P
+
+- **PATCH** - Found in: `gitflow.mdc`
+- **PDA** - Found in: `rust.mdc`
+- **PDAs** - Found in: `rust.mdc`
+- **PEP** - Found in: `python.mdc`
+- **PORT** - Found in: `beefreeSDK.mdc`
+- **POST** - Found in: `beefreeSDK.mdc`
+- **PR** - Found in: `gitflow.mdc`, `rust.mdc`
+- **Package** - Found in: `beefreeSDK.mdc`
+- **Parameters** - Found in: `beefreeSDK.mdc`
+- **PascalCase** - Found in: `cpp.mdc`, `python.mdc`, `typescript.mdc`
+- **Pass** - Found in: `beefreeSDK.mdc`
+- **Patterns** - Found in: `rust.mdc`, `typescript.mdc`
+- **Pay** - Found in: `codequality.mdc`
+- **Performance** - Found in: `beefreeSDK.mdc`, `database.mdc`, `fastapi.mdc`, `nativescript.mdc`, `nextjs.mdc` and 7 more
+- **Pin** - Found in: `python.mdc`
+- **Pinia** - Found in: `vue.mdc`
+- **Place** - Found in: `nativescript.mdc`, `nextjs.mdc`, `python.mdc`, `rust.mdc`, `typescript.mdc`
+- **Please** - Found in: `beefreeSDK.mdc`
+- **Practices** - Found in: `beefreeSDK.mdc`, `database.mdc`, `fastapi.mdc`, `nativescript.mdc`, `nextjs.mdc` and 8 more
+- **Prefer** - Found in: `cpp.mdc`, `nextjs.mdc`, `rust.mdc`, `typescript.mdc`
+- **Prefix** - Found in: `nativescript.mdc`, `typescript.mdc`
+- **Preserve** - Found in: `codequality.mdc`
+- **Prevent** - Found in: `rust.mdc`
+- **Principles** - Found in: `cpp.mdc`
+- **Prisma** - Found in: `database.mdc`
+- **Process** - Found in: `beefreeSDK.mdc`, `gitflow.mdc`
+- **Profile** - Found in: `react.mdc`, `rust.mdc`
+- **Program** - Found in: `rust.mdc`
+- **ProgramError** - Found in: `rust.mdc`
+- **Programming** - Found in: `cpp.mdc`
+- **Project** - Found in: `cpp.mdc`, `fastapi.mdc`, `nextjs.mdc`, `node-express.mdc`, `python.mdc` and 1 more
+- **Promise** - Found in: `typescript.mdc`
+- **Promises** - Found in: `typescript.mdc`
+- **Properly** - Found in: `beefreeSDK.mdc`
+- **Props** - Found in: `typescript.mdc`
+- **Protection** - Found in: `gitflow.mdc`
+- **Protocol** - Found in: `python.mdc`
+- **Provide** - Found in: `codequality.mdc`, `react.mdc`
+- **Proxy** - Found in: `beefreeSDK.mdc`
+- **Pull** - Found in: `gitflow.mdc`
+- **Pydantic** - Found in: `fastapi.mdc`
+- **Python** - Found in: `fastapi.mdc`, `python.mdc`
+- **package** - Found in: `beefreeSDK.mdc`, `nativescript.mdc`, `python.mdc`
+- **packed** - Found in: `rust.mdc`
+- **padding** - Found in: `tailwind.mdc`
+- **pageHtml** - Found in: `beefreeSDK.mdc`
+- **pageJson** - Found in: `beefreeSDK.mdc`
+- **pages** - Found in: `svelte.mdc`
+- **pagination** - Found in: `database.mdc`, `python.mdc`
+- **paired** - Found in: `nativescript.mdc`
+- **palette** - Found in: `tailwind.mdc`
+- **panic** - Found in: `rust.mdc`
+- **parallel** - Found in: `nextjs.mdc`, `python.mdc`
+- **parallelism** - Found in: `cpp.mdc`
+- **parameter** - Found in: `beefreeSDK.mdc`, `cpp.mdc`
+- **parameters** - Found in: `beefreeSDK.mdc`, `cpp.mdc`, `python.mdc`, `svelte.mdc`
+- **params** - Found in: `vue.mdc`
+- **parse** - Found in: `beefreeSDK.mdc`
+- **party** - Found in: `cpp.mdc`
+- **pass** - Found in: `cpp.mdc`, `gitflow.mdc`
+- **passed** - Found in: `medusa.mdc`
+- **passing** - Found in: `beefreeSDK.mdc`
+- **password** - Found in: `fastapi.mdc`, `node-express.mdc`
+- **passwords** - Found in: `python.mdc`
+- **patch** - Found in: `gitflow.mdc`
+- **pattern** - Found in: `python.mdc`, `typescript.mdc`
+- **patterns** - Found in: `fastapi.mdc`, `nativescript.mdc`, `python.mdc`, `react.mdc`, `svelte.mdc` and 2 more
+- **performance** - Found in: `database.mdc`, `fastapi.mdc`, `nativescript.mdc`, `python.mdc`, `react.mdc`
+- **performing** - Found in: `beefreeSDK.mdc`, `gitflow.mdc`
+- **permissions** - Found in: `database.mdc`
+- **persistence** - Found in: `beefreeSDK.mdc`
+- **personalization** - Found in: `beefreeSDK.mdc`
+- **plain** - Found in: `nativescript.mdc`
+- **platform** - Found in: `nativescript.mdc`
+- **plugin** - Found in: `beefreeSDK.mdc`, `tailwind.mdc`
+- **point** - Found in: `rust.mdc`
+- **pointers** - Found in: `cpp.mdc`
+- **policies** - Found in: `database.mdc`
+- **pooling** - Found in: `database.mdc`, `fastapi.mdc`, `node-express.mdc`, `python.mdc`
+- **position** - Found in: `beefreeSDK.mdc`
+- **possible** - Found in: `beefreeSDK.mdc`, `cpp.mdc`, `nextjs.mdc`, `react.mdc`
+- **possibly** - Found in: `cpp.mdc`
+- **post** - Found in: `beefreeSDK.mdc`
+- **practices** - Found in: `beefreeSDK.mdc`, `database.mdc`, `fastapi.mdc`, `medusa.mdc`, `nativescript.mdc` and 9 more
+- **pre** - Found in: `python.mdc`
+- **prefer** - Found in: `rust.mdc`, `typescript.mdc`
+- **presenting** - Found in: `codequality.mdc`
+- **preserving** - Found in: `codequality.mdc`
+- **prevent** - Found in: `beefreeSDK.mdc`, `nativescript.mdc`
+- **primary** - Found in: `medusa.mdc`
+- **primaryButtonStyle** - Found in: `nativescript.mdc`
+- **primaryKey** - Found in: `medusa.mdc`
+- **primitive** - Found in: `cpp.mdc`
+- **principles** - Found in: `cpp.mdc`, `node-express.mdc`
+- **prisma** - Found in: `database.mdc`
+- **private** - Found in: `cpp.mdc`
+- **problem** - Found in: `cpp.mdc`
+- **process** - Found in: `beefreeSDK.mdc`, `node-express.mdc`, `rust.mdc`
+- **production** - Found in: `gitflow.mdc`, `python.mdc`, `rust.mdc`, `tailwind.mdc`
+- **program** - Found in: `rust.mdc`
+
+### Q
+
+- **Quality** - Found in: `clean-code.mdc`, `codequality.mdc`
+- **Queries** - Found in: `database.mdc`
+- **Query** - Found in: `medusa.mdc`
+- **quality** - Found in: `clean-code.mdc`
+- **queries** - Found in: `database.mdc`, `tailwind.mdc`
+- **query** - Found in: `database.mdc`, `fastapi.mdc`, `node-express.mdc`, `python.mdc`
+
+### R
+
+- **RAII** - Found in: `cpp.mdc`
+- **README** - Found in: `python.mdc`, `rust.mdc`
+- **REST** - Found in: `node-express.mdc`, `python.mdc`
+- **RESTful** - Found in: `python.mdc`
+- **RLS** - Found in: `database.mdc`
+- **RSC** - Found in: `nextjs.mdc`
+- **RadListView** - Found in: `nativescript.mdc`
+- **React** - Found in: `beefreeSDK.mdc`, `medusa.mdc`, `nativescript.mdc`, `nextjs.mdc`, `react.mdc` and 1 more
+- **Reactivity** - Found in: `svelte.mdc`
+- **Real** - Found in: `codequality.mdc`
+- **Realloc** - Found in: `rust.mdc`
+- **Reduce** - Found in: `cpp.mdc`
+- **Refactor** - Found in: `clean-code.mdc`
+- **Reference** - Found in: `beefreeSDK.mdc`
+- **Regularly** - Found in: `python.mdc`
+- **Release** - Found in: `gitflow.mdc`
+- **Repeat** - Found in: `clean-code.mdc`
+- **Replace** - Found in: `clean-code.mdc`
+- **Repository** - Found in: `typescript.mdc`
+- **Request** - Found in: `gitflow.mdc`
+- **Requests** - Found in: `gitflow.mdc`
+- **Require** - Found in: `gitflow.mdc`
+- **Required** - Found in: `beefreeSDK.mdc`, `gitflow.mdc`
+- **Resource** - Found in: `cpp.mdc`
+- **Resources** - Found in: `medusa.mdc`
+- **Responsibility** - Found in: `clean-code.mdc`
+- **Responsive** - Found in: `tailwind.mdc`
+- **Result** - Found in: `typescript.mdc`
+- **Return** - Found in: `python.mdc`
+- **Reuse** - Found in: `nativescript.mdc`
+- **Router** - Found in: `nextjs.mdc`, `vue.mdc`
+- **Routing** - Found in: `nextjs.mdc`, `svelte.mdc`, `vue.mdc`
+- **Rule** - Found in: `cpp.mdc`
+- **Rules** - Found in: `gitflow.mdc`, `medusa.mdc`, `react.mdc`
+- **Run** - Found in: `rust.mdc`
+- **Rust** - Found in: `rust.mdc`
+- **races** - Found in: `cpp.mdc`
+- **radius** - Found in: `beefreeSDK.mdc`
+- **randomness** - Found in: `rust.mdc`
+- **rate** - Found in: `fastapi.mdc`, `node-express.mdc`, `python.mdc`
+- **raw** - Found in: `cpp.mdc`
+- **react** - Found in: `beefreeSDK.mdc`, `react.mdc`
+- **reactive** - Found in: `nativescript.mdc`, `svelte.mdc`, `vue.mdc`
+- **reactivity** - Found in: `svelte.mdc`
+- **readable** - Found in: `clean-code.mdc`, `svelte.mdc`
+- **readers** - Found in: `react.mdc`
+- **readonly** - Found in: `typescript.mdc`
+- **ready** - Found in: `beefreeSDK.mdc`, `gitflow.mdc`
+- **real** - Found in: `codequality.mdc`, `database.mdc`
+- **reallocating** - Found in: `rust.mdc`
+- **reallocations** - Found in: `rust.mdc`
+- **recursion** - Found in: `rust.mdc`
+- **reduce** - Found in: `nativescript.mdc`, `rust.mdc`
+- **ref** - Found in: `beefreeSDK.mdc`, `vue.mdc`
+- **refactor** - Found in: `gitflow.mdc`
+- **refactoring** - Found in: `gitflow.mdc`
+- **reference** - Found in: `beefreeSDK.mdc`
+- **reflect** - Found in: `nativescript.mdc`
+- **refs** - Found in: `beefreeSDK.mdc`
+- **regardless** - Found in: `beefreeSDK.mdc`
+- **registry** - Found in: `rust.mdc`
+- **rejections** - Found in: `typescript.mdc`
+- **related** - Found in: `clean-code.mdc`, `cpp.mdc`, `react.mdc`, `tailwind.mdc`
+- **relation** - Found in: `database.mdc`
+- **relations** - Found in: `database.mdc`
+- **relationships** - Found in: `python.mdc`
+- **relative** - Found in: `python.mdc`
+- **release** - Found in: `gitflow.mdc`
+- **rely** - Found in: `rust.mdc`
+- **remove** - Found in: `codequality.mdc`
+- **render** - Found in: `react.mdc`
+- **rendering** - Found in: `nativescript.mdc`
+- **renders** - Found in: `react.mdc`
+- **rent** - Found in: `rust.mdc`
+- **repeated** - Found in: `clean-code.mdc`
+- **replacing** - Found in: `nativescript.mdc`
+- **replay** - Found in: `rust.mdc`
+- **repr** - Found in: `rust.mdc`
+- **req** - Found in: `beefreeSDK.mdc`, `cpp.mdc`
+- **request** - Found in: `cpp.mdc`, `fastapi.mdc`, `gitflow.mdc`, `node-express.mdc`, `python.mdc`
+- **requestAirdrop** - Found in: `rust.mdc`
+- **requested** - Found in: `codequality.mdc`
+- **requests** - Found in: `medusa.mdc`
+- **required** - Found in: `beefreeSDK.mdc`, `nativescript.mdc`
+- **requirements** - Found in: `python.mdc`
+- **requires** - Found in: `beefreeSDK.mdc`
+- **res** - Found in: `beefreeSDK.mdc`, `cpp.mdc`
+- **reset** - Found in: `rust.mdc`, `svelte.mdc`, `vue.mdc`
+- **resource** - Found in: `cpp.mdc`
+- **resources** - Found in: `beefreeSDK.mdc`
+- **respective** - Found in: `nativescript.mdc`
+- **response** - Found in: `beefreeSDK.mdc`, `cpp.mdc`, `fastapi.mdc`, `node-express.mdc`, `python.mdc`
+- **responses** - Found in: `python.mdc`
+- **responsive** - Found in: `nativescript.mdc`, `tailwind.mdc`
+- **restrictions** - Found in: `gitflow.mdc`
+- **results** - Found in: `cpp.mdc`
+- **retain** - Found in: `nativescript.mdc`
+- **retained** - Found in: `nativescript.mdc`
+- **retrieve** - Found in: `medusa.mdc`
+- **return** - Found in: `beefreeSDK.mdc`, `cpp.mdc`, `typescript.mdc`
+
+### S
+
+- **SDK** - Found in: `beefreeSDK.mdc`, `medusa.mdc`, `rust.mdc`
+- **SOL** - Found in: `rust.mdc`
+- **SOLID** - Found in: `cpp.mdc`
+- **SQLAlchemy** - Found in: `fastapi.mdc`, `python.mdc`
+- **SQLite** - Found in: `python.mdc`
+- **Sanitize** - Found in: `python.mdc`
+- **Save** - Found in: `beefreeSDK.mdc`
+- **Saved** - Found in: `beefreeSDK.mdc`
+- **Security** - Found in: `beefreeSDK.mdc`, `database.mdc`, `fastapi.mdc`, `node-express.mdc`, `python.mdc` and 1 more
+- **Semantic** - Found in: `gitflow.mdc`
+- **Separate** - Found in: `cpp.mdc`, `python.mdc`, `rust.mdc`
+- **Serde** - Found in: `rust.mdc`
+- **Serialization** - Found in: `rust.mdc`
+- **Server** - Found in: `beefreeSDK.mdc`, `nextjs.mdc`
+- **Service** - Found in: `medusa.mdc`
+- **Set** - Found in: `beefreeSDK.mdc`, `tailwind.mdc`
+- **Setup** - Found in: `beefreeSDK.mdc`, `database.mdc`, `node-express.mdc`, `tailwind.mdc`
+- **Share** - Found in: `clean-code.mdc`
+- **Show** - Found in: `beefreeSDK.mdc`, `nextjs.mdc`, `react.mdc`, `svelte.mdc`, `vue.mdc`
+- **Single** - Found in: `clean-code.mdc`, `codequality.mdc`
+- **Smart** - Found in: `clean-code.mdc`
+- **Solana** - Found in: `rust.mdc`
+- **Solid** - Found in: `nativescript.mdc`
+- **Source** - Found in: `gitflow.mdc`
+- **Special** - Found in: `beefreeSDK.mdc`
+- **Spin** - Found in: `rust.mdc`
+- **Split** - Found in: `react.mdc`
+- **StackLayout** - Found in: `nativescript.mdc`
+- **Standard** - Found in: `cpp.mdc`
+- **Start** - Found in: `beefreeSDK.mdc`, `cpp.mdc`
+- **Started** - Found in: `beefreeSDK.mdc`
+- **State** - Found in: `nextjs.mdc`, `react.mdc`, `svelte.mdc`, `vue.mdc`
+- **Storage** - Found in: `beefreeSDK.mdc`
+- **Store** - Found in: `beefreeSDK.mdc`, `python.mdc`
+- **Structure** - Found in: `clean-code.mdc`, `cpp.mdc`, `fastapi.mdc`, `nativescript.mdc`, `nextjs.mdc` and 6 more
+- **Style** - Found in: `beefreeSDK.mdc`, `nativescript.mdc`, `python.mdc`
+- **Styling** - Found in: `beefreeSDK.mdc`, `nativescript.mdc`, `tailwind.mdc`
+- **Subscribe** - Found in: `beefreeSDK.mdc`
+- **Suggestions** - Found in: `codequality.mdc`
+- **Summaries** - Found in: `codequality.mdc`
+- **Supabase** - Found in: `database.mdc`
+- **Supporting** - Found in: `gitflow.mdc`
+- **Suspense** - Found in: `nextjs.mdc`
+- **Svelte** - Found in: `nativescript.mdc`, `svelte.mdc`
+- **SvelteKit** - Found in: `svelte.mdc`
+- **System** - Found in: `typescript.mdc`
+- **safe** - Found in: `cpp.mdc`
+- **safety** - Found in: `beefreeSDK.mdc`, `cpp.mdc`, `typescript.mdc`
+- **same** - Found in: `codequality.mdc`
+- **sanitize** - Found in: `beefreeSDK.mdc`
+- **save** - Found in: `beefreeSDK.mdc`
+- **saveX** - Found in: `cpp.mdc`
+- **saved** - Found in: `beefreeSDK.mdc`
+- **saving** - Found in: `beefreeSDK.mdc`
+- **scaffold** - Found in: `rust.mdc`
+- **scale** - Found in: `beefreeSDK.mdc`
+- **scenarios** - Found in: `fastapi.mdc`, `node-express.mdc`, `python.mdc`, `react.mdc`, `typescript.mdc`
+- **scheduled** - Found in: `medusa.mdc`
+- **schema** - Found in: `beefreeSDK.mdc`, `database.mdc`
+- **scope** - Found in: `gitflow.mdc`, `nativescript.mdc`
+- **screen** - Found in: `react.mdc`, `tailwind.mdc`
+- **script** - Found in: `beefreeSDK.mdc`
+- **sdk** - Found in: `beefreeSDK.mdc`, `medusa.mdc`
+- **secure** - Found in: `beefreeSDK.mdc`
+- **security** - Found in: `beefreeSDK.mdc`, `database.mdc`, `fastapi.mdc`, `node-express.mdc`, `python.mdc`
+- **seed** - Found in: `rust.mdc`
+- **seeding** - Found in: `database.mdc`
+- **seeds** - Found in: `rust.mdc`
+- **selectedTemplate** - Found in: `beefreeSDK.mdc`
+- **selectors** - Found in: `nativescript.mdc`
+- **self** - Found in: `clean-code.mdc`
+- **semantic** - Found in: `python.mdc`, `react.mdc`, `tailwind.mdc`
+- **semicolons** - Found in: `gitflow.mdc`
+- **send** - Found in: `beefreeSDK.mdc`
+- **sender** - Found in: `rust.mdc`
+- **sending** - Found in: `medusa.mdc`
+- **senior** - Found in: `medusa.mdc`
+- **sensitive** - Found in: `beefreeSDK.mdc`, `database.mdc`
+- **separate** - Found in: `beefreeSDK.mdc`, `python.mdc`, `rust.mdc`
+- **separation** - Found in: `python.mdc`
+- **serialization** - Found in: `fastapi.mdc`
+- **serializer** - Found in: `rust.mdc`
+- **server** - Found in: `beefreeSDK.mdc`, `nextjs.mdc`
+- **service** - Found in: `medusa.mdc`
+- **services** - Found in: `nativescript.mdc`
+- **serving** - Found in: `node-express.mdc`
+- **session** - Found in: `fastapi.mdc`, `node-express.mdc`, `python.mdc`
+- **setInterval** - Found in: `nativescript.mdc`
+- **setItem** - Found in: `beefreeSDK.mdc`
+- **setState** - Found in: `nextjs.mdc`
+- **setTimeout** - Found in: `nativescript.mdc`
+- **setters** - Found in: `cpp.mdc`
+- **setup** - Found in: `database.mdc`, `nativescript.mdc`, `node-express.mdc`, `python.mdc`, `rust.mdc` and 2 more
+- **shadcn** - Found in: `tailwind.mdc`
+- **shaking** - Found in: `nativescript.mdc`
+- **share** - Found in: `rust.mdc`
+- **shared** - Found in: `nextjs.mdc`, `react.mdc`, `typescript.mdc`
+- **shared_ptr** - Found in: `cpp.mdc`
+- **short** - Found in: `cpp.mdc`
+- **should** - Found in: `clean-code.mdc`, `cpp.mdc`, `gitflow.mdc`, `medusa.mdc`, `nativescript.mdc`
+
+### T
+
+- **Tag** - Found in: `gitflow.mdc`
+- **Tags** - Found in: `beefreeSDK.mdc`
+- **Tailwind** - Found in: `nextjs.mdc`, `tailwind.mdc`
+- **TailwindCSS** - Found in: `medusa.mdc`, `nativescript.mdc`
+- **Template** - Found in: `beefreeSDK.mdc`
+- **Templates** - Found in: `beefreeSDK.mdc`
+- **Test** - Found in: `clean-code.mdc`, `fastapi.mdc`, `node-express.mdc`, `python.mdc`, `react.mdc` and 2 more
+- **Testing** - Found in: `clean-code.mdc`, `cpp.mdc`, `fastapi.mdc`, `node-express.mdc`, `python.mdc` and 4 more
+- **Themes** - Found in: `beefreeSDK.mdc`
+- **Then** - Found in: `cpp.mdc`
+- **These** - Found in: `gitflow.mdc`, `medusa.mdc`
+- **TinyPNG** - Found in: `nativescript.mdc`
+- **Tooling** - Found in: `svelte.mdc`, `vue.mdc`
+- **Track** - Found in: `beefreeSDK.mdc`, `nativescript.mdc`
+- **Tracking** - Found in: `beefreeSDK.mdc`
+- **Try** - Found in: `nativescript.mdc`
+- **Type** - Found in: `beefreeSDK.mdc`, `python.mdc`, `typescript.mdc`
+- **TypeScript** - Found in: `beefreeSDK.mdc`, `medusa.mdc`, `nextjs.mdc`, `react.mdc`, `rust.mdc` and 3 more
+- **TypeVar** - Found in: `python.mdc`
+- **Types** - Found in: `gitflow.mdc`
+- **Typography** - Found in: `tailwind.mdc`
+- **tagged** - Found in: `gitflow.mdc`
+- **tags** - Found in: `beefreeSDK.mdc`
+- **tailwind** - Found in: `nativescript.mdc`, `tailwind.mdc`
+- **tailwindcss** - Found in: `nativescript.mdc`
+- **target** - Found in: `rust.mdc`
+- **target_program** - Found in: `rust.mdc`
+- **targets** - Found in: `rust.mdc`
+- **task** - Found in: `cpp.mdc`
+- **tasks** - Found in: `fastapi.mdc`, `gitflow.mdc`, `python.mdc`
+- **tech** - Found in: `beefreeSDK.mdc`
+- **technical** - Found in: `beefreeSDK.mdc`, `clean-code.mdc`
+- **template** - Found in: `beefreeSDK.mdc`, `nativescript.mdc`, `vue.mdc`
+- **templateData** - Found in: `beefreeSDK.mdc`
+- **templateVersion** - Found in: `beefreeSDK.mdc`
+- **templates** - Found in: `beefreeSDK.mdc`, `python.mdc`
+- **test** - Found in: `cpp.mdc`, `fastapi.mdc`, `gitflow.mdc`, `node-express.mdc`, `rust.mdc`
+- **testing** - Found in: `beefreeSDK.mdc`, `python.mdc`, `svelte.mdc`, `tailwind.mdc`
+- **tests** - Found in: `clean-code.mdc`, `cpp.mdc`, `fastapi.mdc`, `gitflow.mdc`, `node-express.mdc` and 5 more
+- **text** - Found in: `beefreeSDK.mdc`, `medusa.mdc`, `react.mdc`, `tailwind.mdc`
+- **than** - Found in: `clean-code.mdc`, `codequality.mdc`, `cpp.mdc`
+- **that** - Found in: `clean-code.mdc`, `codequality.mdc`, `cpp.mdc`, `nativescript.mdc`, `typescript.mdc`
+- **the** - Found in: `beefreeSDK.mdc`, `clean-code.mdc`, `codequality.mdc`, `cpp.mdc`, `gitflow.mdc` and 5 more
+- **their** - Found in: `clean-code.mdc`, `nativescript.mdc`, `typescript.mdc`
+- **them** - Found in: `beefreeSDK.mdc`
+- **theme** - Found in: `tailwind.mdc`
+- **themes** - Found in: `beefreeSDK.mdc`
+- **then** - Found in: `beefreeSDK.mdc`
+- **there** - Found in: `codequality.mdc`
+- **these** - Found in: `clean-code.mdc`
+- **they** - Found in: `beefreeSDK.mdc`, `clean-code.mdc`, `typescript.mdc`
+- **thing** - Found in: `clean-code.mdc`
+- **third** - Found in: `cpp.mdc`
+- **thread** - Found in: `cpp.mdc`
+- **through** - Found in: `clean-code.mdc`, `gitflow.mdc`, `react.mdc`
+- **throughout** - Found in: `beefreeSDK.mdc`
+- **throw** - Found in: `beefreeSDK.mdc`, `medusa.mdc`
+- **throwing** - Found in: `medusa.mdc`
+- **tight** - Found in: `rust.mdc`
+- **time** - Found in: `cpp.mdc`, `database.mdc`
+- **timers** - Found in: `nativescript.mdc`
+- **timestamps** - Found in: `rust.mdc`
+- **title** - Found in: `beefreeSDK.mdc`
+- **together** - Found in: `clean-code.mdc`, `react.mdc`
+- **token** - Found in: `beefreeSDK.mdc`
+- **toml** - Found in: `python.mdc`, `rust.mdc`
+- **tools** - Found in: `nativescript.mdc`
+- **top** - Found in: `beefreeSDK.mdc`, `clean-code.mdc`
+- **track** - Found in: `beefreeSDK.mdc`
+- **tracking** - Found in: `beefreeSDK.mdc`
+- **traffic** - Found in: `node-express.mdc`
+- **transactions** - Found in: `database.mdc`, `fastapi.mdc`, `node-express.mdc`
+- **transform** - Found in: `cpp.mdc`, `medusa.mdc`
+- **transformation** - Found in: `medusa.mdc`
+- **transition** - Found in: `tailwind.mdc`
+- **transitions** - Found in: `svelte.mdc`
+- **tree** - Found in: `beefreeSDK.mdc`, `nativescript.mdc`
+- **truth** - Found in: `clean-code.mdc`
+- **try** - Found in: `beefreeSDK.mdc`, `python.mdc`, `typescript.mdc`
+- **try_from_slice_unchecked** - Found in: `rust.mdc`
+- **tsconfig** - Found in: `typescript.mdc`
+- **tsx** - Found in: `beefreeSDK.mdc`, `medusa.mdc`, `nativescript.mdc`, `nextjs.mdc`, `react.mdc` and 2 more
+- **txs** - Found in: `rust.mdc`
+- **txt** - Found in: `cpp.mdc`, `medusa.mdc`, `python.mdc`
+- **type** - Found in: `beefreeSDK.mdc`, `cpp.mdc`, `fastapi.mdc`, `gitflow.mdc`, `medusa.mdc` and 4 more
+- **typed** - Found in: `typescript.mdc`
+- **types** - Found in: `cpp.mdc`, `database.mdc`, `python.mdc`, `react.mdc`, `rust.mdc` and 3 more
+- **typescript** - Found in: `beefreeSDK.mdc`, `typescript.mdc`
+- **typing** - Found in: `beefreeSDK.mdc`, `medusa.mdc`, `python.mdc`, `svelte.mdc`
+- **typography** - Found in: `tailwind.mdc`
+
+### U
+
+- **UI** - Found in: `beefreeSDK.mdc`, `nativescript.mdc`, `nextjs.mdc`, `react.mdc`, `tailwind.mdc`
+- **UPPERCASE** - Found in: `cpp.mdc`
+- **UPPER_CASE** - Found in: `python.mdc`, `typescript.mdc`
+- **URL** - Found in: `cpp.mdc`
+- **US** - Found in: `beefreeSDK.mdc`
+- **Understanding** - Found in: `codequality.mdc`
+- **Unnecessary** - Found in: `codequality.mdc`
+- **Unsubscribe** - Found in: `beefreeSDK.mdc`
+- **Updates** - Found in: `codequality.mdc`
+- **Upload** - Found in: `rust.mdc`
+- **Usage** - Found in: `nativescript.mdc`
+- **Use** - Found in: `beefreeSDK.mdc`, `clean-code.mdc`, `cpp.mdc`, `database.mdc`, `fastapi.mdc` and 11 more
+- **User** - Found in: `beefreeSDK.mdc`
+- **Utils** - Found in: `vue.mdc`
+- **u128** - Found in: `rust.mdc`
+- **u32** - Found in: `rust.mdc`
+- **u64** - Found in: `rust.mdc`
+- **uid** - Found in: `beefreeSDK.mdc`
+- **unchecked** - Found in: `rust.mdc`
+- **under** - Found in: `rust.mdc`
+- **understanding** - Found in: `codequality.mdc`
+- **understood** - Found in: `clean-code.mdc`
+- **unexpected** - Found in: `beefreeSDK.mdc`
+- **unions** - Found in: `typescript.mdc`
+- **unique** - Found in: `rust.mdc`
+- **unique_ptr** - Found in: `cpp.mdc`
+- **unit** - Found in: `cpp.mdc`, `fastapi.mdc`, `node-express.mdc`, `react.mdc`, `svelte.mdc` and 1 more
+- **units** - Found in: `rust.mdc`
+- **universally** - Found in: `clean-code.mdc`
+- **unknown** - Found in: `beefreeSDK.mdc`, `typescript.mdc`
+- **unless** - Found in: `clean-code.mdc`, `codequality.mdc`, `typescript.mdc`
+- **unnecessary** - Found in: `react.mdc`, `svelte.mdc`, `vue.mdc`
+- **unordered_map** - Found in: `cpp.mdc`
+- **unrelated** - Found in: `codequality.mdc`
+- **unsafe** - Found in: `rust.mdc`
+- **unsubscribe** - Found in: `beefreeSDK.mdc`
+- **unused** - Found in: `rust.mdc`
+- **update** - Found in: `python.mdc`, `rust.mdc`
+- **updated** - Found in: `fastapi.mdc`, `python.mdc`
+- **updates** - Found in: `codequality.mdc`
+- **urgent** - Found in: `gitflow.mdc`
+- **url** - Found in: `beefreeSDK.mdc`
+- **usage** - Found in: `nativescript.mdc`, `rust.mdc`
+- **use** - Found in: `beefreeSDK.mdc`, `codequality.mdc`, `cpp.mdc`, `medusa.mdc`, `nativescript.mdc` and 2 more
+- **useCallback** - Found in: `react.mdc`
+- **useEffect** - Found in: `beefreeSDK.mdc`, `nextjs.mdc`, `react.mdc`
+- **useMemo** - Found in: `react.mdc`
+- **useReducer** - Found in: `react.mdc`
+- **useRef** - Found in: `beefreeSDK.mdc`
+- **useState** - Found in: `react.mdc`
+- **used** - Found in: `beefreeSDK.mdc`, `clean-code.mdc`, `medusa.mdc`, `nativescript.mdc`, `react.mdc` and 1 more
+- **user** - Found in: `beefreeSDK.mdc`, `codequality.mdc`, `gitflow.mdc`, `python.mdc`, `react.mdc`
+- **userProfileView** - Found in: `nativescript.mdc`
+- **users** - Found in: `beefreeSDK.mdc`
+- **using** - Found in: `beefreeSDK.mdc`, `cpp.mdc`, `nativescript.mdc`, `python.mdc`, `rust.mdc` and 1 more
+- **utf** - Found in: `beefreeSDK.mdc`
+- **utilities** - Found in: `nextjs.mdc`, `tailwind.mdc`
+- **utility** - Found in: `cpp.mdc`, `medusa.mdc`, `tailwind.mdc`, `typescript.mdc`
+- **utils** - Found in: `cpp.mdc`, `medusa.mdc`, `rust.mdc`
+
+### V
+
+- **V2** - Found in: `beefreeSDK.mdc`
+- **VRFs** - Found in: `rust.mdc`
+- **Validate** - Found in: `beefreeSDK.mdc`, `rust.mdc`
+- **Validation** - Found in: `nextjs.mdc`
+- **Variables** - Found in: `clean-code.mdc`
+- **Verify** - Found in: `codequality.mdc`, `rust.mdc`
+- **Version** - Found in: `clean-code.mdc`, `gitflow.mdc`
+- **Versioning** - Found in: `gitflow.mdc`
+- **View** - Found in: `beefreeSDK.mdc`
+- **Vite** - Found in: `svelte.mdc`, `vue.mdc`
+- **Vue** - Found in: `nativescript.mdc`, `vue.mdc`
+- **validate** - Found in: `rust.mdc`
+- **validated** - Found in: `rust.mdc`
+- **validation** - Found in: `cpp.mdc`, `fastapi.mdc`, `nextjs.mdc`, `node-express.mdc`, `python.mdc` and 4 more
+- **validations** - Found in: `cpp.mdc`
+- **validator** - Found in: `rust.mdc`
+- **value** - Found in: `beefreeSDK.mdc`, `clean-code.mdc`, `cpp.mdc`
+- **values** - Found in: `clean-code.mdc`, `cpp.mdc`, `svelte.mdc`
+- **variable** - Found in: `cpp.mdc`
+- **variables** - Found in: `cpp.mdc`, `fastapi.mdc`, `medusa.mdc`, `nativescript.mdc`, `node-express.mdc` and 4 more
+- **variant** - Found in: `cpp.mdc`
+- **variants** - Found in: `nativescript.mdc`, `tailwind.mdc`
+- **vector** - Found in: `cpp.mdc`
+- **venv** - Found in: `python.mdc`
+- **verb** - Found in: `cpp.mdc`
+- **verbs** - Found in: `cpp.mdc`, `typescript.mdc`
+- **verification** - Found in: `rust.mdc`
+- **verify** - Found in: `codequality.mdc`
+- **version** - Found in: `gitflow.mdc`, `tailwind.mdc`
+- **versioning** - Found in: `database.mdc`, `fastapi.mdc`, `node-express.mdc`, `python.mdc`
+- **versions** - Found in: `beefreeSDK.mdc`, `python.mdc`
+- **via** - Found in: `rust.mdc`
+- **viewport** - Found in: `beefreeSDK.mdc`
+- **views** - Found in: `python.mdc`
+- **virtual** - Found in: `python.mdc`
+- **visibility** - Found in: `nativescript.mdc`
+- **visible** - Found in: `codequality.mdc`
+- **visual** - Found in: `nativescript.mdc`
+- **void** - Found in: `cpp.mdc`
+- **vue** - Found in: `nativescript.mdc`, `vue.mdc`
+- **vulnerabilities** - Found in: `beefreeSDK.mdc`, `node-express.mdc`, `python.mdc`
+
+### W
+
+- **Wallet** - Found in: `rust.mdc`
+- **WebP** - Found in: `nextjs.mdc`
+- **When** - Found in: `cpp.mdc`, `medusa.mdc`, `nativescript.mdc`, `rust.mdc`
+- **Whitespace** - Found in: `codequality.mdc`
+- **Workflow** - Found in: `gitflow.mdc`, `medusa.mdc`, `python.mdc`, `rust.mdc`
+- **World** - Found in: `beefreeSDK.mdc`
+- **Wrap** - Found in: `nextjs.mdc`
+- **Write** - Found in: `clean-code.mdc`, `cpp.mdc`, `fastapi.mdc`, `node-express.mdc`, `python.mdc` and 4 more
+- **wallet** - Found in: `rust.mdc`
+- **wallets** - Found in: `rust.mdc`
+- **watchers** - Found in: `vue.mdc`
+- **way** - Found in: `clean-code.mdc`
+- **web** - Found in: `fastapi.mdc`, `medusa.mdc`, `react.mdc`, `svelte.mdc`, `tailwind.mdc` and 2 more
+- **webview** - Found in: `beefreeSDK.mdc`
+- **weight** - Found in: `tailwind.mdc`
+- **well** - Found in: `clean-code.mdc`, `cpp.mdc`
+- **what** - Found in: `clean-code.mdc`, `codequality.mdc`
+- **when** - Found in: `beefreeSDK.mdc`, `clean-code.mdc`, `codequality.mdc`, `cpp.mdc`, `gitflow.mdc` and 7 more
+- **whenever** - Found in: `cpp.mdc`
+- **where** - Found in: `beefreeSDK.mdc`, `cpp.mdc`, `nextjs.mdc`, `react.mdc`, `typescript.mdc`
+- **while** - Found in: `beefreeSDK.mdc`
+- **whitespace** - Found in: `codequality.mdc`
+- **why** - Found in: `clean-code.mdc`
+- **width** - Found in: `beefreeSDK.mdc`
+- **wisely** - Found in: `nativescript.mdc`
+- **with** - Found in: `beefreeSDK.mdc`, `clean-code.mdc`, `cpp.mdc`, `fastapi.mdc`, `gitflow.mdc` and 8 more
+- **within** - Found in: `cpp.mdc`
+- **without** - Found in: `codequality.mdc`
+- **wizard** - Found in: `nextjs.mdc`
+- **words** - Found in: `cpp.mdc`
+- **workflow** - Found in: `medusa.mdc`, `python.mdc`
+- **workflows** - Found in: `medusa.mdc`
+- **workspace** - Found in: `rust.mdc`
+- **writing** - Found in: `clean-code.mdc`
+- **wrong** - Found in: `beefreeSDK.mdc`
+
+### X
+
+- **xml** - Found in: `nativescript.mdc`
+
+### Y
+
+- **You** - Found in: `medusa.mdc`
+- **Yourself** - Found in: `clean-code.mdc`
+- **yarn** - Found in: `beefreeSDK.mdc`
+- **you** - Found in: `clean-code.mdc`, `cpp.mdc`
+- **your** - Found in: `beefreeSDK.mdc`
+- **your_client_id** - Found in: `beefreeSDK.mdc`
+- **your_client_id_here** - Found in: `beefreeSDK.mdc`
+- **your_client_secret** - Found in: `beefreeSDK.mdc`
+- **your_client_secret_here** - Found in: `beefreeSDK.mdc`
+- **your_package_name** - Found in: `python.mdc`
+
+### Z
+
+- **Zero** - Found in: `cpp.mdc`, `rust.mdc`
+- **Zod** - Found in: `nextjs.mdc`
+- **zero** - Found in: `rust.mdc`
+- **zero_copy** - Found in: `rust.mdc`
+
+### _
+
+- **__ANDROID__** - Found in: `nativescript.mdc`
+- **__APPLE__** - Found in: `nativescript.mdc`
+
+
+---
+*Generated: 2025-11-15T12:57:10.428055*

@@ -1,0 +1,204 @@
+# Index: rules
+
+**Path**: `rules/`
+
+## Overview
+
+This directory contains 1 file(s) and 178 subdirectory(ies).
+
+## Subdirectories
+
+- [`android-jetpack-compose-cursorrules-prompt-file/`](./android-jetpack-compose-cursorrules-prompt-file/index.md) - android-jetpack-compose-cursorrules-prompt-file subdirectory
+- [`angular-novo-elements-cursorrules-prompt-file/`](./angular-novo-elements-cursorrules-prompt-file/index.md) - angular-novo-elements-cursorrules-prompt-file subdirectory
+- [`angular-typescript-cursorrules-prompt-file/`](./angular-typescript-cursorrules-prompt-file/index.md) - angular-typescript-cursorrules-prompt-file subdirectory
+- [`ascii-simulation-game-cursorrules-prompt-file/`](./ascii-simulation-game-cursorrules-prompt-file/index.md) - ascii-simulation-game-cursorrules-prompt-file subdirectory
+- [`aspnet-abp-cursorrules-prompt-file/`](./aspnet-abp-cursorrules-prompt-file/index.md) - aspnet-abp-cursorrules-prompt-file subdirectory
+- [`astro-typescript-cursorrules-prompt-file/`](./astro-typescript-cursorrules-prompt-file/index.md) - astro-typescript-cursorrules-prompt-file subdirectory
+- [`beefreeSDK-nocode-content-editor-cursorrules-prompt-file/`](./beefreeSDK-nocode-content-editor-cursorrules-prompt-file/index.md) - beefreeSDK-nocode-content-editor-cursorrules-prompt-file subdirectory
+- [`chrome-extension-dev-js-typescript-cursorrules-pro/`](./chrome-extension-dev-js-typescript-cursorrules-pro/index.md) - chrome-extension-dev-js-typescript-cursorrules-pro subdirectory
+- [`code-guidelines-cursorrules-prompt-file/`](./code-guidelines-cursorrules-prompt-file/index.md) - code-guidelines-cursorrules-prompt-file subdirectory
+- [`code-pair-interviews/`](./code-pair-interviews/index.md) - code-pair-interviews subdirectory
+- [`code-style-consistency-cursorrules-prompt-file/`](./code-style-consistency-cursorrules-prompt-file/index.md) - code-style-consistency-cursorrules-prompt-file subdirectory
+- [`convex-cursorrules-prompt-file/`](./convex-cursorrules-prompt-file/index.md) - convex-cursorrules-prompt-file subdirectory
+- [`cpp-programming-guidelines-cursorrules-prompt-file/`](./cpp-programming-guidelines-cursorrules-prompt-file/index.md) - cpp-programming-guidelines-cursorrules-prompt-file subdirectory
+- [`cursor-ai-react-typescript-shadcn-ui-cursorrules-p/`](./cursor-ai-react-typescript-shadcn-ui-cursorrules-p/index.md) - cursor-ai-react-typescript-shadcn-ui-cursorrules-p subdirectory
+- [`cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/`](./cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/index.md) - cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup subdirectory
+- [`cursorrules-cursor-ai-wordpress-draft-macos-prompt/`](./cursorrules-cursor-ai-wordpress-draft-macos-prompt/index.md) - cursorrules-cursor-ai-wordpress-draft-macos-prompt subdirectory
+- [`cursorrules-file-cursor-ai-python-fastapi-api/`](./cursorrules-file-cursor-ai-python-fastapi-api/index.md) - cursorrules-file-cursor-ai-python-fastapi-api subdirectory
+- [`cypress-accessibility-testing-cursorrules-prompt-file/`](./cypress-accessibility-testing-cursorrules-prompt-file/index.md) - cypress-accessibility-testing-cursorrules-prompt-file subdirectory
+- [`cypress-api-testing-cursorrules-prompt-file/`](./cypress-api-testing-cursorrules-prompt-file/index.md) - cypress-api-testing-cursorrules-prompt-file subdirectory
+- [`cypress-defect-tracking-cursorrules-prompt-file/`](./cypress-defect-tracking-cursorrules-prompt-file/index.md) - cypress-defect-tracking-cursorrules-prompt-file subdirectory
+- [`cypress-e2e-testing-cursorrules-prompt-file/`](./cypress-e2e-testing-cursorrules-prompt-file/index.md) - cypress-e2e-testing-cursorrules-prompt-file subdirectory
+- [`cypress-integration-testing-cursorrules-prompt-file/`](./cypress-integration-testing-cursorrules-prompt-file/index.md) - cypress-integration-testing-cursorrules-prompt-file subdirectory
+- [`deno-integration-techniques-cursorrules-prompt-fil/`](./deno-integration-techniques-cursorrules-prompt-fil/index.md) - deno-integration-techniques-cursorrules-prompt-fil subdirectory
+- [`dragonruby-best-practices-cursorrules-prompt-file/`](./dragonruby-best-practices-cursorrules-prompt-file/index.md) - dragonruby-best-practices-cursorrules-prompt-file subdirectory
+- [`drupal-11-cursorrules-prompt-file/`](./drupal-11-cursorrules-prompt-file/index.md) - drupal-11-cursorrules-prompt-file subdirectory
+- [`elixir-engineer-guidelines-cursorrules-prompt-file/`](./elixir-engineer-guidelines-cursorrules-prompt-file/index.md) - elixir-engineer-guidelines-cursorrules-prompt-file subdirectory
+- [`elixir-phoenix-docker-setup-cursorrules-prompt-fil/`](./elixir-phoenix-docker-setup-cursorrules-prompt-fil/index.md) - elixir-phoenix-docker-setup-cursorrules-prompt-fil subdirectory
+- [`engineering-ticket-template-cursorrules-prompt-file/`](./engineering-ticket-template-cursorrules-prompt-file/index.md) - engineering-ticket-template-cursorrules-prompt-file subdirectory
+- [`es-module-nodejs-guidelines-cursorrules-prompt-fil/`](./es-module-nodejs-guidelines-cursorrules-prompt-fil/index.md) - es-module-nodejs-guidelines-cursorrules-prompt-fil subdirectory
+- [`flutter-app-expert-cursorrules-prompt-file/`](./flutter-app-expert-cursorrules-prompt-file/index.md) - flutter-app-expert-cursorrules-prompt-file subdirectory
+- [`flutter-riverpod-cursorrules-prompt-file/`](./flutter-riverpod-cursorrules-prompt-file/index.md) - flutter-riverpod-cursorrules-prompt-file subdirectory
+- [`gherkin-style-testing-cursorrules-prompt-file/`](./gherkin-style-testing-cursorrules-prompt-file/index.md) - gherkin-style-testing-cursorrules-prompt-file subdirectory
+- [`git-conventional-commit-messages/`](./git-conventional-commit-messages/index.md) - git-conventional-commit-messages subdirectory
+- [`github-code-quality-cursorrules-prompt-file/`](./github-code-quality-cursorrules-prompt-file/index.md) - github-code-quality-cursorrules-prompt-file subdirectory
+- [`github-cursorrules-prompt-file-instructions/`](./github-cursorrules-prompt-file-instructions/index.md) - github-cursorrules-prompt-file-instructions subdirectory
+- [`go-backend-scalability-cursorrules-prompt-file/`](./go-backend-scalability-cursorrules-prompt-file/index.md) - go-backend-scalability-cursorrules-prompt-file subdirectory
+- [`go-servemux-rest-api-cursorrules-prompt-file/`](./go-servemux-rest-api-cursorrules-prompt-file/index.md) - go-servemux-rest-api-cursorrules-prompt-file subdirectory
+- [`go-temporal-dsl-prompt-file/`](./go-temporal-dsl-prompt-file/index.md) - go-temporal-dsl-prompt-file subdirectory
+- [`graphical-apps-development-cursorrules-prompt-file/`](./graphical-apps-development-cursorrules-prompt-file/index.md) - graphical-apps-development-cursorrules-prompt-file subdirectory
+- [`how-to-documentation-cursorrules-prompt-file/`](./how-to-documentation-cursorrules-prompt-file/index.md) - how-to-documentation-cursorrules-prompt-file subdirectory
+- [`html-tailwind-css-javascript-cursorrules-prompt-fi/`](./html-tailwind-css-javascript-cursorrules-prompt-fi/index.md) - html-tailwind-css-javascript-cursorrules-prompt-fi subdirectory
+- [`htmx-basic-cursorrules-prompt-file/`](./htmx-basic-cursorrules-prompt-file/index.md) - htmx-basic-cursorrules-prompt-file subdirectory
+- [`htmx-django-cursorrules-prompt-file/`](./htmx-django-cursorrules-prompt-file/index.md) - htmx-django-cursorrules-prompt-file subdirectory
+- [`htmx-flask-cursorrules-prompt-file/`](./htmx-flask-cursorrules-prompt-file/index.md) - htmx-flask-cursorrules-prompt-file subdirectory
+- [`htmx-go-basic-cursorrules-prompt-file/`](./htmx-go-basic-cursorrules-prompt-file/index.md) - htmx-go-basic-cursorrules-prompt-file subdirectory
+- [`htmx-go-fiber-cursorrules-prompt-file/`](./htmx-go-fiber-cursorrules-prompt-file/index.md) - htmx-go-fiber-cursorrules-prompt-file subdirectory
+- [`java-general-purpose-cursorrules-prompt-file/`](./java-general-purpose-cursorrules-prompt-file/index.md) - java-general-purpose-cursorrules-prompt-file subdirectory
+- [`java-springboot-jpa-cursorrules-prompt-file/`](./java-springboot-jpa-cursorrules-prompt-file/index.md) - java-springboot-jpa-cursorrules-prompt-file subdirectory
+- [`javascript-astro-tailwind-css-cursorrules-prompt-f/`](./javascript-astro-tailwind-css-cursorrules-prompt-f/index.md) - javascript-astro-tailwind-css-cursorrules-prompt-f subdirectory
+- [`javascript-chrome-apis-cursorrules-prompt-file/`](./javascript-chrome-apis-cursorrules-prompt-file/index.md) - javascript-chrome-apis-cursorrules-prompt-file subdirectory
+- [`javascript-typescript-code-quality-cursorrules-pro/`](./javascript-typescript-code-quality-cursorrules-pro/index.md) - javascript-typescript-code-quality-cursorrules-pro subdirectory
+- [`jest-unit-testing-cursorrules-prompt-file/`](./jest-unit-testing-cursorrules-prompt-file/index.md) - jest-unit-testing-cursorrules-prompt-file subdirectory
+- [`knative-istio-typesense-gpu-cursorrules-prompt-fil/`](./knative-istio-typesense-gpu-cursorrules-prompt-fil/index.md) - knative-istio-typesense-gpu-cursorrules-prompt-fil subdirectory
+- [`kotlin-ktor-development-cursorrules-prompt-file/`](./kotlin-ktor-development-cursorrules-prompt-file/index.md) - kotlin-ktor-development-cursorrules-prompt-file subdirectory
+- [`kotlin-springboot-best-practices-cursorrules-prompt-file/`](./kotlin-springboot-best-practices-cursorrules-prompt-file/index.md) - kotlin-springboot-best-practices-cursorrules-prompt-file subdirectory
+- [`kubernetes-mkdocs-documentation-cursorrules-prompt/`](./kubernetes-mkdocs-documentation-cursorrules-prompt/index.md) - kubernetes-mkdocs-documentation-cursorrules-prompt subdirectory
+- [`laravel-php-83-cursorrules-prompt-file/`](./laravel-php-83-cursorrules-prompt-file/index.md) - laravel-php-83-cursorrules-prompt-file subdirectory
+- [`laravel-tall-stack-best-practices-cursorrules-prom/`](./laravel-tall-stack-best-practices-cursorrules-prom/index.md) - laravel-tall-stack-best-practices-cursorrules-prom subdirectory
+- [`linux-nvidia-cuda-python-cursorrules-prompt-file/`](./linux-nvidia-cuda-python-cursorrules-prompt-file/index.md) - linux-nvidia-cuda-python-cursorrules-prompt-file subdirectory
+- [`manifest-yaml-cursorrules-prompt-file/`](./manifest-yaml-cursorrules-prompt-file/index.md) - manifest-yaml-cursorrules-prompt-file subdirectory
+- [`medusa-cursorrules/`](./medusa-cursorrules/index.md) - medusa-cursorrules subdirectory
+- [`nativescript-cursorrules-prompt-file/`](./nativescript-cursorrules-prompt-file/index.md) - nativescript-cursorrules-prompt-file subdirectory
+- [`netlify-official-cursorrules-prompt-file/`](./netlify-official-cursorrules-prompt-file/index.md) - netlify-official-cursorrules-prompt-file subdirectory
+- [`next-type-llm/`](./next-type-llm/index.md) - next-type-llm subdirectory
+- [`nextjs-app-router-cursorrules-prompt-file/`](./nextjs-app-router-cursorrules-prompt-file/index.md) - nextjs-app-router-cursorrules-prompt-file subdirectory
+- [`nextjs-material-ui-tailwind-css-cursorrules-prompt/`](./nextjs-material-ui-tailwind-css-cursorrules-prompt/index.md) - nextjs-material-ui-tailwind-css-cursorrules-prompt subdirectory
+- [`nextjs-react-tailwind-cursorrules-prompt-file/`](./nextjs-react-tailwind-cursorrules-prompt-file/index.md) - nextjs-react-tailwind-cursorrules-prompt-file subdirectory
+- [`nextjs-react-typescript-cursorrules-prompt-file/`](./nextjs-react-typescript-cursorrules-prompt-file/index.md) - nextjs-react-typescript-cursorrules-prompt-file subdirectory
+- [`nextjs-seo-dev-cursorrules-prompt-file/`](./nextjs-seo-dev-cursorrules-prompt-file/index.md) - nextjs-seo-dev-cursorrules-prompt-file subdirectory
+- [`nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/`](./nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/index.md) - nextjs-supabase-shadcn-pwa-cursorrules-prompt-file subdirectory
+- [`nextjs-supabase-todo-app-cursorrules-prompt-file/`](./nextjs-supabase-todo-app-cursorrules-prompt-file/index.md) - nextjs-supabase-todo-app-cursorrules-prompt-file subdirectory
+- [`nextjs-tailwind-typescript-apps-cursorrules-prompt/`](./nextjs-tailwind-typescript-apps-cursorrules-prompt/index.md) - nextjs-tailwind-typescript-apps-cursorrules-prompt subdirectory
+- [`nextjs-typescript-app-cursorrules-prompt-file/`](./nextjs-typescript-app-cursorrules-prompt-file/index.md) - nextjs-typescript-app-cursorrules-prompt-file subdirectory
+- [`nextjs-typescript-cursorrules-prompt-file/`](./nextjs-typescript-cursorrules-prompt-file/index.md) - nextjs-typescript-cursorrules-prompt-file subdirectory
+- [`nextjs-typescript-tailwind-cursorrules-prompt-file/`](./nextjs-typescript-tailwind-cursorrules-prompt-file/index.md) - nextjs-typescript-tailwind-cursorrules-prompt-file subdirectory
+- [`nextjs-vercel-supabase-cursorrules-prompt-file/`](./nextjs-vercel-supabase-cursorrules-prompt-file/index.md) - nextjs-vercel-supabase-cursorrules-prompt-file subdirectory
+- [`nextjs-vercel-typescript-cursorrules-prompt-file/`](./nextjs-vercel-typescript-cursorrules-prompt-file/index.md) - nextjs-vercel-typescript-cursorrules-prompt-file subdirectory
+- [`nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/`](./nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/index.md) - nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file subdirectory
+- [`nodejs-mongodb-cursorrules-prompt-file-tutorial/`](./nodejs-mongodb-cursorrules-prompt-file-tutorial/index.md) - nodejs-mongodb-cursorrules-prompt-file-tutorial subdirectory
+- [`nodejs-mongodb-jwt-express-react-cursorrules-promp/`](./nodejs-mongodb-jwt-express-react-cursorrules-promp/index.md) - nodejs-mongodb-jwt-express-react-cursorrules-promp subdirectory
+- [`optimize-dry-solid-principles-cursorrules-prompt-f/`](./optimize-dry-solid-principles-cursorrules-prompt-f/index.md) - optimize-dry-solid-principles-cursorrules-prompt-f subdirectory
+- [`optimize-rell-blockchain-code-cursorrules-prompt-f/`](./optimize-rell-blockchain-code-cursorrules-prompt-f/index.md) - optimize-rell-blockchain-code-cursorrules-prompt-f subdirectory
+- [`pandas-scikit-learn-guide-cursorrules-prompt-file/`](./pandas-scikit-learn-guide-cursorrules-prompt-file/index.md) - pandas-scikit-learn-guide-cursorrules-prompt-file subdirectory
+- [`plasticode-telegram-api-cursorrules-prompt-file/`](./plasticode-telegram-api-cursorrules-prompt-file/index.md) - plasticode-telegram-api-cursorrules-prompt-file subdirectory
+- [`playwright-accessibility-testing-cursorrules-prompt-file/`](./playwright-accessibility-testing-cursorrules-prompt-file/index.md) - playwright-accessibility-testing-cursorrules-prompt-file subdirectory
+- [`playwright-api-testing-cursorrules-prompt-file/`](./playwright-api-testing-cursorrules-prompt-file/index.md) - playwright-api-testing-cursorrules-prompt-file subdirectory
+- [`playwright-defect-tracking-cursorrules-prompt-file/`](./playwright-defect-tracking-cursorrules-prompt-file/index.md) - playwright-defect-tracking-cursorrules-prompt-file subdirectory
+- [`playwright-e2e-testing-cursorrules-prompt-file/`](./playwright-e2e-testing-cursorrules-prompt-file/index.md) - playwright-e2e-testing-cursorrules-prompt-file subdirectory
+- [`playwright-integration-testing-cursorrules-prompt-file/`](./playwright-integration-testing-cursorrules-prompt-file/index.md) - playwright-integration-testing-cursorrules-prompt-file subdirectory
+- [`pr-template-cursorrules-prompt-file/`](./pr-template-cursorrules-prompt-file/index.md) - pr-template-cursorrules-prompt-file subdirectory
+- [`project-epic-template-cursorrules-prompt-file/`](./project-epic-template-cursorrules-prompt-file/index.md) - project-epic-template-cursorrules-prompt-file subdirectory
+- [`py-fast-api/`](./py-fast-api/index.md) - py-fast-api subdirectory
+- [`pyqt6-eeg-processing-cursorrules-prompt-file/`](./pyqt6-eeg-processing-cursorrules-prompt-file/index.md) - pyqt6-eeg-processing-cursorrules-prompt-file subdirectory
+- [`python--typescript-guide-cursorrules-prompt-file/`](./python--typescript-guide-cursorrules-prompt-file/index.md) - python--typescript-guide-cursorrules-prompt-file subdirectory
+- [`python-312-fastapi-best-practices-cursorrules-prom/`](./python-312-fastapi-best-practices-cursorrules-prom/index.md) - python-312-fastapi-best-practices-cursorrules-prom subdirectory
+- [`python-containerization-cursorrules-prompt-file/`](./python-containerization-cursorrules-prompt-file/index.md) - python-containerization-cursorrules-prompt-file subdirectory
+- [`python-cursorrules-prompt-file-best-practices/`](./python-cursorrules-prompt-file-best-practices/index.md) - python-cursorrules-prompt-file-best-practices subdirectory
+- [`python-developer-cursorrules-prompt-file/`](./python-developer-cursorrules-prompt-file/index.md) - python-developer-cursorrules-prompt-file subdirectory
+- [`python-django-best-practices-cursorrules-prompt-fi/`](./python-django-best-practices-cursorrules-prompt-fi/index.md) - python-django-best-practices-cursorrules-prompt-fi subdirectory
+- [`python-fastapi-best-practices-cursorrules-prompt-f/`](./python-fastapi-best-practices-cursorrules-prompt-f/index.md) - python-fastapi-best-practices-cursorrules-prompt-f subdirectory
+- [`python-fastapi-cursorrules-prompt-file/`](./python-fastapi-cursorrules-prompt-file/index.md) - python-fastapi-cursorrules-prompt-file subdirectory
+- [`python-fastapi-scalable-api-cursorrules-prompt-fil/`](./python-fastapi-scalable-api-cursorrules-prompt-fil/index.md) - python-fastapi-scalable-api-cursorrules-prompt-fil subdirectory
+- [`python-flask-json-guide-cursorrules-prompt-file/`](./python-flask-json-guide-cursorrules-prompt-file/index.md) - python-flask-json-guide-cursorrules-prompt-file subdirectory
+- [`python-github-setup-cursorrules-prompt-file/`](./python-github-setup-cursorrules-prompt-file/index.md) - python-github-setup-cursorrules-prompt-file subdirectory
+- [`python-llm-ml-workflow-cursorrules-prompt-file/`](./python-llm-ml-workflow-cursorrules-prompt-file/index.md) - python-llm-ml-workflow-cursorrules-prompt-file subdirectory
+- [`python-projects-guide-cursorrules-prompt-file/`](./python-projects-guide-cursorrules-prompt-file/index.md) - python-projects-guide-cursorrules-prompt-file subdirectory
+- [`pytorch-scikit-learn-cursorrules-prompt-file/`](./pytorch-scikit-learn-cursorrules-prompt-file/index.md) - pytorch-scikit-learn-cursorrules-prompt-file subdirectory
+- [`qa-bug-report-cursorrules-prompt-file/`](./qa-bug-report-cursorrules-prompt-file/index.md) - qa-bug-report-cursorrules-prompt-file subdirectory
+- [`qwik-basic-cursorrules-prompt-file/`](./qwik-basic-cursorrules-prompt-file/index.md) - qwik-basic-cursorrules-prompt-file subdirectory
+- [`qwik-tailwind-cursorrules-prompt-file/`](./qwik-tailwind-cursorrules-prompt-file/index.md) - qwik-tailwind-cursorrules-prompt-file subdirectory
+- [`r-cursorrules-prompt-file-best-practices/`](./r-cursorrules-prompt-file-best-practices/index.md) - r-cursorrules-prompt-file-best-practices subdirectory
+- [`rails-cursorrules-prompt-file/`](./rails-cursorrules-prompt-file/index.md) - rails-cursorrules-prompt-file subdirectory
+- [`react-chakra-ui-cursorrules-prompt-file/`](./react-chakra-ui-cursorrules-prompt-file/index.md) - react-chakra-ui-cursorrules-prompt-file subdirectory
+- [`react-components-creation-cursorrules-prompt-file/`](./react-components-creation-cursorrules-prompt-file/index.md) - react-components-creation-cursorrules-prompt-file subdirectory
+- [`react-graphql-apollo-client-cursorrules-prompt-file/`](./react-graphql-apollo-client-cursorrules-prompt-file/index.md) - react-graphql-apollo-client-cursorrules-prompt-file subdirectory
+- [`react-mobx-cursorrules-prompt-file/`](./react-mobx-cursorrules-prompt-file/index.md) - react-mobx-cursorrules-prompt-file subdirectory
+- [`react-native-expo-cursorrules-prompt-file/`](./react-native-expo-cursorrules-prompt-file/index.md) - react-native-expo-cursorrules-prompt-file subdirectory
+- [`react-native-expo-router-typescript-windows-cursorrules-prompt-file/`](./react-native-expo-router-typescript-windows-cursorrules-prompt-file/index.md) - react-native-expo-router-typescript-windows-cursorrules-prompt-file subdirectory
+- [`react-nextjs-ui-development-cursorrules-prompt-fil/`](./react-nextjs-ui-development-cursorrules-prompt-fil/index.md) - react-nextjs-ui-development-cursorrules-prompt-fil subdirectory
+- [`react-query-cursorrules-prompt-file/`](./react-query-cursorrules-prompt-file/index.md) - react-query-cursorrules-prompt-file subdirectory
+- [`react-redux-typescript-cursorrules-prompt-file/`](./react-redux-typescript-cursorrules-prompt-file/index.md) - react-redux-typescript-cursorrules-prompt-file subdirectory
+- [`react-styled-components-cursorrules-prompt-file/`](./react-styled-components-cursorrules-prompt-file/index.md) - react-styled-components-cursorrules-prompt-file subdirectory
+- [`react-typescript-nextjs-nodejs-cursorrules-prompt-/`](./react-typescript-nextjs-nodejs-cursorrules-prompt-/index.md) - react-typescript-nextjs-nodejs-cursorrules-prompt- subdirectory
+- [`react-typescript-symfony-cursorrules-prompt-file/`](./react-typescript-symfony-cursorrules-prompt-file/index.md) - react-typescript-symfony-cursorrules-prompt-file subdirectory
+- [`salesforce-apex-cursorrules-prompt-file/`](./salesforce-apex-cursorrules-prompt-file/index.md) - salesforce-apex-cursorrules-prompt-file subdirectory
+- [`scala-kafka-cursorrules-prompt-file/`](./scala-kafka-cursorrules-prompt-file/index.md) - scala-kafka-cursorrules-prompt-file subdirectory
+- [`solidity-foundry-cursorrules-prompt-file/`](./solidity-foundry-cursorrules-prompt-file/index.md) - solidity-foundry-cursorrules-prompt-file subdirectory
+- [`solidity-hardhat-cursorrules-prompt-file/`](./solidity-hardhat-cursorrules-prompt-file/index.md) - solidity-hardhat-cursorrules-prompt-file subdirectory
+- [`solidity-react-blockchain-apps-cursorrules-prompt-/`](./solidity-react-blockchain-apps-cursorrules-prompt-/index.md) - solidity-react-blockchain-apps-cursorrules-prompt- subdirectory
+- [`solidjs-basic-cursorrules-prompt-file/`](./solidjs-basic-cursorrules-prompt-file/index.md) - solidjs-basic-cursorrules-prompt-file subdirectory
+- [`solidjs-tailwind-cursorrules-prompt-file/`](./solidjs-tailwind-cursorrules-prompt-file/index.md) - solidjs-tailwind-cursorrules-prompt-file subdirectory
+- [`solidjs-typescript-cursorrules-prompt-file/`](./solidjs-typescript-cursorrules-prompt-file/index.md) - solidjs-typescript-cursorrules-prompt-file subdirectory
+- [`svelte-5-vs-svelte-4-cursorrules-prompt-file/`](./svelte-5-vs-svelte-4-cursorrules-prompt-file/index.md) - svelte-5-vs-svelte-4-cursorrules-prompt-file subdirectory
+- [`sveltekit-restful-api-tailwind-css-cursorrules-pro/`](./sveltekit-restful-api-tailwind-css-cursorrules-pro/index.md) - sveltekit-restful-api-tailwind-css-cursorrules-pro subdirectory
+- [`sveltekit-tailwindcss-typescript-cursorrules-promp/`](./sveltekit-tailwindcss-typescript-cursorrules-promp/index.md) - sveltekit-tailwindcss-typescript-cursorrules-promp subdirectory
+- [`sveltekit-typescript-guide-cursorrules-prompt-file/`](./sveltekit-typescript-guide-cursorrules-prompt-file/index.md) - sveltekit-typescript-guide-cursorrules-prompt-file subdirectory
+- [`swift-uikit-cursorrules-prompt-file/`](./swift-uikit-cursorrules-prompt-file/index.md) - swift-uikit-cursorrules-prompt-file subdirectory
+- [`swiftui-guidelines-cursorrules-prompt-file/`](./swiftui-guidelines-cursorrules-prompt-file/index.md) - swiftui-guidelines-cursorrules-prompt-file subdirectory
+- [`tailwind-css-nextjs-guide-cursorrules-prompt-file/`](./tailwind-css-nextjs-guide-cursorrules-prompt-file/index.md) - tailwind-css-nextjs-guide-cursorrules-prompt-file subdirectory
+- [`tailwind-react-firebase-cursorrules-prompt-file/`](./tailwind-react-firebase-cursorrules-prompt-file/index.md) - tailwind-react-firebase-cursorrules-prompt-file subdirectory
+- [`tailwind-shadcn-ui-integration-cursorrules-prompt-/`](./tailwind-shadcn-ui-integration-cursorrules-prompt-/index.md) - tailwind-shadcn-ui-integration-cursorrules-prompt- subdirectory
+- [`tauri-svelte-typescript-guide-cursorrules-prompt-f/`](./tauri-svelte-typescript-guide-cursorrules-prompt-f/index.md) - tauri-svelte-typescript-guide-cursorrules-prompt-f subdirectory
+- [`temporal-python-cursorrules/`](./temporal-python-cursorrules/index.md) - temporal-python-cursorrules subdirectory
+- [`testrail-test-case-cursorrules-prompt-file/`](./testrail-test-case-cursorrules-prompt-file/index.md) - testrail-test-case-cursorrules-prompt-file subdirectory
+- [`typescript-axios-cursorrules-prompt-file/`](./typescript-axios-cursorrules-prompt-file/index.md) - typescript-axios-cursorrules-prompt-file subdirectory
+- [`typescript-clasp-cursorrules-prompt-file/`](./typescript-clasp-cursorrules-prompt-file/index.md) - typescript-clasp-cursorrules-prompt-file subdirectory
+- [`typescript-code-convention-cursorrules-prompt-file/`](./typescript-code-convention-cursorrules-prompt-file/index.md) - typescript-code-convention-cursorrules-prompt-file subdirectory
+- [`typescript-expo-jest-detox-cursorrules-prompt-file/`](./typescript-expo-jest-detox-cursorrules-prompt-file/index.md) - typescript-expo-jest-detox-cursorrules-prompt-file subdirectory
+- [`typescript-llm-tech-stack-cursorrules-prompt-file/`](./typescript-llm-tech-stack-cursorrules-prompt-file/index.md) - typescript-llm-tech-stack-cursorrules-prompt-file subdirectory
+- [`typescript-nestjs-best-practices-cursorrules-promp/`](./typescript-nestjs-best-practices-cursorrules-promp/index.md) - typescript-nestjs-best-practices-cursorrules-promp subdirectory
+- [`typescript-nextjs-cursorrules-prompt-file/`](./typescript-nextjs-cursorrules-prompt-file/index.md) - typescript-nextjs-cursorrules-prompt-file subdirectory
+- [`typescript-nextjs-react-cursorrules-prompt-file/`](./typescript-nextjs-react-cursorrules-prompt-file/index.md) - typescript-nextjs-react-cursorrules-prompt-file subdirectory
+- [`typescript-nextjs-react-tailwind-supabase-cursorru/`](./typescript-nextjs-react-tailwind-supabase-cursorru/index.md) - typescript-nextjs-react-tailwind-supabase-cursorru subdirectory
+- [`typescript-nextjs-supabase-cursorrules-prompt-file/`](./typescript-nextjs-supabase-cursorrules-prompt-file/index.md) - typescript-nextjs-supabase-cursorrules-prompt-file subdirectory
+- [`typescript-nodejs-nextjs-ai-cursorrules-prompt-fil/`](./typescript-nodejs-nextjs-ai-cursorrules-prompt-fil/index.md) - typescript-nodejs-nextjs-ai-cursorrules-prompt-fil subdirectory
+- [`typescript-nodejs-nextjs-app-cursorrules-prompt-fi/`](./typescript-nodejs-nextjs-app-cursorrules-prompt-fi/index.md) - typescript-nodejs-nextjs-app-cursorrules-prompt-fi subdirectory
+- [`typescript-nodejs-nextjs-react-ui-css-cursorrules-/`](./typescript-nodejs-nextjs-react-ui-css-cursorrules-/index.md) - typescript-nodejs-nextjs-react-ui-css-cursorrules- subdirectory
+- [`typescript-nodejs-react-vite-cursorrules-prompt-fi/`](./typescript-nodejs-react-vite-cursorrules-prompt-fi/index.md) - typescript-nodejs-react-vite-cursorrules-prompt-fi subdirectory
+- [`typescript-react-cursorrules-prompt-file/`](./typescript-react-cursorrules-prompt-file/index.md) - typescript-react-cursorrules-prompt-file subdirectory
+- [`typescript-react-nextjs-cloudflare-cursorrules-pro/`](./typescript-react-nextjs-cloudflare-cursorrules-pro/index.md) - typescript-react-nextjs-cloudflare-cursorrules-pro subdirectory
+- [`typescript-react-nextui-supabase-cursorrules-promp/`](./typescript-react-nextui-supabase-cursorrules-promp/index.md) - typescript-react-nextui-supabase-cursorrules-promp subdirectory
+- [`typescript-shadcn-ui-nextjs-cursorrules-prompt-fil/`](./typescript-shadcn-ui-nextjs-cursorrules-prompt-fil/index.md) - typescript-shadcn-ui-nextjs-cursorrules-prompt-fil subdirectory
+- [`typescript-vite-tailwind-cursorrules-prompt-file/`](./typescript-vite-tailwind-cursorrules-prompt-file/index.md) - typescript-vite-tailwind-cursorrules-prompt-file subdirectory
+- [`typescript-vuejs-cursorrules-prompt-file/`](./typescript-vuejs-cursorrules-prompt-file/index.md) - typescript-vuejs-cursorrules-prompt-file subdirectory
+- [`typescript-zod-tailwind-nextjs-cursorrules-prompt-/`](./typescript-zod-tailwind-nextjs-cursorrules-prompt-/index.md) - typescript-zod-tailwind-nextjs-cursorrules-prompt- subdirectory
+- [`typo3cms-extension-cursorrules-prompt-file/`](./typo3cms-extension-cursorrules-prompt-file/index.md) - typo3cms-extension-cursorrules-prompt-file subdirectory
+- [`uikit-guidelines-cursorrules-prompt-file/`](./uikit-guidelines-cursorrules-prompt-file/index.md) - uikit-guidelines-cursorrules-prompt-file subdirectory
+- [`unity-cursor-ai-c-cursorrules-prompt-file/`](./unity-cursor-ai-c-cursorrules-prompt-file/index.md) - unity-cursor-ai-c-cursorrules-prompt-file subdirectory
+- [`vitest-unit-testing-cursorrules-prompt-file/`](./vitest-unit-testing-cursorrules-prompt-file/index.md) - vitest-unit-testing-cursorrules-prompt-file subdirectory
+- [`vscode-extension-dev-typescript-cursorrules-prompt-file/`](./vscode-extension-dev-typescript-cursorrules-prompt-file/index.md) - vscode-extension-dev-typescript-cursorrules-prompt-file subdirectory
+- [`vue-3-nuxt-3-development-cursorrules-prompt-file/`](./vue-3-nuxt-3-development-cursorrules-prompt-file/index.md) - vue-3-nuxt-3-development-cursorrules-prompt-file subdirectory
+- [`vue-3-nuxt-3-typescript-cursorrules-prompt-file/`](./vue-3-nuxt-3-typescript-cursorrules-prompt-file/index.md) - vue-3-nuxt-3-typescript-cursorrules-prompt-file subdirectory
+- [`vue3-composition-api-cursorrules-prompt-file/`](./vue3-composition-api-cursorrules-prompt-file/index.md) - vue3-composition-api-cursorrules-prompt-file subdirectory
+- [`web-app-optimization-cursorrules-prompt-file/`](./web-app-optimization-cursorrules-prompt-file/index.md) - web-app-optimization-cursorrules-prompt-file subdirectory
+- [`webassembly-z80-cellular-automata-cursorrules-prom/`](./webassembly-z80-cellular-automata-cursorrules-prom/index.md) - webassembly-z80-cellular-automata-cursorrules-prom subdirectory
+- [`wordpress-php-guzzle-gutenberg-cursorrules-prompt-/`](./wordpress-php-guzzle-gutenberg-cursorrules-prompt-/index.md) - wordpress-php-guzzle-gutenberg-cursorrules-prompt- subdirectory
+- [`xian-smart-contracts-cursor-rules-prompt-file/`](./xian-smart-contracts-cursor-rules-prompt-file/index.md) - xian-smart-contracts-cursor-rules-prompt-file subdirectory
+- [`xray-test-case-cursorrules-prompt-file/`](./xray-test-case-cursorrules-prompt-file/index.md) - xray-test-case-cursorrules-prompt-file subdirectory
+
+## Files
+
+- **flutter-development-guidelines-cursorrules-prompt-file**
+  - [Documentation](./flutter-development-guidelines-cursorrules-prompt-file_docs.md)
+  - [Keywords](./flutter-development-guidelines-cursorrules-prompt-file_kw.md)
+
+## Navigation
+
+- [← Parent Directory](../index.md)
+- [📚 Comprehensive Book](../comprehensive_book.md)
+- [🔍 Global Keywords](../keywords.md)
+
+
+---
+*Generated: 2025-11-15T12:57:08.962180*
