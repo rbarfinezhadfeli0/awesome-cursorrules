@@ -1,0 +1,739 @@
+# Keywords: solidity-best-practices.mdc
+
+**File**: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+**Total Keywords**: 224
+
+## Keyword Index
+
+
+### A
+
+- **AccessControl** <a name="kw-accesscontrol"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **Address** <a name="kw-address"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **abuse** <a name="kw-abuse"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **access** <a name="kw-access"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **additional** <a name="kw-additional"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **against** <a name="kw-against"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **all** <a name="kw-all"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **analysis** <a name="kw-analysis"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **appropriate** <a name="kw-appropriate"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **appropriately** <a name="kw-appropriately"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **approvals** <a name="kw-approvals"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **arithmetic** <a name="kw-arithmetic"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **aspects** <a name="kw-aspects"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **assembly** <a name="kw-assembly"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **attacks** <a name="kw-attacks"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+
+### B
+
+- **balances** <a name="kw-balances"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **best** <a name="kw-best"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **better** <a name="kw-better"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **both** <a name="kw-both"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **breakers** <a name="kw-breakers"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **built** <a name="kw-built"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **but** <a name="kw-but"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+
+### C
+
+- **CamelCase** <a name="kw-camelcase"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **Chainlink** <a name="kw-chainlink"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **Checks** <a name="kw-checks"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **Conduct** <a name="kw-conduct"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **calculations** <a name="kw-calculations"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **caution** <a name="kw-caution"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **chain** <a name="kw-chain"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **chains** <a name="kw-chains"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **changes** <a name="kw-changes"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **checks** <a name="kw-checks"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **circuit** <a name="kw-circuit"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **clearly** <a name="kw-clearly"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **comments** <a name="kw-comments"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **common** <a name="kw-common"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **complex** <a name="kw-complex"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **composition** <a name="kw-composition"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **comprehensive** <a name="kw-comprehensive"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **considering** <a name="kw-considering"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **consistent** <a name="kw-consistent"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **construction** <a name="kw-construction"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **contract** <a name="kw-contract"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **contracts** <a name="kw-contracts"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **control** <a name="kw-control"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **controls** <a name="kw-controls"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **conventions** <a name="kw-conventions"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **costs** <a name="kw-costs"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **covering** <a name="kw-covering"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **custom** <a name="kw-custom"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+
+### D
+
+- **DEX** <a name="kw-dex"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **Design** <a name="kw-design"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **decimal** <a name="kw-decimal"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **deep** <a name="kw-deep"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **denial** <a name="kw-denial"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **deployment** <a name="kw-deployment"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **description** <a name="kw-description"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **destruct** <a name="kw-destruct"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **development** <a name="kw-development"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **document** <a name="kw-document"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **documentation** <a name="kw-documentation"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **documenting** <a name="kw-documenting"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+
+### E
+
+- **ERC20** <a name="kw-erc20"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **ERC20Permit** <a name="kw-erc20permit"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **ERC20Snapshot** <a name="kw-erc20snapshot"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **ERC20Votes** <a name="kw-erc20votes"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **Effects** <a name="kw-effects"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **Enforces** <a name="kw-enforces"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **effective** <a name="kw-effective"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **efficiency** <a name="kw-efficiency"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **enhancing** <a name="kw-enhancing"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **error** <a name="kw-error"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **errors** <a name="kw-errors"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **events** <a name="kw-events"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **explicit** <a name="kw-explicit"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **extensively** <a name="kw-extensively"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **external** <a name="kw-external"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+
+### F
+
+- **Follow** <a name="kw-follow"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **fallback** <a name="kw-fallback"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **favoring** <a name="kw-favoring"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **financial** <a name="kw-financial"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **fine** <a name="kw-fine"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **fixed** <a name="kw-fixed"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **flexible** <a name="kw-flexible"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **function** <a name="kw-function"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **functionalities** <a name="kw-functionalities"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **functionality** <a name="kw-functionality"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **functions** <a name="kw-functions"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+
+### G
+
+- **gas** <a name="kw-gas"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **gasless** <a name="kw-gasless"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **globs** <a name="kw-globs"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **governance** <a name="kw-governance"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **grained** <a name="kw-grained"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+
+### H
+
+- **handling** <a name="kw-handling"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **historical** <a name="kw-historical"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+
+### I
+
+- **Implement** <a name="kw-implement"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **Interactions** <a name="kw-interactions"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **Interface** <a name="kw-interface"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **immutable** <a name="kw-immutable"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **implementations** <a name="kw-implementations"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **important** <a name="kw-important"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **improve** <a name="kw-improve"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **indexing** <a name="kw-indexing"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **inheritance** <a name="kw-inheritance"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **initializers** <a name="kw-initializers"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **instead** <a name="kw-instead"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **intensive** <a name="kw-intensive"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **interacting** <a name="kw-interacting"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **interactions** <a name="kw-interactions"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **interfaces** <a name="kw-interfaces"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **internal** <a name="kw-internal"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+
+### L
+
+- **layer** <a name="kw-layer"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **libraries** <a name="kw-libraries"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **library** <a name="kw-library"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **like** <a name="kw-like"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **limiting** <a name="kw-limiting"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **logging** <a name="kw-logging"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **logic** <a name="kw-logic"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **lookups** <a name="kw-lookups"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+
+### M
+
+- **Mythril** <a name="kw-mythril"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **machine** <a name="kw-machine"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **maintainable** <a name="kw-maintainable"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **mitigate** <a name="kw-mitigate"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **modifiers** <a name="kw-modifiers"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **multisig** <a name="kw-multisig"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+
+### N
+
+- **NatSpec** <a name="kw-natspec"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **naming** <a name="kw-naming"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **natspec** <a name="kw-natspec"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **necessary** <a name="kw-necessary"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+
+### O
+
+- **OpenZeppelin** <a name="kw-openzeppelin"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **off** <a name="kw-off"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **once** <a name="kw-once"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **only** <a name="kw-only"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **operations** <a name="kw-operations"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **optimization** <a name="kw-optimization"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **optimizations** <a name="kw-optimizations"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **optimize** <a name="kw-optimize"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **oracle** <a name="kw-oracle"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **other** <a name="kw-other"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **over** <a name="kw-over"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **overflow** <a name="kw-overflow"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+
+### P
+
+- **PascalCase** <a name="kw-pascalcase"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **Pausable** <a name="kw-pausable"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **Principle** <a name="kw-principle"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **packing** <a name="kw-packing"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **pattern** <a name="kw-pattern"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **patterns** <a name="kw-patterns"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **pause** <a name="kw-pause"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **payment** <a name="kw-payment"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **permissions** <a name="kw-permissions"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **point** <a name="kw-point"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **practices** <a name="kw-practices"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **prefixed** <a name="kw-prefixed"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **prevent** <a name="kw-prevent"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **production** <a name="kw-production"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **propagation** <a name="kw-propagation"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **proper** <a name="kw-proper"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **protection** <a name="kw-protection"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **proven** <a name="kw-proven"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **proxy** <a name="kw-proxy"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **public** <a name="kw-public"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **pull** <a name="kw-pull"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **pure** <a name="kw-pure"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **purpose** <a name="kw-purpose"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **push** <a name="kw-push"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+
+### R
+
+- **ReentrancyGuard** <a name="kw-reentrancyguard"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **randomness** <a name="kw-randomness"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **rate** <a name="kw-rate"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **readability** <a name="kw-readability"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **receive** <a name="kw-receive"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **reduce** <a name="kw-reduce"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **reducing** <a name="kw-reducing"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **redundancy** <a name="kw-redundancy"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **reentrancy** <a name="kw-reentrancy"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **requiring** <a name="kw-requiring"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **reusability** <a name="kw-reusability"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **revert** <a name="kw-revert"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **runtime** <a name="kw-runtime"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+
+### S
+
+- **SafeERC20** <a name="kw-safeerc20"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **Segregation** <a name="kw-segregation"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **Slither** <a name="kw-slither"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **Solidity** <a name="kw-solidity"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **safe** <a name="kw-safe"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **self** <a name="kw-self"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **sensitive** <a name="kw-sensitive"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **service** <a name="kw-service"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **set** <a name="kw-set"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **signal** <a name="kw-signal"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **significant** <a name="kw-significant"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **similar** <a name="kw-similar"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **size** <a name="kw-size"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **slippage** <a name="kw-slippage"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **smart** <a name="kw-smart"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **sol** <a name="kw-sol"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **solutions** <a name="kw-solutions"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **sparingly** <a name="kw-sparingly"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **state** <a name="kw-state"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **static** <a name="kw-static"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **storage** <a name="kw-storage"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **strings** <a name="kw-strings"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+
+### T
+
+- **TimelockController** <a name="kw-timelockcontroller"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **their** <a name="kw-their"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **thorough** <a name="kw-thorough"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **time** <a name="kw-time"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **timelocks** <a name="kw-timelocks"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **token** <a name="kw-token"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **tokens** <a name="kw-tokens"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **tools** <a name="kw-tools"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+
+### U
+
+- **Use** <a name="kw-use"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **Utilize** <a name="kw-utilize"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **underflow** <a name="kw-underflow"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **upgradeability** <a name="kw-upgradeability"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **upgradeable** <a name="kw-upgradeable"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **use** <a name="kw-use"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **used** <a name="kw-used"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+
+### V
+
+- **VRF** <a name="kw-vrf"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **values** <a name="kw-values"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **variables** <a name="kw-variables"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **view** <a name="kw-view"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **visibility** <a name="kw-visibility"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **vulnerabilities** <a name="kw-vulnerabilities"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+
+### W
+
+- **when** <a name="kw-when"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)
+- **workflow** <a name="kw-workflow"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/solidity-best-practices.mdc`
+  - [View in documentation](./solidity-best-practices.mdc_docs.md)

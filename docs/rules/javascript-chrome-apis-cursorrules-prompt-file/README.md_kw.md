@@ -1,0 +1,880 @@
+# Keywords: README.md
+
+**File**: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+**Total Keywords**: 266
+
+## Keyword Index
+
+
+### A
+
+- **API** <a name="kw-api"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **APIs** <a name="kw-apis"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Additionally** <a name="kw-additionally"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Aid** <a name="kw-aid"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Article** <a name="kw-article"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Assistant** <a name="kw-assistant"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Author** <a name="kw-author"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **access** <a name="kw-access"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **adhering** <a name="kw-adhering"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **alarms** <a name="kw-alarms"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allows** <a name="kw-allows"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **also** <a name="kw-also"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **alternatives** <a name="kw-alternatives"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analyze** <a name="kw-analyze"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **any** <a name="kw-any"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **architecture** <a name="kw-architecture"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **articles** <a name="kw-articles"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **aspects** <a name="kw-aspects"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **availability** <a name="kw-availability"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### B
+
+- **Benefits** <a name="kw-benefits"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Blocker** <a name="kw-blocker"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Build** <a name="kw-build"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **background** <a name="kw-background"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **based** <a name="kw-based"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **best** <a name="kw-best"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **blockers** <a name="kw-blockers"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **blocking** <a name="kw-blocking"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **blocks** <a name="kw-blocks"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **build** <a name="kw-build"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### C
+
+- **CSS** <a name="kw-css"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Chrome** <a name="kw-chrome"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Chromium** <a name="kw-chromium"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Create** <a name="kw-create"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Customizer** <a name="kw-customizer"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **calendar** <a name="kw-calendar"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **camelCase** <a name="kw-camelcase"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **can** <a name="kw-can"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **categorizing** <a name="kw-categorizing"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **client** <a name="kw-client"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **code** <a name="kw-code"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **concise** <a name="kw-concise"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **configurable** <a name="kw-configurable"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **configuration** <a name="kw-configuration"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **configurations** <a name="kw-configurations"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **constants** <a name="kw-constants"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **content** <a name="kw-content"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **conventions** <a name="kw-conventions"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cookies** <a name="kw-cookies"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **covers** <a name="kw-covers"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **creation** <a name="kw-creation"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cursorrules** <a name="kw-cursorrules"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **customizable** <a name="kw-customizable"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **customize** <a name="kw-customize"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### D
+
+- **Dark** <a name="kw-dark"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Design** <a name="kw-design"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Develop** <a name="kw-develop"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dark** <a name="kw-dark"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **data** <a name="kw-data"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **database** <a name="kw-database"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **debugging** <a name="kw-debugging"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **declarative** <a name="kw-declarative"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **details** <a name="kw-details"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dev** <a name="kw-dev"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **develop** <a name="kw-develop"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developers** <a name="kw-developers"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developing** <a name="kw-developing"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **development** <a name="kw-development"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **differences** <a name="kw-differences"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **directly** <a name="kw-directly"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **display** <a name="kw-display"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **distracting** <a name="kw-distracting"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **during** <a name="kw-during"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dynamically** <a name="kw-dynamically"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### E
+
+- **ES6** <a name="kw-es6"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Eco** <a name="kw-eco"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Email** <a name="kw-email"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Employ** <a name="kw-employ"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Enhancer** <a name="kw-enhancer"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Extension** <a name="kw-extension"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **eco** <a name="kw-eco"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **efficient** <a name="kw-efficient"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **email** <a name="kw-email"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasizing** <a name="kw-emphasizing"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enable** <a name="kw-enable"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **encourages** <a name="kw-encourages"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enhanced** <a name="kw-enhanced"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enhancements** <a name="kw-enhancements"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enhances** <a name="kw-enhances"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensuring** <a name="kw-ensuring"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **example** <a name="kw-example"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **extension** <a name="kw-extension"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **extensions** <a name="kw-extensions"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **extracting** <a name="kw-extracting"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **extracts** <a name="kw-extracts"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### F
+
+- **Focus** <a name="kw-focus"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Friendly** <a name="kw-friendly"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **features** <a name="kw-features"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **files** <a name="kw-files"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focus** <a name="kw-focus"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **found** <a name="kw-found"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **framework** <a name="kw-framework"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **friendly** <a name="kw-friendly"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **functionality** <a name="kw-functionality"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### G
+
+- **grouping** <a name="kw-grouping"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **groups** <a name="kw-groups"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guidelines** <a name="kw-guidelines"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### H
+
+- **handle** <a name="kw-handle"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **how** <a name="kw-how"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### I
+
+- **Implement** <a name="kw-implement"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **i18n** <a name="kw-i18n"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **implement** <a name="kw-implement"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **implementation** <a name="kw-implementation"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **including** <a name="kw-including"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **information** <a name="kw-information"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integrates** <a name="kw-integrates"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interaction** <a name="kw-interaction"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interface** <a name="kw-interface"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interfacing** <a name="kw-interfacing"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **internationalization** <a name="kw-internationalization"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **intuitive** <a name="kw-intuitive"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### J
+
+- **JavaScript** <a name="kw-javascript"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **JavaScript Chrome APIs .cursorrules prompt file** <a name="kw-javascript-chrome-apis--cursorrules-prompt-file"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### K
+
+- **key** <a name="kw-key"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### L
+
+- **Language** <a name="kw-language"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Learning** <a name="kw-learning"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **language** <a name="kw-language"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **learning** <a name="kw-learning"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **leverage** <a name="kw-leverage"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **localization** <a name="kw-localization"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### M
+
+- **Management** <a name="kw-management"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Meeting** <a name="kw-meeting"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Mode** <a name="kw-mode"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **management** <a name="kw-management"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **managing** <a name="kw-managing"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **manifest** <a name="kw-manifest"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **manipulate** <a name="kw-manipulate"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **meeting** <a name="kw-meeting"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **messaging** <a name="kw-messaging"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **minimal** <a name="kw-minimal"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **mode** <a name="kw-mode"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modern** <a name="kw-modern"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modular** <a name="kw-modular"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### N
+
+- **naming** <a name="kw-naming"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **net** <a name="kw-net"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **notifications** <a name="kw-notifications"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### O
+
+- **Organizer** <a name="kw-organizer"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview** <a name="kw-overview"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview of .cursorrules prompt** <a name="kw-overview-of--cursorrules-prompt"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **online** <a name="kw-online"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **open** <a name="kw-open"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **operations** <a name="kw-operations"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimal** <a name="kw-optimal"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimized** <a name="kw-optimized"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **options** <a name="kw-options"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **organizing** <a name="kw-organizing"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **outlines** <a name="kw-outlines"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### P
+
+- **PascalCase** <a name="kw-pascalcase"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Privacy** <a name="kw-privacy"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Protector** <a name="kw-protector"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **page** <a name="kw-page"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **pages** <a name="kw-pages"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **performance** <a name="kw-performance"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **permissions** <a name="kw-permissions"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **platforms** <a name="kw-platforms"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **points** <a name="kw-points"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **popup** <a name="kw-popup"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practices** <a name="kw-practices"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **preparation** <a name="kw-preparation"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **present** <a name="kw-present"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **privacy** <a name="kw-privacy"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **process** <a name="kw-process"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **product** <a name="kw-product"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **productivity** <a name="kw-productivity"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **products** <a name="kw-products"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provide** <a name="kw-provide"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provides** <a name="kw-provides"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **providing** <a name="kw-providing"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **publishing** <a name="kw-publishing"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Q
+
+- **quick** <a name="kw-quick"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### R
+
+- **Recipe** <a name="kw-recipe"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **recipe** <a name="kw-recipe"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **recipes** <a name="kw-recipes"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **recommends** <a name="kw-recommends"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **referencing** <a name="kw-referencing"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **renaming** <a name="kw-renaming"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **report** <a name="kw-report"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **request** <a name="kw-request"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **requests** <a name="kw-requests"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **resource** <a name="kw-resource"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **responsive** <a name="kw-responsive"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reusable** <a name="kw-reusable"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### S
+
+- **Saver** <a name="kw-saver"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Scheduler** <a name="kw-scheduler"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Shopping** <a name="kw-shopping"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Store** <a name="kw-store"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Summarizer** <a name="kw-summarizer"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Synopsis** <a name="kw-synopsis"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **System** <a name="kw-system"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **saved** <a name="kw-saved"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **saving** <a name="kw-saving"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scheduling** <a name="kw-scheduling"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scripts** <a name="kw-scripts"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **searching** <a name="kw-searching"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **secure** <a name="kw-secure"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **security** <a name="kw-security"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **selected** <a name="kw-selected"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **services** <a name="kw-services"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **sessions** <a name="kw-sessions"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **settings** <a name="kw-settings"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **shopping** <a name="kw-shopping"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **sites** <a name="kw-sites"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **steps** <a name="kw-steps"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **storage** <a name="kw-storage"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **structure** <a name="kw-structure"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **style** <a name="kw-style"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **styles** <a name="kw-styles"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **styling** <a name="kw-styling"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **such** <a name="kw-such"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggest** <a name="kw-suggest"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggests** <a name="kw-suggests"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **summaries** <a name="kw-summaries"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **support** <a name="kw-support"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### T
+
+- **Tab** <a name="kw-tab"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Templating** <a name="kw-templating"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Tool** <a name="kw-tool"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Tyler** <a name="kw-tyler"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tab** <a name="kw-tab"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tabs** <a name="kw-tabs"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **template** <a name="kw-template"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **templates** <a name="kw-templates"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **temporarily** <a name="kw-temporarily"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **testing** <a name="kw-testing"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **text** <a name="kw-text"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **that** <a name="kw-that"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **this** <a name="kw-this"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **through** <a name="kw-through"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **time** <a name="kw-time"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **timer** <a name="kw-timer"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **times** <a name="kw-times"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tips** <a name="kw-tips"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tool** <a name="kw-tool"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tools** <a name="kw-tools"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tracking** <a name="kw-tracking"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **translate** <a name="kw-translate"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **translation** <a name="kw-translation"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### U
+
+- **Use** <a name="kw-use"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Utilize** <a name="kw-utilize"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **uppercase** <a name="kw-uppercase"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **usage** <a name="kw-usage"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **use** <a name="kw-use"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **user** <a name="kw-user"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **users** <a name="kw-users"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### V
+
+- **various** <a name="kw-various"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **viewing** <a name="kw-viewing"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **visited** <a name="kw-visited"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### W
+
+- **Web** <a name="kw-web"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What** <a name="kw-what"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What you can build** <a name="kw-what-you-can-build"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **webmail** <a name="kw-webmail"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **website** <a name="kw-website"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **websites** <a name="kw-websites"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Y
+
+- **you** <a name="kw-you"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Z
+
+- **zone** <a name="kw-zone"></a>
+  - Found in: `rules/javascript-chrome-apis-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)

@@ -1,0 +1,700 @@
+# Keywords: README.md
+
+**File**: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+**Total Keywords**: 211
+
+## Keyword Index
+
+
+### A
+
+- **Assistant** <a name="kw-assistant"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Author** <a name="kw-author"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ability** <a name="kw-ability"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **account** <a name="kw-account"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **accurate** <a name="kw-accurate"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **across** <a name="kw-across"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **actions** <a name="kw-actions"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **adapting** <a name="kw-adapting"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **alignment** <a name="kw-alignment"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allows** <a name="kw-allows"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **along** <a name="kw-along"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **also** <a name="kw-also"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analyzes** <a name="kw-analyzes"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analyzing** <a name="kw-analyzing"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **app** <a name="kw-app"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **assist** <a name="kw-assist"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **assistance** <a name="kw-assistance"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **attach** <a name="kw-attach"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **austinm911** <a name="kw-austinm911"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **automatically** <a name="kw-automatically"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### B
+
+- **Benefits** <a name="kw-benefits"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **based** <a name="kw-based"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **best** <a name="kw-best"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **browse** <a name="kw-browse"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **build** <a name="kw-build"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### C
+
+- **CSS** <a name="kw-css"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Component** <a name="kw-component"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Components** <a name="kw-components"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Creation** <a name="kw-creation"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **can** <a name="kw-can"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **clear** <a name="kw-clear"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **clickable** <a name="kw-clickable"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **code** <a name="kw-code"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **codebase** <a name="kw-codebase"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **collaborate** <a name="kw-collaborate"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **collaboration** <a name="kw-collaboration"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **common** <a name="kw-common"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **compatibility** <a name="kw-compatibility"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **complete** <a name="kw-complete"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **compliance** <a name="kw-compliance"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **component** <a name="kw-component"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **components** <a name="kw-components"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **comprehensive** <a name="kw-comprehensive"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **consistency** <a name="kw-consistency"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **containing** <a name="kw-containing"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **conventions** <a name="kw-conventions"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **create** <a name="kw-create"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **creating** <a name="kw-creating"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **creation** <a name="kw-creation"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cursorrules** <a name="kw-cursorrules"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **custom** <a name="kw-custom"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### D
+
+- **Design** <a name="kw-design"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Documentation** <a name="kw-documentation"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Dynamic** <a name="kw-dynamic"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **design** <a name="kw-design"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **designed** <a name="kw-designed"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **detailed** <a name="kw-detailed"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developers** <a name="kw-developers"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **direct** <a name="kw-direct"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **directly** <a name="kw-directly"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **directories** <a name="kw-directories"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **document** <a name="kw-document"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **documentation** <a name="kw-documentation"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **duplication** <a name="kw-duplication"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### E
+
+- **Encoder** <a name="kw-encoder"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Encyclopedia** <a name="kw-encyclopedia"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **easily** <a name="kw-easily"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **efficiently** <a name="kw-efficiently"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasizes** <a name="kw-emphasizes"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enabling** <a name="kw-enabling"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **encoded** <a name="kw-encoded"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensure** <a name="kw-ensure"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensuring** <a name="kw-ensuring"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **environment** <a name="kw-environment"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **established** <a name="kw-established"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **evaluate** <a name="kw-evaluate"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **existing** <a name="kw-existing"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **explore** <a name="kw-explore"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### F
+
+- **Frontend** <a name="kw-frontend"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **first** <a name="kw-first"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **fit** <a name="kw-fit"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focused** <a name="kw-focused"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focusing** <a name="kw-focusing"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **following** <a name="kw-following"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **formatted** <a name="kw-formatted"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **frequently** <a name="kw-frequently"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **fully** <a name="kw-fully"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **functional** <a name="kw-functional"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **functionality** <a name="kw-functionality"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **further** <a name="kw-further"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### G
+
+- **Generator** <a name="kw-generator"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **generate** <a name="kw-generate"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **generating** <a name="kw-generating"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guidance** <a name="kw-guidance"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guidelines** <a name="kw-guidelines"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guides** <a name="kw-guides"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### H
+
+- **helps** <a name="kw-helps"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **highlighting** <a name="kw-highlighting"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### I
+
+- **Interactive** <a name="kw-interactive"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **identification** <a name="kw-identification"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **implementations** <a name="kw-implementations"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **importing** <a name="kw-importing"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **improvements** <a name="kw-improvements"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **instructs** <a name="kw-instructs"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integrate** <a name="kw-integrate"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integrated** <a name="kw-integrated"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integration** <a name="kw-integration"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interactive** <a name="kw-interactive"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interface** <a name="kw-interface"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **into** <a name="kw-into"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### L
+
+- **Linter** <a name="kw-linter"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **libraries** <a name="kw-libraries"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **like** <a name="kw-like"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **link** <a name="kw-link"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **links** <a name="kw-links"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **logic** <a name="kw-logic"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### M
+
+- **Manager** <a name="kw-manager"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **manage** <a name="kw-manage"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **management** <a name="kw-management"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **meet** <a name="kw-meet"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **methodology** <a name="kw-methodology"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **mockups** <a name="kw-mockups"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **multiple** <a name="kw-multiple"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### N
+
+- **naming** <a name="kw-naming"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **necessary** <a name="kw-necessary"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **necessity** <a name="kw-necessity"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **needed** <a name="kw-needed"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **needs** <a name="kw-needs"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **new** <a name="kw-new"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **notes** <a name="kw-notes"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### O
+
+- **Overview** <a name="kw-overview"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview of .cursorrules prompt** <a name="kw-overview-of--cursorrules-prompt"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **offering** <a name="kw-offering"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **options** <a name="kw-options"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **output** <a name="kw-output"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### P
+
+- **Platform** <a name="kw-platform"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **paths** <a name="kw-paths"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **patterns** <a name="kw-patterns"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **platform** <a name="kw-platform"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practice** <a name="kw-practice"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prevent** <a name="kw-prevent"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **process** <a name="kw-process"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **project** <a name="kw-project"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **projects** <a name="kw-projects"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prompts** <a name="kw-prompts"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **props** <a name="kw-props"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provides** <a name="kw-provides"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **purpose** <a name="kw-purpose"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### R
+
+- **React** <a name="kw-react"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **React Components Creation .cursorrules prompt file** <a name="kw-react-components-creation--cursorrules-prompt-file"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Repository** <a name="kw-repository"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **repositories** <a name="kw-repositories"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **repository** <a name="kw-repository"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **requests** <a name="kw-requests"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **required** <a name="kw-required"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **requirements** <a name="kw-requirements"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reused** <a name="kw-reused"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **review** <a name="kw-review"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reviewing** <a name="kw-reviewing"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **room** <a name="kw-room"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### S
+
+- **Service** <a name="kw-service"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Sharing** <a name="kw-sharing"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Style** <a name="kw-style"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Synopsis** <a name="kw-synopsis"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **search** <a name="kw-search"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **service** <a name="kw-service"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **share** <a name="kw-share"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **sharing** <a name="kw-sharing"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **similar** <a name="kw-similar"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specific** <a name="kw-specific"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specifications** <a name="kw-specifications"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specified** <a name="kw-specified"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **state** <a name="kw-state"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **step** <a name="kw-step"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **structure** <a name="kw-structure"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **structured** <a name="kw-structured"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **structures** <a name="kw-structures"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **styling** <a name="kw-styling"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggesting** <a name="kw-suggesting"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **system** <a name="kw-system"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### T
+
+- **Tailwind** <a name="kw-tailwind"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Tool** <a name="kw-tool"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **TypeScript** <a name="kw-typescript"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tailored** <a name="kw-tailored"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **taking** <a name="kw-taking"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **teams** <a name="kw-teams"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **templates** <a name="kw-templates"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **that** <a name="kw-that"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **their** <a name="kw-their"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **then** <a name="kw-then"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **they** <a name="kw-they"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **this** <a name="kw-this"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tool** <a name="kw-tool"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tools** <a name="kw-tools"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **transforms** <a name="kw-transforms"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **typed** <a name="kw-typed"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### U
+
+- **URL** <a name="kw-url"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **usage** <a name="kw-usage"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **use** <a name="kw-use"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **used** <a name="kw-used"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### W
+
+- **What** <a name="kw-what"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What you can build** <a name="kw-what-you-can-build"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **web** <a name="kw-web"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **website** <a name="kw-website"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **where** <a name="kw-where"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **within** <a name="kw-within"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Y
+
+- **you** <a name="kw-you"></a>
+  - Found in: `rules/react-components-creation-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)

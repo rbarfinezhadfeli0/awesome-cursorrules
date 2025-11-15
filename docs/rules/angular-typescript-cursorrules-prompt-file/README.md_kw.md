@@ -1,0 +1,751 @@
+# Keywords: README.md
+
+**File**: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+**Total Keywords**: 226
+
+## Keyword Index
+
+
+### A
+
+- **Analyzer** <a name="kw-analyzer"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Angular** <a name="kw-angular"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Angular TypeScript .cursorrules prompt file** <a name="kw-angular-typescript--cursorrules-prompt-file"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Assistant** <a name="kw-assistant"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Author** <a name="kw-author"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **according** <a name="kw-according"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **accurate** <a name="kw-accurate"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **across** <a name="kw-across"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **adhere** <a name="kw-adhere"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **adherence** <a name="kw-adherence"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **adhering** <a name="kw-adhering"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **aiming** <a name="kw-aiming"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allows** <a name="kw-allows"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **also** <a name="kw-also"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analyzes** <a name="kw-analyzes"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **answers** <a name="kw-answers"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **application** <a name="kw-application"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **applications** <a name="kw-applications"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **assists** <a name="kw-assists"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **audit** <a name="kw-audit"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **automatically** <a name="kw-automatically"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### B
+
+- **Benefits** <a name="kw-benefits"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Best** <a name="kw-best"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Bush** <a name="kw-bush"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **based** <a name="kw-based"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **best** <a name="kw-best"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **bug** <a name="kw-bug"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **build** <a name="kw-build"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### C
+
+- **Checker** <a name="kw-checker"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Code** <a name="kw-code"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Codebase** <a name="kw-codebase"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Component** <a name="kw-component"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **can** <a name="kw-can"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **changes** <a name="kw-changes"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **check** <a name="kw-check"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **clean** <a name="kw-clean"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **clear** <a name="kw-clear"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **code** <a name="kw-code"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **codebase** <a name="kw-codebase"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **coding** <a name="kw-coding"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **comments** <a name="kw-comments"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **common** <a name="kw-common"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **compliance** <a name="kw-compliance"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **component** <a name="kw-component"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **comprehensive** <a name="kw-comprehensive"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **conciseness** <a name="kw-conciseness"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **configuration** <a name="kw-configuration"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **consistency** <a name="kw-consistency"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **constraints** <a name="kw-constraints"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **converting** <a name="kw-converting"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **count** <a name="kw-count"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cursorrules** <a name="kw-cursorrules"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **custom** <a name="kw-custom"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### D
+
+- **Dave** <a name="kw-dave"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Debugging** <a name="kw-debugging"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Documentation** <a name="kw-documentation"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **date** <a name="kw-date"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **debugging** <a name="kw-debugging"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **depth** <a name="kw-depth"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **designed** <a name="kw-designed"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **detailed** <a name="kw-detailed"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developers** <a name="kw-developers"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **development** <a name="kw-development"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **documentation** <a name="kw-documentation"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **driven** <a name="kw-driven"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### E
+
+- **ESLint** <a name="kw-eslint"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Editorconfig** <a name="kw-editorconfig"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Extension** <a name="kw-extension"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **efficiency** <a name="kw-efficiency"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **efficient** <a name="kw-efficient"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **efficiently** <a name="kw-efficiently"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasizes** <a name="kw-emphasizes"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **encourages** <a name="kw-encourages"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enhance** <a name="kw-enhance"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enhancements** <a name="kw-enhancements"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensuring** <a name="kw-ensuring"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **eslintrc** <a name="kw-eslintrc"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **evaluates** <a name="kw-evaluates"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **examples** <a name="kw-examples"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **exercises** <a name="kw-exercises"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **existing** <a name="kw-existing"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **expert** <a name="kw-expert"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **experts** <a name="kw-experts"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **explanations** <a name="kw-explanations"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **extension** <a name="kw-extension"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### F
+
+- **Formatting** <a name="kw-formatting"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **featuring** <a name="kw-featuring"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **feedback** <a name="kw-feedback"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **files** <a name="kw-files"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focus** <a name="kw-focus"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focusing** <a name="kw-focusing"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **following** <a name="kw-following"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **forNext** <a name="kw-fornext"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **formats** <a name="kw-formats"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **free** <a name="kw-free"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **fully** <a name="kw-fully"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **function** <a name="kw-function"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **functional** <a name="kw-functional"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### G
+
+- **Generator** <a name="kw-generator"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Guide** <a name="kw-guide"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **generates** <a name="kw-generates"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guidelines** <a name="kw-guidelines"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### H
+
+- **HTMLHint** <a name="kw-htmlhint"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **helping** <a name="kw-helping"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **highlights** <a name="kw-highlights"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### I
+
+- **IDEs** <a name="kw-ides"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Interactive** <a name="kw-interactive"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **identify** <a name="kw-identify"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **imports** <a name="kw-imports"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **improve** <a name="kw-improve"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **improvement** <a name="kw-improvement"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **improvements** <a name="kw-improvements"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **improving** <a name="kw-improving"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **including** <a name="kw-including"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **input** <a name="kw-input"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integrates** <a name="kw-integrates"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interactive** <a name="kw-interactive"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **into** <a name="kw-into"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **issues** <a name="kw-issues"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### J
+
+- **Jest** <a name="kw-jest"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **jsdoc** <a name="kw-jsdoc"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **json** <a name="kw-json"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### L
+
+- **Library** <a name="kw-library"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **latest** <a name="kw-latest"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **leverage** <a name="kw-leverage"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **libraries** <a name="kw-libraries"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **libs** <a name="kw-libs"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **like** <a name="kw-like"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **limits** <a name="kw-limits"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **lines** <a name="kw-lines"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **loading** <a name="kw-loading"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **loops** <a name="kw-loops"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### M
+
+- **maintainability** <a name="kw-maintainability"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **maintainable** <a name="kw-maintainable"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **maintaining** <a name="kw-maintaining"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modern** <a name="kw-modern"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### N
+
+- **naming** <a name="kw-naming"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **nesting** <a name="kw-nesting"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **next** <a name="kw-next"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ngrx** <a name="kw-ngrx"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### O
+
+- **Optimization** <a name="kw-optimization"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview** <a name="kw-overview"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview of .cursorrules prompt** <a name="kw-overview-of--cursorrules-prompt"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **offering** <a name="kw-offering"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **online** <a name="kw-online"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### P
+
+- **Performance** <a name="kw-performance"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Platform** <a name="kw-platform"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Plugin** <a name="kw-plugin"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Powered** <a name="kw-powered"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Practices** <a name="kw-practices"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Prettier** <a name="kw-prettier"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **parameter** <a name="kw-parameter"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **performance** <a name="kw-performance"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **performant** <a name="kw-performant"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **platform** <a name="kw-platform"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **plugin** <a name="kw-plugin"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **popular** <a name="kw-popular"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practice** <a name="kw-practice"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practices** <a name="kw-practices"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **preserving** <a name="kw-preserving"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prettierrc** <a name="kw-prettierrc"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **produce** <a name="kw-produce"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **programmer** <a name="kw-programmer"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **projects** <a name="kw-projects"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **proper** <a name="kw-proper"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provide** <a name="kw-provide"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **providing** <a name="kw-providing"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Q
+
+- **Quality** <a name="kw-quality"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **quality** <a name="kw-quality"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### R
+
+- **Refactoring** <a name="kw-refactoring"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **readability** <a name="kw-readability"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **readable** <a name="kw-readable"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **real** <a name="kw-real"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reasoned** <a name="kw-reasoned"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reasoning** <a name="kw-reasoning"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **recommended** <a name="kw-recommended"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **refactor** <a name="kw-refactor"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **refactoring** <a name="kw-refactoring"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reflect** <a name="kw-reflect"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **related** <a name="kw-related"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reports** <a name="kw-reports"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **resolve** <a name="kw-resolve"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **resource** <a name="kw-resource"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **results** <a name="kw-results"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reviews** <a name="kw-reviews"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **rules** <a name="kw-rules"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **runtime** <a name="kw-runtime"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### S
+
+- **Service** <a name="kw-service"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Synopsis** <a name="kw-synopsis"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **service** <a name="kw-service"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **sets** <a name="kw-sets"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **smart** <a name="kw-smart"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specific** <a name="kw-specific"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specifically** <a name="kw-specifically"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specifies** <a name="kw-specifies"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **src** <a name="kw-src"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **standards** <a name="kw-standards"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **structure** <a name="kw-structure"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **style** <a name="kw-style"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **such** <a name="kw-such"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggestions** <a name="kw-suggestions"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggests** <a name="kw-suggests"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### T
+
+- **Tool** <a name="kw-tool"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **TypeScript** <a name="kw-typescript"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **testing** <a name="kw-testing"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **that** <a name="kw-that"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **them** <a name="kw-them"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **this** <a name="kw-this"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **thoughtful** <a name="kw-thoughtful"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **time** <a name="kw-time"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tool** <a name="kw-tool"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **traditional** <a name="kw-traditional"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### U
+
+- **Utilization** <a name="kw-utilization"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **uniform** <a name="kw-uniform"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **updating** <a name="kw-updating"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### W
+
+- **What** <a name="kw-what"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What you can build** <a name="kw-what-you-can-build"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Workshop** <a name="kw-workshop"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **web** <a name="kw-web"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **well** <a name="kw-well"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **workshops** <a name="kw-workshops"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **writing** <a name="kw-writing"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Y
+
+- **you** <a name="kw-you"></a>
+  - Found in: `rules/angular-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)

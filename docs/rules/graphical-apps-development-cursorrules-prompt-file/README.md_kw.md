@@ -1,0 +1,982 @@
+# Keywords: README.md
+
+**File**: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+**Total Keywords**: 302
+
+## Keyword Index
+
+
+### A
+
+- **API** <a name="kw-api"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **APIs** <a name="kw-apis"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Analysis** <a name="kw-analysis"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Apps** <a name="kw-apps"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Architecture** <a name="kw-architecture"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Assistant** <a name="kw-assistant"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Author** <a name="kw-author"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **adaptable** <a name="kw-adaptable"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **adhere** <a name="kw-adhere"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **all** <a name="kw-all"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allowing** <a name="kw-allowing"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allows** <a name="kw-allows"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **among** <a name="kw-among"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analytics** <a name="kw-analytics"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **another** <a name="kw-another"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **application** <a name="kw-application"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **applications** <a name="kw-applications"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **appropriate** <a name="kw-appropriate"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **are** <a name="kw-are"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **assembling** <a name="kw-assembling"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **assistants** <a name="kw-assistants"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **auto** <a name="kw-auto"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **automated** <a name="kw-automated"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### B
+
+- **Based** <a name="kw-based"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Benefits** <a name="kw-benefits"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Builder** <a name="kw-builder"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **backed** <a name="kw-backed"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **based** <a name="kw-based"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **being** <a name="kw-being"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **between** <a name="kw-between"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **build** <a name="kw-build"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **building** <a name="kw-building"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **built** <a name="kw-built"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **businesses** <a name="kw-businesses"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### C
+
+- **Chatbot** <a name="kw-chatbot"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Collaborative** <a name="kw-collaborative"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Component** <a name="kw-component"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Creator** <a name="kw-creator"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Customer** <a name="kw-customer"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Customizable** <a name="kw-customizable"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **called** <a name="kw-called"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **can** <a name="kw-can"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **capabilities** <a name="kw-capabilities"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **chaining** <a name="kw-chaining"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **characters** <a name="kw-characters"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **chat** <a name="kw-chat"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **chatbots** <a name="kw-chatbots"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **class** <a name="kw-class"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **classroom** <a name="kw-classroom"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **clean** <a name="kw-clean"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **code** <a name="kw-code"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **collaboration** <a name="kw-collaboration"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **collaborative** <a name="kw-collaborative"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **collection** <a name="kw-collection"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **combining** <a name="kw-combining"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **communication** <a name="kw-communication"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **complete** <a name="kw-complete"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **component** <a name="kw-component"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **components** <a name="kw-components"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **composite** <a name="kw-composite"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **concepts** <a name="kw-concepts"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **connect** <a name="kw-connect"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **connecting** <a name="kw-connecting"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **connections** <a name="kw-connections"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **consistency** <a name="kw-consistency"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **construction** <a name="kw-construction"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **control** <a name="kw-control"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **create** <a name="kw-create"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **creating** <a name="kw-creating"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **creation** <a name="kw-creation"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cursorrules** <a name="kw-cursorrules"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **custom** <a name="kw-custom"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **customer** <a name="kw-customer"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **customizable** <a name="kw-customizable"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **customize** <a name="kw-customize"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### D
+
+- **Dashboard** <a name="kw-dashboard"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Data** <a name="kw-data"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Development** <a name="kw-development"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Dmitriy** <a name="kw-dmitriy"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Docstrings** <a name="kw-docstrings"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Documentation** <a name="kw-documentation"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Driven** <a name="kw-driven"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dashboards** <a name="kw-dashboards"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **data** <a name="kw-data"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **decision** <a name="kw-decision"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **demonstrating** <a name="kw-demonstrating"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **deploy** <a name="kw-deploy"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **design** <a name="kw-design"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **designed** <a name="kw-designed"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **desired** <a name="kw-desired"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developed** <a name="kw-developed"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developer** <a name="kw-developer"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developers** <a name="kw-developers"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dialogues** <a name="kw-dialogues"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **different** <a name="kw-different"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **documentation** <a name="kw-documentation"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dynamic** <a name="kw-dynamic"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### E
+
+- **Each** <a name="kw-each"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Element** <a name="kw-element"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Elements** <a name="kw-elements"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Employs** <a name="kw-employs"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Environment** <a name="kw-environment"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Experimentation** <a name="kw-experimentation"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Extensible** <a name="kw-extensible"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **easily** <a name="kw-easily"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **educational** <a name="kw-educational"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enables** <a name="kw-enables"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **end** <a name="kw-end"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **endpoints** <a name="kw-endpoints"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enhancing** <a name="kw-enhancing"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **event** <a name="kw-event"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **experience** <a name="kw-experience"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **experiences** <a name="kw-experiences"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **explore** <a name="kw-explore"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **extensibility** <a name="kw-extensibility"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **extensible** <a name="kw-extensible"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### F
+
+- **FAQs** <a name="kw-faqs"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **facilitate** <a name="kw-facilitate"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **facilitates** <a name="kw-facilitates"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **features** <a name="kw-features"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **feedback** <a name="kw-feedback"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **flexibility** <a name="kw-flexibility"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focused** <a name="kw-focused"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focusing** <a name="kw-focusing"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **framework** <a name="kw-framework"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **friendly** <a name="kw-friendly"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **functionalities** <a name="kw-functionalities"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **functions** <a name="kw-functions"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### G
+
+- **Game** <a name="kw-game"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Generator** <a name="kw-generator"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Graphical** <a name="kw-graphical"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Graphical Apps Development .cursorrules prompt file** <a name="kw-graphical-apps-development--cursorrules-prompt-file"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **game** <a name="kw-game"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **generate** <a name="kw-generate"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **generates** <a name="kw-generates"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **generation** <a name="kw-generation"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **graphical** <a name="kw-graphical"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### H
+
+- **handle** <a name="kw-handle"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **handling** <a name="kw-handling"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **help** <a name="kw-help"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### I
+
+- **Integrate** <a name="kw-integrate"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Interactive** <a name="kw-interactive"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Interface** <a name="kw-interface"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ideal** <a name="kw-ideal"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **individuals** <a name="kw-individuals"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **information** <a name="kw-information"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **input** <a name="kw-input"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **insights** <a name="kw-insights"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integration** <a name="kw-integration"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **intelligent** <a name="kw-intelligent"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interaction** <a name="kw-interaction"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interactions** <a name="kw-interactions"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interactive** <a name="kw-interactive"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interactively** <a name="kw-interactively"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interconnected** <a name="kw-interconnected"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interface** <a name="kw-interface"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interfaces** <a name="kw-interfaces"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **into** <a name="kw-into"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **intuitive** <a name="kw-intuitive"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **involving** <a name="kw-involving"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **iterate** <a name="kw-iterate"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **its** <a name="kw-its"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### K
+
+- **Kit** <a name="kw-kit"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **kit** <a name="kw-kit"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### L
+
+- **LLM** <a name="kw-llm"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **LLMs** <a name="kw-llms"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Langchain** <a name="kw-langchain"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Language** <a name="kw-language"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Large** <a name="kw-large"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Leybel** <a name="kw-leybel"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **language** <a name="kw-language"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **learners** <a name="kw-learners"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **learning** <a name="kw-learning"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **leverages** <a name="kw-leverages"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **library** <a name="kw-library"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **like** <a name="kw-like"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **linking** <a name="kw-linking"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **live** <a name="kw-live"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **logic** <a name="kw-logic"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **low** <a name="kw-low"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### M
+
+- **Model** <a name="kw-model"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Models** <a name="kw-models"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Modularity** <a name="kw-modularity"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **machine** <a name="kw-machine"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **making** <a name="kw-making"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **management** <a name="kw-management"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **members** <a name="kw-members"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **merges** <a name="kw-merges"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **model** <a name="kw-model"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **models** <a name="kw-models"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modify** <a name="kw-modify"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modular** <a name="kw-modular"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modularity** <a name="kw-modularity"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **multiple** <a name="kw-multiple"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### N
+
+- **NPCs** <a name="kw-npcs"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **NumPy** <a name="kw-numpy"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **named** <a name="kw-named"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **new** <a name="kw-new"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **notifications** <a name="kw-notifications"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### O
+
+- **Observer** <a name="kw-observer"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview** <a name="kw-overview"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview of .cursorrules prompt** <a name="kw-overview-of--cursorrules-prompt"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **observer** <a name="kw-observer"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **out** <a name="kw-out"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **outlines** <a name="kw-outlines"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **output** <a name="kw-output"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### P
+
+- **Panel** <a name="kw-panel"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Param** <a name="kw-param"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Pattern** <a name="kw-pattern"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Payload** <a name="kw-payload"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Payloads** <a name="kw-payloads"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Platform** <a name="kw-platform"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Portal** <a name="kw-portal"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Ports** <a name="kw-ports"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Powered** <a name="kw-powered"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Prioritizes** <a name="kw-prioritizes"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Pyllments** <a name="kw-pyllments"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Python** <a name="kw-python"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **parameterization** <a name="kw-parameterization"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **pattern** <a name="kw-pattern"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **personal** <a name="kw-personal"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **personalized** <a name="kw-personalized"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **platform** <a name="kw-platform"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **port** <a name="kw-port"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ports** <a name="kw-ports"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **pre** <a name="kw-pre"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **predictions** <a name="kw-predictions"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **processing** <a name="kw-processing"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **project** <a name="kw-project"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **projects** <a name="kw-projects"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **promoting** <a name="kw-promoting"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prototype** <a name="kw-prototype"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provide** <a name="kw-provide"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Q
+
+- **quickly** <a name="kw-quickly"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### R
+
+- **real** <a name="kw-real"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **relevant** <a name="kw-relevant"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reminders** <a name="kw-reminders"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **researchers** <a name="kw-researchers"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **result** <a name="kw-result"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **retrieval** <a name="kw-retrieval"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reuse** <a name="kw-reuse"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### S
+
+- **SciPy** <a name="kw-scipy"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Software** <a name="kw-software"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Suite** <a name="kw-suite"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Support** <a name="kw-support"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Synopsis** <a name="kw-synopsis"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scheduling** <a name="kw-scheduling"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scientists** <a name="kw-scientists"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **select** <a name="kw-select"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **selecting** <a name="kw-selecting"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **service** <a name="kw-service"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **setting** <a name="kw-setting"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **sharing** <a name="kw-sharing"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **should** <a name="kw-should"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **simulate** <a name="kw-simulate"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **simultaneously** <a name="kw-simultaneously"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **software** <a name="kw-software"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **solutions** <a name="kw-solutions"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **students** <a name="kw-students"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **styles** <a name="kw-styles"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **such** <a name="kw-such"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **support** <a name="kw-support"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **swap** <a name="kw-swap"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **systems** <a name="kw-systems"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### T
+
+- **These** <a name="kw-these"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **They** <a name="kw-they"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **This** <a name="kw-this"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tailored** <a name="kw-tailored"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tasks** <a name="kw-tasks"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **teachers** <a name="kw-teachers"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **team** <a name="kw-team"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **test** <a name="kw-test"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **that** <a name="kw-that"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **them** <a name="kw-them"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **through** <a name="kw-through"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **time** <a name="kw-time"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **together** <a name="kw-together"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tool** <a name="kw-tool"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **type** <a name="kw-type"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### U
+
+- **UIs** <a name="kw-uis"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Users** <a name="kw-users"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Utilizes** <a name="kw-utilizes"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **understand** <a name="kw-understand"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **users** <a name="kw-users"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### V
+
+- **Views** <a name="kw-views"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Virtual** <a name="kw-virtual"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **various** <a name="kw-various"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **version** <a name="kw-version"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **virtual** <a name="kw-virtual"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **visualization** <a name="kw-visualization"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **visualize** <a name="kw-visualize"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **visually** <a name="kw-visually"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### W
+
+- **What** <a name="kw-what"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What you can build** <a name="kw-what-you-can-build"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Workshop** <a name="kw-workshop"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **within** <a name="kw-within"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **work** <a name="kw-work"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **workflows** <a name="kw-workflows"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Y
+
+- **you** <a name="kw-you"></a>
+  - Found in: `rules/graphical-apps-development-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)

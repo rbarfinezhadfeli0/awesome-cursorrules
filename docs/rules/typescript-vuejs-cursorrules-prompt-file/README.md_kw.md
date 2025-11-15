@@ -1,0 +1,883 @@
+# Keywords: README.md
+
+**File**: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+**Total Keywords**: 267
+
+## Keyword Index
+
+
+### A
+
+- **API** <a name="kw-api"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Analyzer** <a name="kw-analyzer"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Author** <a name="kw-author"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **advises** <a name="kw-advises"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **aiming** <a name="kw-aiming"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **aligning** <a name="kw-aligning"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **also** <a name="kw-also"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analyzes** <a name="kw-analyzes"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **app** <a name="kw-app"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **application** <a name="kw-application"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **applications** <a name="kw-applications"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **approach** <a name="kw-approach"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **appropriate** <a name="kw-appropriate"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **are** <a name="kw-are"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **assists** <a name="kw-assists"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **auto** <a name="kw-auto"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **automatic** <a name="kw-automatic"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **available** <a name="kw-available"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **avoiding** <a name="kw-avoiding"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### B
+
+- **Benefits** <a name="kw-benefits"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Boundary** <a name="kw-boundary"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Builder** <a name="kw-builder"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Bun** <a name="kw-bun"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **back** <a name="kw-back"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **based** <a name="kw-based"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **benefit** <a name="kw-benefit"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **browser** <a name="kw-browser"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **build** <a name="kw-build"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### C
+
+- **CLS** <a name="kw-cls"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **CSS** <a name="kw-css"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Code** <a name="kw-code"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Component** <a name="kw-component"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Components** <a name="kw-components"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Composition** <a name="kw-composition"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Coverage** <a name="kw-coverage"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **can** <a name="kw-can"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **class** <a name="kw-class"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **clauses** <a name="kw-clauses"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **clear** <a name="kw-clear"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cloud** <a name="kw-cloud"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **code** <a name="kw-code"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **codebases** <a name="kw-codebases"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **coding** <a name="kw-coding"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **collection** <a name="kw-collection"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **complex** <a name="kw-complex"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **component** <a name="kw-component"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **components** <a name="kw-components"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **concise** <a name="kw-concise"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **conditional** <a name="kw-conditional"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **configured** <a name="kw-configured"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **conformance** <a name="kw-conformance"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **conventions** <a name="kw-conventions"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **converts** <a name="kw-converts"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **coverage** <a name="kw-coverage"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **crafting** <a name="kw-crafting"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **create** <a name="kw-create"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **creating** <a name="kw-creating"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cursorrules** <a name="kw-cursorrules"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### D
+
+- **Design** <a name="kw-design"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Developers** <a name="kw-developers"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **data** <a name="kw-data"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **declarative** <a name="kw-declarative"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **descriptive** <a name="kw-descriptive"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **design** <a name="kw-design"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **designed** <a name="kw-designed"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **detailed** <a name="kw-detailed"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **details** <a name="kw-details"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developers** <a name="kw-developers"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **development** <a name="kw-development"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **directories** <a name="kw-directories"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **documentation** <a name="kw-documentation"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **done** <a name="kw-done"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **duplication** <a name="kw-duplication"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### E
+
+- **Each** <a name="kw-each"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Error** <a name="kw-error"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **early** <a name="kw-early"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **educational** <a name="kw-educational"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasis** <a name="kw-emphasis"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasizes** <a name="kw-emphasizes"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **encourages** <a name="kw-encourages"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **end** <a name="kw-end"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enhancement** <a name="kw-enhancement"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enhancing** <a name="kw-enhancing"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensure** <a name="kw-ensure"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensuring** <a name="kw-ensuring"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enums** <a name="kw-enums"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **error** <a name="kw-error"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **errors** <a name="kw-errors"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **examples** <a name="kw-examples"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **experience** <a name="kw-experience"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **exports** <a name="kw-exports"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### F
+
+- **FID** <a name="kw-fid"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **File** <a name="kw-file"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Form** <a name="kw-form"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Functional** <a name="kw-functional"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **favoring** <a name="kw-favoring"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **first** <a name="kw-first"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focus** <a name="kw-focus"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focusing** <a name="kw-focusing"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **following** <a name="kw-following"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **follows** <a name="kw-follows"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **format** <a name="kw-format"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **formatting** <a name="kw-formatting"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **forms** <a name="kw-forms"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **front** <a name="kw-front"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **full** <a name="kw-full"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **function** <a name="kw-function"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **functional** <a name="kw-functional"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **functions** <a name="kw-functions"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### G
+
+- **Generator** <a name="kw-generator"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **generate** <a name="kw-generate"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **generates** <a name="kw-generates"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **gracefully** <a name="kw-gracefully"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guard** <a name="kw-guard"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guidelines** <a name="kw-guidelines"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### H
+
+- **HTML** <a name="kw-html"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Handling** <a name="kw-handling"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **handle** <a name="kw-handle"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **handling** <a name="kw-handling"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **has** <a name="kw-has"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **helps** <a name="kw-helps"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### I
+
+- **Image** <a name="kw-image"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Interface** <a name="kw-interface"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **images** <a name="kw-images"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **implementations** <a name="kw-implementations"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **implementing** <a name="kw-implementing"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **implements** <a name="kw-implements"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **improved** <a name="kw-improved"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **include** <a name="kw-include"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **insights** <a name="kw-insights"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interfaces** <a name="kw-interfaces"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### J
+
+- **JavaScript** <a name="kw-javascript"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### K
+
+- **Kit** <a name="kw-kit"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **keyword** <a name="kw-keyword"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### L
+
+- **LCP** <a name="kw-lcp"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Library** <a name="kw-library"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **layouts** <a name="kw-layouts"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **lazy** <a name="kw-lazy"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **lessons** <a name="kw-lessons"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **library** <a name="kw-library"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **live** <a name="kw-live"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **loading** <a name="kw-loading"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **logging** <a name="kw-logging"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### M
+
+- **Middleware** <a name="kw-middleware"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Mobile** <a name="kw-mobile"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **map** <a name="kw-map"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **methodology** <a name="kw-methodology"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **missing** <a name="kw-missing"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **mobile** <a name="kw-mobile"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modular** <a name="kw-modular"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modularization** <a name="kw-modularization"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modules** <a name="kw-modules"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### N
+
+- **named** <a name="kw-named"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **names** <a name="kw-names"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **naming** <a name="kw-naming"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **native** <a name="kw-native"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **nerverthrow** <a name="kw-nerverthrow"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### O
+
+- **Optimization** <a name="kw-optimization"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Optimizer** <a name="kw-optimizer"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview** <a name="kw-overview"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview of .cursorrules prompt** <a name="kw-overview-of--cursorrules-prompt"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **offering** <a name="kw-offering"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **online** <a name="kw-online"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimization** <a name="kw-optimization"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimizing** <a name="kw-optimizing"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **over** <a name="kw-over"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### P
+
+- **Performance** <a name="kw-performance"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Platform** <a name="kw-platform"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **page** <a name="kw-page"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **patterns** <a name="kw-patterns"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **performance** <a name="kw-performance"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **performant** <a name="kw-performant"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **platform** <a name="kw-platform"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **possible** <a name="kw-possible"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practices** <a name="kw-practices"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **pre** <a name="kw-pre"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **preferring** <a name="kw-preferring"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **previews** <a name="kw-previews"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prioritizing** <a name="kw-prioritizing"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **programming** <a name="kw-programming"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **project** <a name="kw-project"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **projects** <a name="kw-projects"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **proper** <a name="kw-proper"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provides** <a name="kw-provides"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **providing** <a name="kw-providing"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **pure** <a name="kw-pure"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Q
+
+- **quickly** <a name="kw-quickly"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### R
+
+- **recommendations** <a name="kw-recommendations"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **recommends** <a name="kw-recommends"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reporting** <a name="kw-reporting"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **repository** <a name="kw-repository"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **response** <a name="kw-response"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **responsive** <a name="kw-responsive"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **returns** <a name="kw-returns"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reusable** <a name="kw-reusable"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **robust** <a name="kw-robust"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **rules** <a name="kw-rules"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### S
+
+- **Service** <a name="kw-service"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Single** <a name="kw-single"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Snippet** <a name="kw-snippet"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Stacks** <a name="kw-stacks"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Starter** <a name="kw-starter"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Synopsis** <a name="kw-synopsis"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Syntax** <a name="kw-syntax"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scans** <a name="kw-scans"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **schemas** <a name="kw-schemas"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **script** <a name="kw-script"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scripts** <a name="kw-scripts"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **service** <a name="kw-service"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **set** <a name="kw-set"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **setup** <a name="kw-setup"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **single** <a name="kw-single"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **size** <a name="kw-size"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **snippets** <a name="kw-snippets"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specifications** <a name="kw-specifications"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **starting** <a name="kw-starting"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **statements** <a name="kw-statements"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **static** <a name="kw-static"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **strategies** <a name="kw-strategies"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **structure** <a name="kw-structure"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **structures** <a name="kw-structures"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **styled** <a name="kw-styled"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **styling** <a name="kw-styling"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggests** <a name="kw-suggests"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### T
+
+- **Tailwind** <a name="kw-tailwind"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Test** <a name="kw-test"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **This** <a name="kw-this"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Tool** <a name="kw-tool"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Training** <a name="kw-training"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **TypeScript** <a name="kw-typescript"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **TypeScript Vue.js .cursorrules prompt file** <a name="kw-typescript-vue-js--cursorrules-prompt-file"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **technical** <a name="kw-technical"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **techniques** <a name="kw-techniques"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **template** <a name="kw-template"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **test** <a name="kw-test"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tests** <a name="kw-tests"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **that** <a name="kw-that"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **through** <a name="kw-through"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tool** <a name="kw-tool"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **types** <a name="kw-types"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### U
+
+- **unexpected** <a name="kw-unexpected"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **unnecessary** <a name="kw-unnecessary"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **usage** <a name="kw-usage"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **use** <a name="kw-use"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **user** <a name="kw-user"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### V
+
+- **Validator** <a name="kw-validator"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Vue** <a name="kw-vue"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **validation** <a name="kw-validation"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **variable** <a name="kw-variable"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **vitals** <a name="kw-vitals"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **vueuse** <a name="kw-vueuse"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### W
+
+- **Web** <a name="kw-web"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **WebP** <a name="kw-webp"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What** <a name="kw-what"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What you can build** <a name="kw-what-you-can-build"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **web** <a name="kw-web"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **website** <a name="kw-website"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **when** <a name="kw-when"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **where** <a name="kw-where"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **will** <a name="kw-will"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **writing** <a name="kw-writing"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Y
+
+- **you** <a name="kw-you"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **your** <a name="kw-your"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Z
+
+- **Zod** <a name="kw-zod"></a>
+  - Found in: `rules/typescript-vuejs-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)

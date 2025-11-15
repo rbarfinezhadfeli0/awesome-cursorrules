@@ -1,0 +1,910 @@
+# Keywords: README.md
+
+**File**: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+**Total Keywords**: 278
+
+## Keyword Index
+
+
+### A
+
+- **ARIA** <a name="kw-aria"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Accessible** <a name="kw-accessible"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Additionally** <a name="kw-additionally"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Adherence** <a name="kw-adherence"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Animator** <a name="kw-animator"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Approach** <a name="kw-approach"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Author** <a name="kw-author"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **accessibility** <a name="kw-accessibility"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **accessible** <a name="kw-accessible"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **across** <a name="kw-across"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **actions** <a name="kw-actions"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **adding** <a name="kw-adding"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **adherence** <a name="kw-adherence"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **advanced** <a name="kw-advanced"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **aid** <a name="kw-aid"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allowing** <a name="kw-allowing"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **also** <a name="kw-also"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analysis** <a name="kw-analysis"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analyze** <a name="kw-analyze"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **animations** <a name="kw-animations"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **app** <a name="kw-app"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **application** <a name="kw-application"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **applications** <a name="kw-applications"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **apps** <a name="kw-apps"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **assistance** <a name="kw-assistance"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **attributes** <a name="kw-attributes"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### B
+
+- **Benefits** <a name="kw-benefits"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Build** <a name="kw-build"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **based** <a name="kw-based"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **behavior** <a name="kw-behavior"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **benefit** <a name="kw-benefit"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **best** <a name="kw-best"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **boosting** <a name="kw-boosting"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **build** <a name="kw-build"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **building** <a name="kw-building"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### C
+
+- **CSS** <a name="kw-css"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Component** <a name="kw-component"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Comprehensive** <a name="kw-comprehensive"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Create** <a name="kw-create"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **can** <a name="kw-can"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **capabilities** <a name="kw-capabilities"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **classes** <a name="kw-classes"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **clear** <a name="kw-clear"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **code** <a name="kw-code"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **collection** <a name="kw-collection"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **color** <a name="kw-color"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **colors** <a name="kw-colors"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **component** <a name="kw-component"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **components** <a name="kw-components"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **comprehensive** <a name="kw-comprehensive"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **concise** <a name="kw-concise"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **configuration** <a name="kw-configuration"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **consistent** <a name="kw-consistent"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **content** <a name="kw-content"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **contrast** <a name="kw-contrast"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **covers** <a name="kw-covers"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **creating** <a name="kw-creating"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cursorrules** <a name="kw-cursorrules"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **custom** <a name="kw-custom"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### D
+
+- **Data** <a name="kw-data"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Design** <a name="kw-design"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Develop** <a name="kw-develop"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Developers** <a name="kw-developers"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **data** <a name="kw-data"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **database** <a name="kw-database"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **defining** <a name="kw-defining"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **design** <a name="kw-design"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **designing** <a name="kw-designing"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **detailed** <a name="kw-detailed"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developers** <a name="kw-developers"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developing** <a name="kw-developing"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **different** <a name="kw-different"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **disconnected** <a name="kw-disconnected"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### E
+
+- **Emphasizes** <a name="kw-emphasizes"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Error** <a name="kw-error"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Extension** <a name="kw-extension"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **easily** <a name="kw-easily"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **elements** <a name="kw-elements"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasizes** <a name="kw-emphasizes"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enables** <a name="kw-enables"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **encourages** <a name="kw-encourages"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enhancements** <a name="kw-enhancements"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enhances** <a name="kw-enhances"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enhancing** <a name="kw-enhancing"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensure** <a name="kw-ensure"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensuring** <a name="kw-ensuring"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **error** <a name="kw-error"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **experience** <a name="kw-experience"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **extension** <a name="kw-extension"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### F
+
+- **Feedback** <a name="kw-feedback"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Firebase** <a name="kw-firebase"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **First** <a name="kw-first"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Form** <a name="kw-form"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Formik** <a name="kw-formik"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Furthermore** <a name="kw-furthermore"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **feature** <a name="kw-feature"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **features** <a name="kw-features"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **feedback** <a name="kw-feedback"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **feel** <a name="kw-feel"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **first** <a name="kw-first"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **fluid** <a name="kw-fluid"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focus** <a name="kw-focus"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **form** <a name="kw-form"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **friendly** <a name="kw-friendly"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **functionality** <a name="kw-functionality"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### G
+
+- **Generator** <a name="kw-generator"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Gesture** <a name="kw-gesture"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **generates** <a name="kw-generates"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **gestures** <a name="kw-gestures"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guide** <a name="kw-guide"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### H
+
+- **HTML** <a name="kw-html"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **handling** <a name="kw-handling"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **health** <a name="kw-health"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **highlighting** <a name="kw-highlighting"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **highlights** <a name="kw-highlights"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **hook** <a name="kw-hook"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### I
+
+- **Incorporates** <a name="kw-incorporates"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Insights** <a name="kw-insights"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Interaction** <a name="kw-interaction"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **image** <a name="kw-image"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **implement** <a name="kw-implement"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **implementing** <a name="kw-implementing"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **importance** <a name="kw-importance"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **improving** <a name="kw-improving"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **includes** <a name="kw-includes"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **insightful** <a name="kw-insightful"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **insights** <a name="kw-insights"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integrate** <a name="kw-integrate"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interactions** <a name="kw-interactions"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### L
+
+- **Library** <a name="kw-library"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Logs** <a name="kw-logs"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **larger** <a name="kw-larger"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **lazy** <a name="kw-lazy"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **libraries** <a name="kw-libraries"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **library** <a name="kw-library"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **like** <a name="kw-like"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **loading** <a name="kw-loading"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **logs** <a name="kw-logs"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### M
+
+- **Management** <a name="kw-management"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Manager** <a name="kw-manager"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Medication** <a name="kw-medication"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Micro** <a name="kw-micro"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Mobile** <a name="kw-mobile"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Momentum** <a name="kw-momentum"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **main** <a name="kw-main"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **management** <a name="kw-management"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **managing** <a name="kw-managing"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **medication** <a name="kw-medication"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **medications** <a name="kw-medications"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **messages** <a name="kw-messages"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **messaging** <a name="kw-messaging"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **micro** <a name="kw-micro"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **minimizing** <a name="kw-minimizing"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **mobile** <a name="kw-mobile"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **momentum** <a name="kw-momentum"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **monthly** <a name="kw-monthly"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### N
+
+- **native** <a name="kw-native"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### O
+
+- **Offer** <a name="kw-offer"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Offline** <a name="kw-offline"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Optimizer** <a name="kw-optimizer"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview** <a name="kw-overview"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview of .cursorrules prompt** <a name="kw-overview-of--cursorrules-prompt"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **offline** <a name="kw-offline"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **operations** <a name="kw-operations"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimal** <a name="kw-optimal"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimization** <a name="kw-optimization"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimize** <a name="kw-optimize"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimizing** <a name="kw-optimizing"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **organization** <a name="kw-organization"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **outlines** <a name="kw-outlines"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### P
+
+- **Plugin** <a name="kw-plugin"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Powered** <a name="kw-powered"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Provide** <a name="kw-provide"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Pull** <a name="kw-pull"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **page** <a name="kw-page"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **performance** <a name="kw-performance"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **persistence** <a name="kw-persistence"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **personalized** <a name="kw-personalized"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **pill** <a name="kw-pill"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **pinch** <a name="kw-pinch"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **plugin** <a name="kw-plugin"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **powered** <a name="kw-powered"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practices** <a name="kw-practices"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prakrit100** <a name="kw-prakrit100"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prefixes** <a name="kw-prefixes"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **principles** <a name="kw-principles"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **projects** <a name="kw-projects"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **proper** <a name="kw-proper"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provides** <a name="kw-provides"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **pull** <a name="kw-pull"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Q
+
+- **Query** <a name="kw-query"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **queries** <a name="kw-queries"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### R
+
+- **React** <a name="kw-react"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Ready** <a name="kw-ready"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Refresh** <a name="kw-refresh"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Responsive** <a name="kw-responsive"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **react** <a name="kw-react"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **read** <a name="kw-read"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **recommendations** <a name="kw-recommendations"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **refresh** <a name="kw-refresh"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reliability** <a name="kw-reliability"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reports** <a name="kw-reports"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **request** <a name="kw-request"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **responsive** <a name="kw-responsive"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **rules** <a name="kw-rules"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### S
+
+- **SDK** <a name="kw-sdk"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Scrolling** <a name="kw-scrolling"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Synopsis** <a name="kw-synopsis"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **System** <a name="kw-system"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scaling** <a name="kw-scaling"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **screen** <a name="kw-screen"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **screens** <a name="kw-screens"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scrolling** <a name="kw-scrolling"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **seamless** <a name="kw-seamless"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **security** <a name="kw-security"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **semantic** <a name="kw-semantic"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **serves** <a name="kw-serves"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **service** <a name="kw-service"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **sizes** <a name="kw-sizes"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **smooth** <a name="kw-smooth"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **states** <a name="kw-states"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **statistical** <a name="kw-statistical"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **styles** <a name="kw-styles"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **subtle** <a name="kw-subtle"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **success** <a name="kw-success"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **such** <a name="kw-such"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggestions** <a name="kw-suggestions"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggests** <a name="kw-suggests"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suite** <a name="kw-suite"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **swipe** <a name="kw-swipe"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **sync** <a name="kw-sync"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **system** <a name="kw-system"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### T
+
+- **Tailwind** <a name="kw-tailwind"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Tailwind React Firebase .cursorrules prompt file** <a name="kw-tailwind-react-firebase--cursorrules-prompt-file"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **This** <a name="kw-this"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Token** <a name="kw-token"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Toolkit** <a name="kw-toolkit"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Touch** <a name="kw-touch"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Tracker** <a name="kw-tracker"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Typography** <a name="kw-typography"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **techniques** <a name="kw-techniques"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **technologies** <a name="kw-technologies"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **templates** <a name="kw-templates"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **text** <a name="kw-text"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **that** <a name="kw-that"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **their** <a name="kw-their"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tokens** <a name="kw-tokens"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tool** <a name="kw-tool"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tools** <a name="kw-tools"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **touch** <a name="kw-touch"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tracking** <a name="kw-tracking"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **transitions** <a name="kw-transitions"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **trends** <a name="kw-trends"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **typography** <a name="kw-typography"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### U
+
+- **unnecessary** <a name="kw-unnecessary"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **updating** <a name="kw-updating"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **upscaling** <a name="kw-upscaling"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **use** <a name="kw-use"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **user** <a name="kw-user"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **uses** <a name="kw-uses"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **utility** <a name="kw-utility"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **utilizing** <a name="kw-utilizing"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### V
+
+- **validation** <a name="kw-validation"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **virtualization** <a name="kw-virtualization"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### W
+
+- **What** <a name="kw-what"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What you can build** <a name="kw-what-you-can-build"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Wrapper** <a name="kw-wrapper"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **web** <a name="kw-web"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **when** <a name="kw-when"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **will** <a name="kw-will"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **within** <a name="kw-within"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **wrapper** <a name="kw-wrapper"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **write** <a name="kw-write"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Y
+
+- **you** <a name="kw-you"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Z
+
+- **zoom** <a name="kw-zoom"></a>
+  - Found in: `rules/tailwind-react-firebase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)

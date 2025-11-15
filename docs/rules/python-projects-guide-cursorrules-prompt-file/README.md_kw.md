@@ -1,0 +1,913 @@
+# Keywords: README.md
+
+**File**: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+**Total Keywords**: 279
+
+## Keyword Index
+
+
+### A
+
+- **Actions** <a name="kw-actions"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Additionally** <a name="kw-additionally"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Assistant** <a name="kw-assistant"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Assisted** <a name="kw-assisted"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Author** <a name="kw-author"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Automatic** <a name="kw-automatic"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **access** <a name="kw-access"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **across** <a name="kw-across"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **adherence** <a name="kw-adherence"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **adhering** <a name="kw-adhering"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **advocates** <a name="kw-advocates"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **aiding** <a name="kw-aiding"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **aims** <a name="kw-aims"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allows** <a name="kw-allows"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analyzing** <a name="kw-analyzing"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **any** <a name="kw-any"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **app** <a name="kw-app"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **applications** <a name="kw-applications"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **architecture** <a name="kw-architecture"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **are** <a name="kw-are"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **assistant** <a name="kw-assistant"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **assists** <a name="kw-assists"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **automatically** <a name="kw-automatically"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### B
+
+- **Benefits** <a name="kw-benefits"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Boilerplate** <a name="kw-boilerplate"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **based** <a name="kw-based"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **behavior** <a name="kw-behavior"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **best** <a name="kw-best"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **boilerplate** <a name="kw-boilerplate"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **bossjones** <a name="kw-bossjones"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **both** <a name="kw-both"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **box** <a name="kw-box"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **build** <a name="kw-build"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **but** <a name="kw-but"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### C
+
+- **Code** <a name="kw-code"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Comprehensive** <a name="kw-comprehensive"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Configuration** <a name="kw-configuration"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **can** <a name="kw-can"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **capabilities** <a name="kw-capabilities"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **capture** <a name="kw-capture"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **capturing** <a name="kw-capturing"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **checks** <a name="kw-checks"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **clarity** <a name="kw-clarity"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **clear** <a name="kw-clear"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **code** <a name="kw-code"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **coding** <a name="kw-coding"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **collection** <a name="kw-collection"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **comments** <a name="kw-comments"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **common** <a name="kw-common"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **complete** <a name="kw-complete"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **components** <a name="kw-components"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **comprehensive** <a name="kw-comprehensive"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **config** <a name="kw-config"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **configuration** <a name="kw-configuration"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **configurations** <a name="kw-configurations"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **configured** <a name="kw-configured"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **conflicts** <a name="kw-conflicts"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **consistency** <a name="kw-consistency"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **context** <a name="kw-context"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **continuous** <a name="kw-continuous"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **controllers** <a name="kw-controllers"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **conventions** <a name="kw-conventions"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **create** <a name="kw-create"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cursorrules** <a name="kw-cursorrules"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### D
+
+- **Dashboard** <a name="kw-dashboard"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Dependency** <a name="kw-dependency"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Design** <a name="kw-design"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Developers** <a name="kw-developers"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Documentation** <a name="kw-documentation"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dashboard** <a name="kw-dashboard"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **debugging** <a name="kw-debugging"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **defines** <a name="kw-defines"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dependencies** <a name="kw-dependencies"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dependency** <a name="kw-dependency"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **deploying** <a name="kw-deploying"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **deployment** <a name="kw-deployment"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **descriptive** <a name="kw-descriptive"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **design** <a name="kw-design"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **designed** <a name="kw-designed"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **detailed** <a name="kw-detailed"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **details** <a name="kw-details"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developers** <a name="kw-developers"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **development** <a name="kw-development"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **directories** <a name="kw-directories"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **distinct** <a name="kw-distinct"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **docs** <a name="kw-docs"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **docstrings** <a name="kw-docstrings"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **documentation** <a name="kw-documentation"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### E
+
+- **Environment** <a name="kw-environment"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Error** <a name="kw-error"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **easier** <a name="kw-easier"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **effective** <a name="kw-effective"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **effort** <a name="kw-effort"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasizes** <a name="kw-emphasizes"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enabling** <a name="kw-enabling"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **encourages** <a name="kw-encourages"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enhance** <a name="kw-enhance"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensuring** <a name="kw-ensuring"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **environment** <a name="kw-environment"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **environments** <a name="kw-environments"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **error** <a name="kw-error"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **examples** <a name="kw-examples"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **exceptions** <a name="kw-exceptions"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **explanations** <a name="kw-explanations"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### F
+
+- **Framework** <a name="kw-framework"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **feedback** <a name="kw-feedback"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **files** <a name="kw-files"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focused** <a name="kw-focused"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **friendly** <a name="kw-friendly"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### G
+
+- **Generator** <a name="kw-generator"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **GitHub** <a name="kw-github"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **GitLab** <a name="kw-gitlab"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Guide** <a name="kw-guide"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **generated** <a name="kw-generated"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **generates** <a name="kw-generates"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guide** <a name="kw-guide"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guides** <a name="kw-guides"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### H
+
+- **Handling** <a name="kw-handling"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **handling** <a name="kw-handling"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **health** <a name="kw-health"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **helps** <a name="kw-helps"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **high** <a name="kw-high"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **hints** <a name="kw-hints"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **how** <a name="kw-how"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### I
+
+- **implement** <a name="kw-implement"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **implementation** <a name="kw-implementation"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **includes** <a name="kw-includes"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **including** <a name="kw-including"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **insights** <a name="kw-insights"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integrated** <a name="kw-integrated"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integrates** <a name="kw-integrates"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integration** <a name="kw-integration"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interface** <a name="kw-interface"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **into** <a name="kw-into"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **issues** <a name="kw-issues"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### L
+
+- **Library** <a name="kw-library"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **LogRocket** <a name="kw-logrocket"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Logging** <a name="kw-logging"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **leveraging** <a name="kw-leveraging"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **library** <a name="kw-library"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **like** <a name="kw-like"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **logging** <a name="kw-logging"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **looking** <a name="kw-looking"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### M
+
+- **MVC** <a name="kw-mvc"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Manager** <a name="kw-manager"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Modular** <a name="kw-modular"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Monitoring** <a name="kw-monitoring"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **made** <a name="kw-made"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **maintainable** <a name="kw-maintainable"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **maintaining** <a name="kw-maintaining"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **making** <a name="kw-making"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **managed** <a name="kw-managed"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **management** <a name="kw-management"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **managing** <a name="kw-managing"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **manual** <a name="kw-manual"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **models** <a name="kw-models"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modular** <a name="kw-modular"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modules** <a name="kw-modules"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **more** <a name="kw-more"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### N
+
+- **names** <a name="kw-names"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **naming** <a name="kw-naming"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### O
+
+- **Overview** <a name="kw-overview"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview of .cursorrules prompt** <a name="kw-overview-of--cursorrules-prompt"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **offers** <a name="kw-offers"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimizing** <a name="kw-optimizing"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **organization** <a name="kw-organization"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **organizing** <a name="kw-organizing"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **out** <a name="kw-out"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **outputs** <a name="kw-outputs"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### P
+
+- **Powered** <a name="kw-powered"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Project** <a name="kw-project"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Projects** <a name="kw-projects"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Python** <a name="kw-python"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Python Projects Guide .cursorrules prompt file** <a name="kw-python-projects-guide--cursorrules-prompt-file"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **patterns** <a name="kw-patterns"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **pipelines** <a name="kw-pipelines"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **potential** <a name="kw-potential"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practices** <a name="kw-practices"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **pre** <a name="kw-pre"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **preferred** <a name="kw-preferred"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **principles** <a name="kw-principles"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **processes** <a name="kw-processes"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **project** <a name="kw-project"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **projects** <a name="kw-projects"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **promotes** <a name="kw-promotes"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provide** <a name="kw-provide"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provides** <a name="kw-provides"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **pytest** <a name="kw-pytest"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Q
+
+- **Quality** <a name="kw-quality"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **quality** <a name="kw-quality"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **quick** <a name="kw-quick"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### R
+
+- **README** <a name="kw-readme"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Repository** <a name="kw-repository"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Review** <a name="kw-review"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Ruff** <a name="kw-ruff"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ready** <a name="kw-ready"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **real** <a name="kw-real"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **recommendations** <a name="kw-recommendations"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reduces** <a name="kw-reduces"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **repository** <a name="kw-repository"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **resolve** <a name="kw-resolve"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **results** <a name="kw-results"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **review** <a name="kw-review"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **rich** <a name="kw-rich"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **robust** <a name="kw-robust"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### S
+
+- **Sentry** <a name="kw-sentry"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Synopsis** <a name="kw-synopsis"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **securely** <a name="kw-securely"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **separate** <a name="kw-separate"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **serves** <a name="kw-serves"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **service** <a name="kw-service"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **services** <a name="kw-services"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **setting** <a name="kw-setting"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **similar** <a name="kw-similar"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **snippets** <a name="kw-snippets"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **source** <a name="kw-source"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specializes** <a name="kw-specializes"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specify** <a name="kw-specify"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **standards** <a name="kw-standards"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **start** <a name="kw-start"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **store** <a name="kw-store"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **strong** <a name="kw-strong"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **structure** <a name="kw-structure"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **structured** <a name="kw-structured"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **structures** <a name="kw-structures"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **style** <a name="kw-style"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suitable** <a name="kw-suitable"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **supports** <a name="kw-supports"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### T
+
+- **Template** <a name="kw-template"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **This** <a name="kw-this"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Tool** <a name="kw-tool"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tailored** <a name="kw-tailored"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tasks** <a name="kw-tasks"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **teams** <a name="kw-teams"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **template** <a name="kw-template"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **templates** <a name="kw-templates"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **testing** <a name="kw-testing"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tests** <a name="kw-tests"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **that** <a name="kw-that"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **their** <a name="kw-their"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **them** <a name="kw-them"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **these** <a name="kw-these"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **this** <a name="kw-this"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **thorough** <a name="kw-thorough"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **through** <a name="kw-through"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **time** <a name="kw-time"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tool** <a name="kw-tool"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **trace** <a name="kw-trace"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tracking** <a name="kw-tracking"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **trees** <a name="kw-trees"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **type** <a name="kw-type"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### U
+
+- **Users** <a name="kw-users"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **understand** <a name="kw-understand"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **update** <a name="kw-update"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **use** <a name="kw-use"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **user** <a name="kw-user"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **uses** <a name="kw-uses"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **utilities** <a name="kw-utilities"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### V
+
+- **Virtual** <a name="kw-virtual"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Visualizer** <a name="kw-visualizer"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **variables** <a name="kw-variables"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **various** <a name="kw-various"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **via** <a name="kw-via"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **virtual** <a name="kw-virtual"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **visualization** <a name="kw-visualization"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **visualizes** <a name="kw-visualizes"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **visually** <a name="kw-visually"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### W
+
+- **What** <a name="kw-what"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What you can build** <a name="kw-what-you-can-build"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **web** <a name="kw-web"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **well** <a name="kw-well"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **which** <a name="kw-which"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **workflows** <a name="kw-workflows"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Y
+
+- **YAML** <a name="kw-yaml"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **you** <a name="kw-you"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Z
+
+- **zip** <a name="kw-zip"></a>
+  - Found in: `rules/python-projects-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)

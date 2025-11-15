@@ -1,0 +1,925 @@
+# Keywords: README.md
+
+**File**: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+**Total Keywords**: 282
+
+## Keyword Index
+
+
+### A
+
+- **API** <a name="kw-api"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ARIA** <a name="kw-aria"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Accessibility** <a name="kw-accessibility"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Android** <a name="kw-android"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Animation** <a name="kw-animation"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Apps** <a name="kw-apps"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Author** <a name="kw-author"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **accessibility** <a name="kw-accessibility"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **accessible** <a name="kw-accessible"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **across** <a name="kw-across"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **add** <a name="kw-add"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **addresses** <a name="kw-addresses"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **adjustments** <a name="kw-adjustments"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allowing** <a name="kw-allowing"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allows** <a name="kw-allows"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **also** <a name="kw-also"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analyze** <a name="kw-analyze"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **animations** <a name="kw-animations"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **app** <a name="kw-app"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **applications** <a name="kw-applications"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **apps** <a name="kw-apps"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **architecture** <a name="kw-architecture"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **areas** <a name="kw-areas"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **authentication** <a name="kw-authentication"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **auto** <a name="kw-auto"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **automating** <a name="kw-automating"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **avoiding** <a name="kw-avoiding"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### B
+
+- **Benefits** <a name="kw-benefits"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Boundary** <a name="kw-boundary"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Build** <a name="kw-build"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **based** <a name="kw-based"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **best** <a name="kw-best"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **build** <a name="kw-build"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **built** <a name="kw-built"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### C
+
+- **Checker** <a name="kw-checker"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Component** <a name="kw-component"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Construct** <a name="kw-construct"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Context** <a name="kw-context"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Create** <a name="kw-create"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **can** <a name="kw-can"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **capturing** <a name="kw-capturing"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **class** <a name="kw-class"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **code** <a name="kw-code"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **collection** <a name="kw-collection"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **common** <a name="kw-common"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **compatibility** <a name="kw-compatibility"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **component** <a name="kw-component"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **components** <a name="kw-components"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **concise** <a name="kw-concise"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **configuration** <a name="kw-configuration"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **configurations** <a name="kw-configurations"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **configured** <a name="kw-configured"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **conventions** <a name="kw-conventions"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **covered** <a name="kw-covered"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **create** <a name="kw-create"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cursorrules** <a name="kw-cursorrules"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **custom** <a name="kw-custom"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **customizable** <a name="kw-customizable"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### D
+
+- **Dark** <a name="kw-dark"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Data** <a name="kw-data"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Design** <a name="kw-design"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Detox** <a name="kw-detox"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Develop** <a name="kw-develop"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Developers** <a name="kw-developers"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dark** <a name="kw-dark"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **data** <a name="kw-data"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **deep** <a name="kw-deep"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **deployment** <a name="kw-deployment"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **design** <a name="kw-design"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **designers** <a name="kw-designers"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **designs** <a name="kw-designs"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developers** <a name="kw-developers"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **development** <a name="kw-development"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **different** <a name="kw-different"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **documentation** <a name="kw-documentation"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dynamically** <a name="kw-dynamically"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### E
+
+- **Error** <a name="kw-error"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Expo** <a name="kw-expo"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **easily** <a name="kw-easily"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **easy** <a name="kw-easy"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **effective** <a name="kw-effective"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasizes** <a name="kw-emphasizes"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enabling** <a name="kw-enabling"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **encouraging** <a name="kw-encouraging"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **encrypted** <a name="kw-encrypted"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enhancing** <a name="kw-enhancing"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensure** <a name="kw-ensure"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensuring** <a name="kw-ensuring"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **environment** <a name="kw-environment"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **error** <a name="kw-error"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **errors** <a name="kw-errors"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **examples** <a name="kw-examples"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **expo** <a name="kw-expo"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### F
+
+- **Figma** <a name="kw-figma"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Flexbox** <a name="kw-flexbox"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **facilitating** <a name="kw-facilitating"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focusing** <a name="kw-focusing"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **follow** <a name="kw-follow"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **formatting** <a name="kw-formatting"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **fostering** <a name="kw-fostering"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **functional** <a name="kw-functional"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### G
+
+- **Generator** <a name="kw-generator"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Global** <a name="kw-global"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **generates** <a name="kw-generates"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **gesture** <a name="kw-gesture"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **gestures** <a name="kw-gestures"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **global** <a name="kw-global"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guidelines** <a name="kw-guidelines"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### H
+
+- **HOC** <a name="kw-hoc"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **handler** <a name="kw-handler"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **handling** <a name="kw-handling"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **helps** <a name="kw-helps"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **high** <a name="kw-high"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **higher** <a name="kw-higher"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **hooks** <a name="kw-hooks"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### I
+
+- **Internationalization** <a name="kw-internationalization"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **iOS** <a name="kw-ios"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **identity** <a name="kw-identity"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **images** <a name="kw-images"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **implementation** <a name="kw-implementation"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **implements** <a name="kw-implements"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **include** <a name="kw-include"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **includes** <a name="kw-includes"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integration** <a name="kw-integration"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **internationalization** <a name="kw-internationalization"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### J
+
+- **Jest** <a name="kw-jest"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### K
+
+- **Key** <a name="kw-key"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Kit** <a name="kw-kit"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### L
+
+- **Library** <a name="kw-library"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Link** <a name="kw-link"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **languages** <a name="kw-languages"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **layout** <a name="kw-layout"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **lazy** <a name="kw-lazy"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **leveraging** <a name="kw-leveraging"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **library** <a name="kw-library"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **linking** <a name="kw-linking"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **loading** <a name="kw-loading"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **localization** <a name="kw-localization"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **logging** <a name="kw-logging"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### M
+
+- **Manager** <a name="kw-manager"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Mobile** <a name="kw-mobile"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Mode** <a name="kw-mode"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **managed** <a name="kw-managed"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **management** <a name="kw-management"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **managing** <a name="kw-managing"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **meet** <a name="kw-meet"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **memoization** <a name="kw-memoization"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **mobile** <a name="kw-mobile"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **mode** <a name="kw-mode"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modules** <a name="kw-modules"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **multiple** <a name="kw-multiple"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### N
+
+- **Native** <a name="kw-native"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **naming** <a name="kw-naming"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **native** <a name="kw-native"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **navigation** <a name="kw-navigation"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### O
+
+- **Offer** <a name="kw-offer"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **OpenAPI** <a name="kw-openapi"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Optimization** <a name="kw-optimization"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview** <a name="kw-overview"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview of .cursorrules prompt** <a name="kw-overview-of--cursorrules-prompt"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **official** <a name="kw-official"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **online** <a name="kw-online"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimization** <a name="kw-optimization"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimize** <a name="kw-optimize"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimized** <a name="kw-optimized"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimizing** <a name="kw-optimizing"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **order** <a name="kw-order"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **orientations** <a name="kw-orientations"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### P
+
+- **Performance** <a name="kw-performance"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Plugin** <a name="kw-plugin"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Provide** <a name="kw-provide"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **package** <a name="kw-package"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **patterns** <a name="kw-patterns"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **performance** <a name="kw-performance"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **performant** <a name="kw-performant"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **platforms** <a name="kw-platforms"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **plugin** <a name="kw-plugin"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practices** <a name="kw-practices"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **pre** <a name="kw-pre"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **preview** <a name="kw-preview"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **processes** <a name="kw-processes"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **programming** <a name="kw-programming"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **projects** <a name="kw-projects"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **promotes** <a name="kw-promotes"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **proper** <a name="kw-proper"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **props** <a name="kw-props"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provide** <a name="kw-provide"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provider** <a name="kw-provider"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provides** <a name="kw-provides"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **providing** <a name="kw-providing"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### R
+
+- **RTL** <a name="kw-rtl"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **React** <a name="kw-react"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Reanimated** <a name="kw-reanimated"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **react** <a name="kw-react"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reanimated** <a name="kw-reanimated"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reducer** <a name="kw-reducer"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reducing** <a name="kw-reducing"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **renders** <a name="kw-renders"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reporter** <a name="kw-reporter"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **responsive** <a name="kw-responsive"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **retrieving** <a name="kw-retrieving"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reusable** <a name="kw-reusable"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **robust** <a name="kw-robust"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **roles** <a name="kw-roles"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **routing** <a name="kw-routing"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **runtime** <a name="kw-runtime"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### S
+
+- **Schema** <a name="kw-schema"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Secure** <a name="kw-secure"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Sentry** <a name="kw-sentry"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Service** <a name="kw-service"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Snippet** <a name="kw-snippet"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Solution** <a name="kw-solution"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Starter** <a name="kw-starter"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Storage** <a name="kw-storage"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Swagger** <a name="kw-swagger"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Synopsis** <a name="kw-synopsis"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scans** <a name="kw-scans"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **schemas** <a name="kw-schemas"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **screen** <a name="kw-screen"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **seamless** <a name="kw-seamless"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **securely** <a name="kw-securely"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **security** <a name="kw-security"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **sensitive** <a name="kw-sensitive"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **service** <a name="kw-service"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **set** <a name="kw-set"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **setup** <a name="kw-setup"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **sizes** <a name="kw-sizes"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **snippets** <a name="kw-snippets"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specifically** <a name="kw-specifically"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **standards** <a name="kw-standards"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **starter** <a name="kw-starter"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **startup** <a name="kw-startup"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **state** <a name="kw-state"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **storage** <a name="kw-storage"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **storing** <a name="kw-storing"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **straightforward** <a name="kw-straightforward"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **strategies** <a name="kw-strategies"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **structured** <a name="kw-structured"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **styled** <a name="kw-styled"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **styling** <a name="kw-styling"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggestions** <a name="kw-suggestions"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **support** <a name="kw-support"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **supporting** <a name="kw-supporting"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **switch** <a name="kw-switch"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **syntax** <a name="kw-syntax"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### T
+
+- **Tester** <a name="kw-tester"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Theme** <a name="kw-theme"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Tool** <a name="kw-tool"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **TypeScript** <a name="kw-typescript"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **TypeScript Expo Jest Detox .cursorrules prompt file** <a name="kw-typescript-expo-jest-detox--cursorrules-prompt-file"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **techniques** <a name="kw-techniques"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **template** <a name="kw-template"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **test** <a name="kw-test"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **testing** <a name="kw-testing"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **that** <a name="kw-that"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **their** <a name="kw-their"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **themes** <a name="kw-themes"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **they** <a name="kw-they"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **this** <a name="kw-this"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **times** <a name="kw-times"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tool** <a name="kw-tool"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### U
+
+- **universal** <a name="kw-universal"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **updates** <a name="kw-updates"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **use** <a name="kw-use"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **useColorScheme** <a name="kw-usecolorscheme"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **useWindowDimensions** <a name="kw-usewindowdimensions"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **user** <a name="kw-user"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **utilizing** <a name="kw-utilizing"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### V
+
+- **Validation** <a name="kw-validation"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **validation** <a name="kw-validation"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### W
+
+- **What** <a name="kw-what"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What you can build** <a name="kw-what-you-can-build"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **web** <a name="kw-web"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **well** <a name="kw-well"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **workflow** <a name="kw-workflow"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **working** <a name="kw-working"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **writing** <a name="kw-writing"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Y
+
+- **you** <a name="kw-you"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Z
+
+- **Zod** <a name="kw-zod"></a>
+  - Found in: `rules/typescript-expo-jest-detox-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)

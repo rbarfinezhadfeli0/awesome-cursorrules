@@ -1,0 +1,766 @@
+# Keywords: README.md
+
+**File**: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+**Total Keywords**: 231
+
+## Keyword Index
+
+
+### A
+
+- **Additionally** <a name="kw-additionally"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Applications** <a name="kw-applications"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Aria** <a name="kw-aria"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Author** <a name="kw-author"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **according** <a name="kw-according"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **advises** <a name="kw-advises"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **aiding** <a name="kw-aiding"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allows** <a name="kw-allows"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **also** <a name="kw-also"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analyze** <a name="kw-analyze"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analyzes** <a name="kw-analyzes"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **applications** <a name="kw-applications"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **apps** <a name="kw-apps"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **avoiding** <a name="kw-avoiding"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### B
+
+- **Benefits** <a name="kw-benefits"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **based** <a name="kw-based"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **boilerplate** <a name="kw-boilerplate"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **boundaries** <a name="kw-boundaries"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **build** <a name="kw-build"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **built** <a name="kw-built"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### C
+
+- **CLI** <a name="kw-cli"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **CSS** <a name="kw-css"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Checker** <a name="kw-checker"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Component** <a name="kw-component"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **can** <a name="kw-can"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **challenges** <a name="kw-challenges"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **clauses** <a name="kw-clauses"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **clean** <a name="kw-clean"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **client** <a name="kw-client"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **code** <a name="kw-code"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **coding** <a name="kw-coding"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **component** <a name="kw-component"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **components** <a name="kw-components"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **comprehensive** <a name="kw-comprehensive"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **concise** <a name="kw-concise"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **consistent** <a name="kw-consistent"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **conventions** <a name="kw-conventions"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **convert** <a name="kw-convert"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **create** <a name="kw-create"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **creates** <a name="kw-creates"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **critical** <a name="kw-critical"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cursorrules** <a name="kw-cursorrules"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### D
+
+- **Dashboard** <a name="kw-dashboard"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Data** <a name="kw-data"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Design** <a name="kw-design"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Developers** <a name="kw-developers"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Directory** <a name="kw-directory"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dashboard** <a name="kw-dashboard"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dashes** <a name="kw-dashes"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **data** <a name="kw-data"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **declarative** <a name="kw-declarative"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **design** <a name="kw-design"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **designs** <a name="kw-designs"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **desktop** <a name="kw-desktop"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developers** <a name="kw-developers"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developing** <a name="kw-developing"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **development** <a name="kw-development"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **directories** <a name="kw-directories"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **duplication** <a name="kw-duplication"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dynamic** <a name="kw-dynamic"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### E
+
+- **Emphasizes** <a name="kw-emphasizes"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Error** <a name="kw-error"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **early** <a name="kw-early"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **editors** <a name="kw-editors"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **educational** <a name="kw-educational"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **efficient** <a name="kw-efficient"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **efficiently** <a name="kw-efficiently"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasizes** <a name="kw-emphasizes"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enforces** <a name="kw-enforces"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensuring** <a name="kw-ensuring"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **error** <a name="kw-error"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **errors** <a name="kw-errors"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **especially** <a name="kw-especially"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **examples** <a name="kw-examples"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **expected** <a name="kw-expected"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### F
+
+- **Fetching** <a name="kw-fetching"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Form** <a name="kw-form"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Functional** <a name="kw-functional"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **fetching** <a name="kw-fetching"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **first** <a name="kw-first"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focused** <a name="kw-focused"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focusing** <a name="kw-focusing"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **following** <a name="kw-following"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **form** <a name="kw-form"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **format** <a name="kw-format"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **friendly** <a name="kw-friendly"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **functional** <a name="kw-functional"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### G
+
+- **Generator** <a name="kw-generator"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Guide** <a name="kw-guide"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guard** <a name="kw-guard"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guide** <a name="kw-guide"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guidelines** <a name="kw-guidelines"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### H
+
+- **Handling** <a name="kw-handling"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **handle** <a name="kw-handle"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **handling** <a name="kw-handling"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **highlighted** <a name="kw-highlighted"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### I
+
+- **Image** <a name="kw-image"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **images** <a name="kw-images"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **implement** <a name="kw-implement"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **implementing** <a name="kw-implementing"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **include** <a name="kw-include"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **including** <a name="kw-including"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integrates** <a name="kw-integrates"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integrating** <a name="kw-integrating"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interactive** <a name="kw-interactive"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interfaces** <a name="kw-interfaces"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **iteration** <a name="kw-iteration"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### L
+
+- **Lazy** <a name="kw-lazy"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Library** <a name="kw-library"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Linter** <a name="kw-linter"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Loading** <a name="kw-loading"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **lazy** <a name="kw-lazy"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **leverage** <a name="kw-leverage"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **libraries** <a name="kw-libraries"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **library** <a name="kw-library"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **like** <a name="kw-like"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **limiting** <a name="kw-limiting"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **loading** <a name="kw-loading"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **log** <a name="kw-log"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **logging** <a name="kw-logging"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **lowercase** <a name="kw-lowercase"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### M
+
+- **managing** <a name="kw-managing"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **maps** <a name="kw-maps"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **messaging** <a name="kw-messaging"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **minimizing** <a name="kw-minimizing"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modeled** <a name="kw-modeled"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modular** <a name="kw-modular"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modularization** <a name="kw-modularization"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### N
+
+- **Next** <a name="kw-next"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **naming** <a name="kw-naming"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **non** <a name="kw-non"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### O
+
+- **Optimizer** <a name="kw-optimizer"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview** <a name="kw-overview"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview of .cursorrules prompt** <a name="kw-overview-of--cursorrules-prompt"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **offering** <a name="kw-offering"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **online** <a name="kw-online"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **open** <a name="kw-open"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimal** <a name="kw-optimal"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimization** <a name="kw-optimization"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimizations** <a name="kw-optimizations"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimized** <a name="kw-optimized"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimizing** <a name="kw-optimizing"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **outlines** <a name="kw-outlines"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### P
+
+- **Performance** <a name="kw-performance"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Plugin** <a name="kw-plugin"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Prioritizes** <a name="kw-prioritizes"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Programming** <a name="kw-programming"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **patterns** <a name="kw-patterns"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **per** <a name="kw-per"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **performance** <a name="kw-performance"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **platform** <a name="kw-platform"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **plugin** <a name="kw-plugin"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **popular** <a name="kw-popular"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practice** <a name="kw-practice"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practices** <a name="kw-practices"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **pre** <a name="kw-pre"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **preferences** <a name="kw-preferences"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **principles** <a name="kw-principles"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **programming** <a name="kw-programming"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **project** <a name="kw-project"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **promoting** <a name="kw-promoting"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provides** <a name="kw-provides"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **providing** <a name="kw-providing"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### R
+
+- **Radix** <a name="kw-radix"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **React** <a name="kw-react"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Recommends** <a name="kw-recommends"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Remix** <a name="kw-remix"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Responsive** <a name="kw-responsive"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **recommending** <a name="kw-recommending"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **references** <a name="kw-references"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **rendering** <a name="kw-rendering"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **responsive** <a name="kw-responsive"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **returns** <a name="kw-returns"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **routing** <a name="kw-routing"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### S
+
+- **Shadcn** <a name="kw-shadcn"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Simulator** <a name="kw-simulator"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Synopsis** <a name="kw-synopsis"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scenarios** <a name="kw-scenarios"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **schema** <a name="kw-schema"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **server** <a name="kw-server"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **service** <a name="kw-service"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **set** <a name="kw-set"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **simplify** <a name="kw-simplify"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **simulations** <a name="kw-simulations"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **size** <a name="kw-size"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **source** <a name="kw-source"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specific** <a name="kw-specific"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specified** <a name="kw-specified"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **state** <a name="kw-state"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **stresses** <a name="kw-stresses"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **structure** <a name="kw-structure"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **structured** <a name="kw-structured"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **style** <a name="kw-style"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **styling** <a name="kw-styling"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **such** <a name="kw-such"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggesting** <a name="kw-suggesting"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggestions** <a name="kw-suggestions"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **syntactic** <a name="kw-syntactic"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **syntax** <a name="kw-syntax"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### T
+
+- **Tailwind** <a name="kw-tailwind"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **TypeScript** <a name="kw-typescript"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **TypeScript Zod Tailwind Next.js .cursorrules prompt file** <a name="kw-typescript-zod-tailwind-next-js--cursorrules-prompt-file"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **techniques** <a name="kw-techniques"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **test** <a name="kw-test"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **that** <a name="kw-that"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **this** <a name="kw-this"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tool** <a name="kw-tool"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **track** <a name="kw-track"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tutorials** <a name="kw-tutorials"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### U
+
+- **URL** <a name="kw-url"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **usage** <a name="kw-usage"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **use** <a name="kw-use"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **useEffect** <a name="kw-useeffect"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **user** <a name="kw-user"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **utilizing** <a name="kw-utilizing"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### V
+
+- **Validation** <a name="kw-validation"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Vitals** <a name="kw-vitals"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Vivek018** <a name="kw-vivek018"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **validation** <a name="kw-validation"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **verify** <a name="kw-verify"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### W
+
+- **Web** <a name="kw-web"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **WebP** <a name="kw-webp"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What** <a name="kw-what"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What you can build** <a name="kw-what-you-can-build"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **web** <a name="kw-web"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **website** <a name="kw-website"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Y
+
+- **you** <a name="kw-you"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Z
+
+- **Zod** <a name="kw-zod"></a>
+  - Found in: `rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)

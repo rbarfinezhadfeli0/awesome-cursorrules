@@ -1,0 +1,883 @@
+# Keywords: README.md
+
+**File**: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+**Total Keywords**: 268
+
+## Keyword Index
+
+
+### A
+
+- **API** <a name="kw-api"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **APIs** <a name="kw-apis"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Additionally** <a name="kw-additionally"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Analyzer** <a name="kw-analyzer"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Asynchronous** <a name="kw-asynchronous"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Author** <a name="kw-author"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **accurate** <a name="kw-accurate"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **advocates** <a name="kw-advocates"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **aid** <a name="kw-aid"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allows** <a name="kw-allows"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **always** <a name="kw-always"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analysis** <a name="kw-analysis"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analyzes** <a name="kw-analyzes"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **applications** <a name="kw-applications"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **architecture** <a name="kw-architecture"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **architectures** <a name="kw-architectures"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **around** <a name="kw-around"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **arrow** <a name="kw-arrow"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **async** <a name="kw-async"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **asynchronous** <a name="kw-asynchronous"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **automatically** <a name="kw-automatically"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **await** <a name="kw-await"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **axios** <a name="kw-axios"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### B
+
+- **Benefits** <a name="kw-benefits"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Build** <a name="kw-build"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **based** <a name="kw-based"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **best** <a name="kw-best"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **better** <a name="kw-better"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **between** <a name="kw-between"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **build** <a name="kw-build"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **building** <a name="kw-building"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **built** <a name="kw-built"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### C
+
+- **CLI** <a name="kw-cli"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Configuration** <a name="kw-configuration"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Construct** <a name="kw-construct"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Create** <a name="kw-create"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **can** <a name="kw-can"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **capabilities** <a name="kw-capabilities"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **clean** <a name="kw-clean"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **code** <a name="kw-code"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **codebases** <a name="kw-codebases"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **coding** <a name="kw-coding"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **comments** <a name="kw-comments"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **composability** <a name="kw-composability"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **composable** <a name="kw-composable"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **comprehensive** <a name="kw-comprehensive"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **configuration** <a name="kw-configuration"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **configurations** <a name="kw-configurations"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **const** <a name="kw-const"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **control** <a name="kw-control"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **conventions** <a name="kw-conventions"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **could** <a name="kw-could"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **creating** <a name="kw-creating"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cursorrules** <a name="kw-cursorrules"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **custom** <a name="kw-custom"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### D
+
+- **Dependency** <a name="kw-dependency"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Design** <a name="kw-design"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Detection** <a name="kw-detection"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Develop** <a name="kw-develop"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Developers** <a name="kw-developers"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Documentation** <a name="kw-documentation"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Dynamic** <a name="kw-dynamic"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **data** <a name="kw-data"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **date** <a name="kw-date"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **define** <a name="kw-define"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dependency** <a name="kw-dependency"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **detection** <a name="kw-detection"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developers** <a name="kw-developers"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **different** <a name="kw-different"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **diverse** <a name="kw-diverse"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **documentation** <a name="kw-documentation"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### E
+
+- **Error** <a name="kw-error"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **easily** <a name="kw-easily"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **easy** <a name="kw-easy"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **effective** <a name="kw-effective"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **efficient** <a name="kw-efficient"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **elite** <a name="kw-elite"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasize** <a name="kw-emphasize"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasizing** <a name="kw-emphasizing"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **engineer** <a name="kw-engineer"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enhance** <a name="kw-enhance"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensure** <a name="kw-ensure"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **error** <a name="kw-error"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **essential** <a name="kw-essential"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **examples** <a name="kw-examples"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **existing** <a name="kw-existing"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **extension** <a name="kw-extension"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### F
+
+- **Framework** <a name="kw-framework"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Function** <a name="kw-function"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Functional** <a name="kw-functional"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **files** <a name="kw-files"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **flexibility** <a name="kw-flexibility"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focusing** <a name="kw-focusing"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **framework** <a name="kw-framework"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **function** <a name="kw-function"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **functional** <a name="kw-functional"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **functions** <a name="kw-functions"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### G
+
+- **GPT** <a name="kw-gpt"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Generator** <a name="kw-generator"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **generates** <a name="kw-generates"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **generating** <a name="kw-generating"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **gracefully** <a name="kw-gracefully"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guidelines** <a name="kw-guidelines"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **gyp** <a name="kw-gyp"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### H
+
+- **Handling** <a name="kw-handling"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **handling** <a name="kw-handling"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **helper** <a name="kw-helper"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **helping** <a name="kw-helping"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### I
+
+- **Identifier** <a name="kw-identifier"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Injection** <a name="kw-injection"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ideal** <a name="kw-ideal"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **identifiers** <a name="kw-identifiers"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **identify** <a name="kw-identify"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **immutability** <a name="kw-immutability"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **implementing** <a name="kw-implementing"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **importance** <a name="kw-importance"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **include** <a name="kw-include"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **indexing** <a name="kw-indexing"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **injection** <a name="kw-injection"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integrate** <a name="kw-integrate"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integrated** <a name="kw-integrated"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### J
+
+- **JSDoc** <a name="kw-jsdoc"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### L
+
+- **LLM** <a name="kw-llm"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **LLMs** <a name="kw-llms"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Language** <a name="kw-language"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Large** <a name="kw-large"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Library** <a name="kw-library"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Logging** <a name="kw-logging"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **language** <a name="kw-language"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **large** <a name="kw-large"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **libraries** <a name="kw-libraries"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **library** <a name="kw-library"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **lightweight** <a name="kw-lightweight"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **like** <a name="kw-like"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **logging** <a name="kw-logging"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### M
+
+- **MIME** <a name="kw-mime"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Manager** <a name="kw-manager"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Models** <a name="kw-models"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Multi** <a name="kw-multi"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **maintainable** <a name="kw-maintainable"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **maintaining** <a name="kw-maintaining"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **management** <a name="kw-management"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **manager** <a name="kw-manager"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **managing** <a name="kw-managing"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **mapping** <a name="kw-mapping"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **mime** <a name="kw-mime"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **models** <a name="kw-models"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **more** <a name="kw-more"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **multi** <a name="kw-multi"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **multiple** <a name="kw-multiple"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### N
+
+- **naming** <a name="kw-naming"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **needing** <a name="kw-needing"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **node** <a name="kw-node"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### O
+
+- **Offer** <a name="kw-offer"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **OpenAI** <a name="kw-openai"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Optimizer** <a name="kw-optimizer"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Orchestration** <a name="kw-orchestration"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview** <a name="kw-overview"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview of .cursorrules prompt** <a name="kw-overview-of--cursorrules-prompt"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **operations** <a name="kw-operations"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **opportunities** <a name="kw-opportunities"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimize** <a name="kw-optimize"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **orchestration** <a name="kw-orchestration"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **organization** <a name="kw-organization"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **others** <a name="kw-others"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **outlines** <a name="kw-outlines"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### P
+
+- **Platform** <a name="kw-platform"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Principle** <a name="kw-principle"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Programming** <a name="kw-programming"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Pure** <a name="kw-pure"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **paradigms** <a name="kw-paradigms"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **particularly** <a name="kw-particularly"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **patterns** <a name="kw-patterns"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **performance** <a name="kw-performance"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **platform** <a name="kw-platform"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practices** <a name="kw-practices"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **principles** <a name="kw-principles"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **product** <a name="kw-product"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **programming** <a name="kw-programming"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **promotes** <a name="kw-promotes"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provider** <a name="kw-provider"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **providers** <a name="kw-providers"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provides** <a name="kw-provides"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **providing** <a name="kw-providing"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **pure** <a name="kw-pure"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **purposes** <a name="kw-purposes"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Q
+
+- **QuantaLogic** <a name="kw-quantalogic"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **queuing** <a name="kw-queuing"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### R
+
+- **README** <a name="kw-readme"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Responsibility** <a name="kw-responsibility"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **random** <a name="kw-random"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **requiring** <a name="kw-requiring"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **retrying** <a name="kw-retrying"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **robust** <a name="kw-robust"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### S
+
+- **Service** <a name="kw-service"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Single** <a name="kw-single"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Synopsis** <a name="kw-synopsis"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **safe** <a name="kw-safe"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scale** <a name="kw-scale"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **schemas** <a name="kw-schemas"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **seamless** <a name="kw-seamless"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **securely** <a name="kw-securely"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **security** <a name="kw-security"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **serve** <a name="kw-serve"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **service** <a name="kw-service"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **simple** <a name="kw-simple"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **software** <a name="kw-software"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **solutions** <a name="kw-solutions"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specialized** <a name="kw-specialized"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specializing** <a name="kw-specializing"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specifies** <a name="kw-specifies"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **standards** <a name="kw-standards"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **streamline** <a name="kw-streamline"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **style** <a name="kw-style"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **such** <a name="kw-such"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **switch** <a name="kw-switch"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **system** <a name="kw-system"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **systems** <a name="kw-systems"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### T
+
+- **Task** <a name="kw-task"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **This** <a name="kw-this"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Type** <a name="kw-type"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **TypeScript** <a name="kw-typescript"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **TypeScript axios .cursorrules prompt file** <a name="kw-typescript-axios--cursorrules-prompt-file"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tailored** <a name="kw-tailored"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **target** <a name="kw-target"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **task** <a name="kw-task"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **test** <a name="kw-test"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **testability** <a name="kw-testability"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **testing** <a name="kw-testing"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **that** <a name="kw-that"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **thereby** <a name="kw-thereby"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **this** <a name="kw-this"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tool** <a name="kw-tool"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tracking** <a name="kw-tracking"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **transition** <a name="kw-transition"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **type** <a name="kw-type"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **types** <a name="kw-types"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### U
+
+- **UUIDs** <a name="kw-uuids"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Unique** <a name="kw-unique"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Utility** <a name="kw-utility"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **underscores** <a name="kw-underscores"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **unique** <a name="kw-unique"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **unit** <a name="kw-unit"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **updated** <a name="kw-updated"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **uploads** <a name="kw-uploads"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **use** <a name="kw-use"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **useful** <a name="kw-useful"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **uses** <a name="kw-uses"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **utilities** <a name="kw-utilities"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **utilize** <a name="kw-utilize"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **utilizing** <a name="kw-utilizing"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **uuid** <a name="kw-uuid"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### V
+
+- **validate** <a name="kw-validate"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **version** <a name="kw-version"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### W
+
+- **Web** <a name="kw-web"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What** <a name="kw-what"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What you can build** <a name="kw-what-you-can-build"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **well** <a name="kw-well"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **will** <a name="kw-will"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **would** <a name="kw-would"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **write** <a name="kw-write"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Y
+
+- **YAML** <a name="kw-yaml"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **yaml** <a name="kw-yaml"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **you** <a name="kw-you"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Z
+
+- **zod** <a name="kw-zod"></a>
+  - Found in: `rules/typescript-axios-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)

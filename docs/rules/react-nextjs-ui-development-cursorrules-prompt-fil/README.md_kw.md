@@ -1,0 +1,808 @@
+# Keywords: README.md
+
+**File**: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+**Total Keywords**: 244
+
+## Keyword Index
+
+
+### A
+
+- **Additionally** <a name="kw-additionally"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **App** <a name="kw-app"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Austin** <a name="kw-austin"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Author** <a name="kw-author"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **about** <a name="kw-about"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **accurate** <a name="kw-accurate"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **across** <a name="kw-across"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **actual** <a name="kw-actual"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **advises** <a name="kw-advises"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **against** <a name="kw-against"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allows** <a name="kw-allows"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **also** <a name="kw-also"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **among** <a name="kw-among"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analyzes** <a name="kw-analyzes"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **app** <a name="kw-app"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **application** <a name="kw-application"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **applications** <a name="kw-applications"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **are** <a name="kw-are"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **around** <a name="kw-around"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **assist** <a name="kw-assist"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **assistant** <a name="kw-assistant"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **assumptions** <a name="kw-assumptions"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **avoid** <a name="kw-avoid"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **awareness** <a name="kw-awareness"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### B
+
+- **Based** <a name="kw-based"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Benefits** <a name="kw-benefits"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Browser** <a name="kw-browser"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Build** <a name="kw-build"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **based** <a name="kw-based"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **before** <a name="kw-before"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **benefit** <a name="kw-benefit"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **best** <a name="kw-best"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **between** <a name="kw-between"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **both** <a name="kw-both"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **browser** <a name="kw-browser"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **bug** <a name="kw-bug"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **bugs** <a name="kw-bugs"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **build** <a name="kw-build"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **building** <a name="kw-building"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### C
+
+- **Checker** <a name="kw-checker"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Code** <a name="kw-code"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Coding** <a name="kw-coding"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Collaborative** <a name="kw-collaborative"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Community** <a name="kw-community"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Compatibility** <a name="kw-compatibility"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Create** <a name="kw-create"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **can** <a name="kw-can"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **challenging** <a name="kw-challenging"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **checks** <a name="kw-checks"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **clear** <a name="kw-clear"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **code** <a name="kw-code"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **coding** <a name="kw-coding"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **common** <a name="kw-common"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **community** <a name="kw-community"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **compatibility** <a name="kw-compatibility"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **compatible** <a name="kw-compatible"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **concise** <a name="kw-concise"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **correctness** <a name="kw-correctness"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **could** <a name="kw-could"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **curated** <a name="kw-curated"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cursorrules** <a name="kw-cursorrules"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### D
+
+- **Debugging** <a name="kw-debugging"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Design** <a name="kw-design"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Develop** <a name="kw-develop"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Dynamic** <a name="kw-dynamic"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **debugging** <a name="kw-debugging"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **defines** <a name="kw-defines"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **deployment** <a name="kw-deployment"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **deployments** <a name="kw-deployments"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **detailed** <a name="kw-detailed"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developers** <a name="kw-developers"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **development** <a name="kw-development"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **don** <a name="kw-don"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **downloadable** <a name="kw-downloadable"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### E
+
+- **Establish** <a name="kw-establish"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **each** <a name="kw-each"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **efficiency** <a name="kw-efficiency"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **efficient** <a name="kw-efficient"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasizes** <a name="kw-emphasizes"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasizing** <a name="kw-emphasizing"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enhance** <a name="kw-enhance"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensure** <a name="kw-ensure"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensuring** <a name="kw-ensuring"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **environments** <a name="kw-environments"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **especially** <a name="kw-especially"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **examples** <a name="kw-examples"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **exchange** <a name="kw-exchange"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **exercises** <a name="kw-exercises"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **explanations** <a name="kw-explanations"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### F
+
+- **feedback** <a name="kw-feedback"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **flaws** <a name="kw-flaws"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focus** <a name="kw-focus"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focused** <a name="kw-focused"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focusing** <a name="kw-focusing"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **fostering** <a name="kw-fostering"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **frameworks** <a name="kw-frameworks"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **free** <a name="kw-free"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **functional** <a name="kw-functional"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### G
+
+- **Generator** <a name="kw-generator"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Guidelines** <a name="kw-guidelines"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **generates** <a name="kw-generates"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guidelines** <a name="kw-guidelines"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guides** <a name="kw-guides"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### H
+
+- **help** <a name="kw-help"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **honest** <a name="kw-honest"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **hosting** <a name="kw-hosting"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **hosts** <a name="kw-hosts"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **how** <a name="kw-how"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### I
+
+- **Interactive** <a name="kw-interactive"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **implementation** <a name="kw-implementation"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **improvements** <a name="kw-improvements"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **include** <a name="kw-include"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **incomplete** <a name="kw-incomplete"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **input** <a name="kw-input"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **instructions** <a name="kw-instructions"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interactive** <a name="kw-interactive"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **issues** <a name="kw-issues"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **its** <a name="kw-its"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### J
+
+- **JavaScript** <a name="kw-javascript"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### K
+
+- **knowledge** <a name="kw-knowledge"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### L
+
+- **Launch** <a name="kw-launch"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Library** <a name="kw-library"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **latest** <a name="kw-latest"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **learners** <a name="kw-learners"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **leaving** <a name="kw-leaving"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **leverage** <a name="kw-leverage"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **leveraging** <a name="kw-leveraging"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **libraries** <a name="kw-libraries"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **library** <a name="kw-library"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **lightweight** <a name="kw-lightweight"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **like** <a name="kw-like"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### M
+
+- **making** <a name="kw-making"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **minimalism** <a name="kw-minimalism"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modern** <a name="kw-modern"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### N
+
+- **Next** <a name="kw-next"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **NextJS** <a name="kw-nextjs"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### O
+
+- **Offer** <a name="kw-offer"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview** <a name="kw-overview"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview of .cursorrules prompt** <a name="kw-overview-of--cursorrules-prompt"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **offering** <a name="kw-offering"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **offers** <a name="kw-offers"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **online** <a name="kw-online"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **operational** <a name="kw-operational"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **over** <a name="kw-over"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### P
+
+- **Platform** <a name="kw-platform"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Powered** <a name="kw-powered"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Problem** <a name="kw-problem"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **pages** <a name="kw-pages"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **particularly** <a name="kw-particularly"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **peer** <a name="kw-peer"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **performance** <a name="kw-performance"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **performant** <a name="kw-performant"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **pitfalls** <a name="kw-pitfalls"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **planning** <a name="kw-planning"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **platform** <a name="kw-platform"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **platforms** <a name="kw-platforms"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **potential** <a name="kw-potential"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practical** <a name="kw-practical"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practices** <a name="kw-practices"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **present** <a name="kw-present"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prioritizing** <a name="kw-prioritizing"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **problems** <a name="kw-problems"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **programming** <a name="kw-programming"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **projects** <a name="kw-projects"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provide** <a name="kw-provide"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **providing** <a name="kw-providing"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **pseudocode** <a name="kw-pseudocode"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### R
+
+- **React** <a name="kw-react"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **React NextJS UI development .cursorrules prompt file** <a name="kw-react-nextjs-ui-development--cursorrules-prompt-file"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Readable** <a name="kw-readable"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Replit** <a name="kw-replit"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Review** <a name="kw-review"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Router** <a name="kw-router"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **readability** <a name="kw-readability"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **readable** <a name="kw-readable"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ready** <a name="kw-ready"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **real** <a name="kw-real"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reasoning** <a name="kw-reasoning"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reflect** <a name="kw-reflect"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **regularly** <a name="kw-regularly"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **related** <a name="kw-related"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **requirements** <a name="kw-requirements"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **review** <a name="kw-review"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reviewing** <a name="kw-reviewing"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **router** <a name="kw-router"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **run** <a name="kw-run"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### S
+
+- **Secure** <a name="kw-secure"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Snippet** <a name="kw-snippet"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Solving** <a name="kw-solving"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Synopsis** <a name="kw-synopsis"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scope** <a name="kw-scope"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **secure** <a name="kw-secure"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **security** <a name="kw-security"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **service** <a name="kw-service"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **set** <a name="kw-set"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **should** <a name="kw-should"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **showcase** <a name="kw-showcase"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **site** <a name="kw-site"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **smoothly** <a name="kw-smoothly"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **snippets** <a name="kw-snippets"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **solutions** <a name="kw-solutions"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specializing** <a name="kw-specializing"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specifically** <a name="kw-specifically"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **step** <a name="kw-step"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **stresses** <a name="kw-stresses"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **strictly** <a name="kw-strictly"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **submit** <a name="kw-submit"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggest** <a name="kw-suggest"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### T
+
+- **Thesing** <a name="kw-thesing"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **This** <a name="kw-this"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Tool** <a name="kw-tool"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Tutorial** <a name="kw-tutorial"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tasked** <a name="kw-tasked"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **that** <a name="kw-that"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **their** <a name="kw-their"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **through** <a name="kw-through"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **time** <a name="kw-time"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tool** <a name="kw-tool"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **transformations** <a name="kw-transformations"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tutorials** <a name="kw-tutorials"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### U
+
+- **updated** <a name="kw-updated"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **usage** <a name="kw-usage"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **users** <a name="kw-users"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### V
+
+- **Validator** <a name="kw-validator"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Vercel** <a name="kw-vercel"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Version** <a name="kw-version"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **various** <a name="kw-various"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **verify** <a name="kw-verify"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **versions** <a name="kw-versions"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### W
+
+- **Website** <a name="kw-website"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What** <a name="kw-what"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What you can build** <a name="kw-what-you-can-build"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Workshop** <a name="kw-workshop"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **web** <a name="kw-web"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **website** <a name="kw-website"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **where** <a name="kw-where"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **without** <a name="kw-without"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **workshops** <a name="kw-workshops"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **would** <a name="kw-would"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **writing** <a name="kw-writing"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Y
+
+- **you** <a name="kw-you"></a>
+  - Found in: `rules/react-nextjs-ui-development-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)

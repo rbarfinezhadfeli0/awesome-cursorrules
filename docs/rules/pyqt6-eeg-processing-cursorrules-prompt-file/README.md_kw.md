@@ -1,0 +1,763 @@
+# Keywords: README.md
+
+**File**: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+**Total Keywords**: 229
+
+## Keyword Index
+
+
+### A
+
+- **Additionally** <a name="kw-additionally"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Analysis** <a name="kw-analysis"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **App** <a name="kw-app"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Assistant** <a name="kw-assistant"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Author** <a name="kw-author"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Automation** <a name="kw-automation"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **about** <a name="kw-about"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **academia** <a name="kw-academia"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **adaptive** <a name="kw-adaptive"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **advanced** <a name="kw-advanced"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **algorithms** <a name="kw-algorithms"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allowing** <a name="kw-allowing"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allows** <a name="kw-allows"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **also** <a name="kw-also"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analysis** <a name="kw-analysis"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analyzes** <a name="kw-analyzes"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **application** <a name="kw-application"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **applications** <a name="kw-applications"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **architecture** <a name="kw-architecture"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **assist** <a name="kw-assist"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **assistant** <a name="kw-assistant"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **automates** <a name="kw-automates"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **automation** <a name="kw-automation"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### B
+
+- **Benefits** <a name="kw-benefits"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Build** <a name="kw-build"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **backend** <a name="kw-backend"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **based** <a name="kw-based"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **benefit** <a name="kw-benefit"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **best** <a name="kw-best"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **between** <a name="kw-between"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **build** <a name="kw-build"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **building** <a name="kw-building"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### C
+
+- **Collaboration** <a name="kw-collaboration"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Conversion** <a name="kw-conversion"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Create** <a name="kw-create"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Customizable** <a name="kw-customizable"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **can** <a name="kw-can"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **clean** <a name="kw-clean"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **clear** <a name="kw-clear"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cloud** <a name="kw-cloud"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **code** <a name="kw-code"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **collaborate** <a name="kw-collaborate"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **common** <a name="kw-common"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **compatibility** <a name="kw-compatibility"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **components** <a name="kw-components"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **comprehensive** <a name="kw-comprehensive"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **controls** <a name="kw-controls"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **converts** <a name="kw-converts"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **creating** <a name="kw-creating"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cross** <a name="kw-cross"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cursorrules** <a name="kw-cursorrules"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **custom** <a name="kw-custom"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### D
+
+- **Data** <a name="kw-data"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Design** <a name="kw-design"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Develop** <a name="kw-develop"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Developers** <a name="kw-developers"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dashboard** <a name="kw-dashboard"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **data** <a name="kw-data"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **databases** <a name="kw-databases"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **datasets** <a name="kw-datasets"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **defines** <a name="kw-defines"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **design** <a name="kw-design"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **designed** <a name="kw-designed"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **designs** <a name="kw-designs"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **detailed** <a name="kw-detailed"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developing** <a name="kw-developing"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **devices** <a name="kw-devices"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **diagnostic** <a name="kw-diagnostic"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **different** <a name="kw-different"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### E
+
+- **EEG** <a name="kw-eeg"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Educational** <a name="kw-educational"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Ernie** <a name="kw-ernie"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **easy** <a name="kw-easy"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **educational** <a name="kw-educational"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **efficiency** <a name="kw-efficiency"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **elegant** <a name="kw-elegant"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **elements** <a name="kw-elements"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasizing** <a name="kw-emphasizing"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **engaging** <a name="kw-engaging"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensuring** <a name="kw-ensuring"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **existing** <a name="kw-existing"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **expertise** <a name="kw-expertise"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **external** <a name="kw-external"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### F
+
+- **File** <a name="kw-file"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Format** <a name="kw-format"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Framework** <a name="kw-framework"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **features** <a name="kw-features"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **featuring** <a name="kw-featuring"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focus** <a name="kw-focus"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **formats** <a name="kw-formats"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **framework** <a name="kw-framework"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **friendly** <a name="kw-friendly"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **function** <a name="kw-function"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### G
+
+- **graphical** <a name="kw-graphical"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### H
+
+- **handling** <a name="kw-handling"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **healthcare** <a name="kw-healthcare"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **high** <a name="kw-high"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### I
+
+- **implementation** <a name="kw-implementation"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **improve** <a name="kw-improve"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **include** <a name="kw-include"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **incorporating** <a name="kw-incorporating"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **industry** <a name="kw-industry"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **informative** <a name="kw-informative"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **insights** <a name="kw-insights"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **instructions** <a name="kw-instructions"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integrate** <a name="kw-integrate"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integrated** <a name="kw-integrated"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integrating** <a name="kw-integrating"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integration** <a name="kw-integration"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interacting** <a name="kw-interacting"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interaction** <a name="kw-interaction"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interactive** <a name="kw-interactive"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interface** <a name="kw-interface"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interfaces** <a name="kw-interfaces"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **intuitive** <a name="kw-intuitive"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### K
+
+- **Key** <a name="kw-key"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### L
+
+- **large** <a name="kw-large"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **like** <a name="kw-like"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### M
+
+- **Management** <a name="kw-management"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Mobile** <a name="kw-mobile"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Monitoring** <a name="kw-monitoring"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **managed** <a name="kw-managed"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **management** <a name="kw-management"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **master** <a name="kw-master"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **mobile** <a name="kw-mobile"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modular** <a name="kw-modular"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **monitoring** <a name="kw-monitoring"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### N
+
+- **necessity** <a name="kw-necessity"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **neurologists** <a name="kw-neurologists"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **neuroscience** <a name="kw-neuroscience"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### O
+
+- **Offer** <a name="kw-offer"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview** <a name="kw-overview"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview of .cursorrules prompt** <a name="kw-overview-of--cursorrules-prompt"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **offering** <a name="kw-offering"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **operations** <a name="kw-operations"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimization** <a name="kw-optimization"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimized** <a name="kw-optimized"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimizing** <a name="kw-optimizing"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **organizes** <a name="kw-organizes"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **outlines** <a name="kw-outlines"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### P
+
+- **Pedapati** <a name="kw-pedapati"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Powered** <a name="kw-powered"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Processing** <a name="kw-processing"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **PyQt6** <a name="kw-pyqt6"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **PyQt6 EEG Processing .cursorrules prompt file** <a name="kw-pyqt6-eeg-processing--cursorrules-prompt-file"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Python** <a name="kw-python"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **performance** <a name="kw-performance"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **platform** <a name="kw-platform"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **powerful** <a name="kw-powerful"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practices** <a name="kw-practices"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **principles** <a name="kw-principles"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **processing** <a name="kw-processing"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **programmer** <a name="kw-programmer"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provide** <a name="kw-provide"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **providers** <a name="kw-providers"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provides** <a name="kw-provides"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Q
+
+- **quality** <a name="kw-quality"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### R
+
+- **REDCap** <a name="kw-redcap"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Real** <a name="kw-real"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Remote** <a name="kw-remote"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **real** <a name="kw-real"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **representation** <a name="kw-representation"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **research** <a name="kw-research"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **researchers** <a name="kw-researchers"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **responsibilities** <a name="kw-responsibilities"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **robust** <a name="kw-robust"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **role** <a name="kw-role"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### S
+
+- **Service** <a name="kw-service"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Software** <a name="kw-software"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Synopsis** <a name="kw-synopsis"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **System** <a name="kw-system"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scalability** <a name="kw-scalability"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **screens** <a name="kw-screens"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scripts** <a name="kw-scripts"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **seamless** <a name="kw-seamless"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **seamlessly** <a name="kw-seamlessly"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **secure** <a name="kw-secure"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **secures** <a name="kw-secures"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **service** <a name="kw-service"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **services** <a name="kw-services"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **sharing** <a name="kw-sharing"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **signal** <a name="kw-signal"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **small** <a name="kw-small"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **smooth** <a name="kw-smooth"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **software** <a name="kw-software"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **solution** <a name="kw-solution"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **sophisticated** <a name="kw-sophisticated"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **standard** <a name="kw-standard"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **streaming** <a name="kw-streaming"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **students** <a name="kw-students"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **stunning** <a name="kw-stunning"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggestions** <a name="kw-suggestions"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **system** <a name="kw-system"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **systems** <a name="kw-systems"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### T
+
+- **Tool** <a name="kw-tool"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tailored** <a name="kw-tailored"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tasks** <a name="kw-tasks"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **teach** <a name="kw-teach"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **teams** <a name="kw-teams"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **testing** <a name="kw-testing"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **that** <a name="kw-that"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **their** <a name="kw-their"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **through** <a name="kw-through"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **time** <a name="kw-time"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tool** <a name="kw-tool"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tools** <a name="kw-tools"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### U
+
+- **Utility** <a name="kw-utility"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **use** <a name="kw-use"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **user** <a name="kw-user"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **users** <a name="kw-users"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **utility** <a name="kw-utility"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **utilizes** <a name="kw-utilizes"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **utilizing** <a name="kw-utilizing"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### V
+
+- **Viewing** <a name="kw-viewing"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Visualization** <a name="kw-visualization"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **various** <a name="kw-various"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **viewing** <a name="kw-viewing"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **visualizations** <a name="kw-visualizations"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### W
+
+- **What** <a name="kw-what"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What you can build** <a name="kw-what-you-can-build"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Workflow** <a name="kw-workflow"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **web** <a name="kw-web"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **workflow** <a name="kw-workflow"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **workflows** <a name="kw-workflows"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **would** <a name="kw-would"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Y
+
+- **you** <a name="kw-you"></a>
+  - Found in: `rules/pyqt6-eeg-processing-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)

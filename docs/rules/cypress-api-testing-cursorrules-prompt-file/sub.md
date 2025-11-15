@@ -1,0 +1,406 @@
+# Subfolder Keywords: cypress-api-testing-cursorrules-prompt-file
+
+**Path**: `rules/cypress-api-testing-cursorrules-prompt-file`
+**Total Unique Keywords**: 326
+
+## Aggregated Keywords A→Z
+
+
+### A
+
+- **API** - Found in 2 file(s)
+- **APIs** - Found in 1 file(s)
+- **Adjust** - Found in 1 file(s)
+- **Authentication** - Found in 2 file(s)
+- **Author** - Found in 1 file(s)
+- **Authorization** - Found in 1 file(s)
+- **Auto** - Found in 2 file(s)
+- **Automated** - Found in 1 file(s)
+- **Automatically** - Found in 1 file(s)
+- **access** - Found in 2 file(s)
+- **accordingly** - Found in 1 file(s)
+- **across** - Found in 1 file(s)
+- **adapting** - Found in 1 file(s)
+- **adjusts** - Found in 1 file(s)
+- **ajv** - Found in 2 file(s)
+- **all** - Found in 1 file(s)
+- **along** - Found in 1 file(s)
+- **api** - Found in 1 file(s)
+- **applicable** - Found in 1 file(s)
+- **application** - Found in 1 file(s)
+- **applications** - Found in 1 file(s)
+- **approach** - Found in 1 file(s)
+- **appropriate** - Found in 1 file(s)
+- **are** - Found in 1 file(s)
+- **array** - Found in 1 file(s)
+- **authenticated** - Found in 2 file(s)
+- **authentication** - Found in 1 file(s)
+- **automatically** - Found in 1 file(s)
+- **aware** - Found in 1 file(s)
+
+### B
+
+- **Based** - Found in 1 file(s)
+- **Before** - Found in 1 file(s)
+- **Benefits** - Found in 1 file(s)
+- **Best** - Found in 1 file(s)
+- **Build** - Found in 1 file(s)
+- **backend** - Found in 1 file(s)
+- **based** - Found in 1 file(s)
+- **behave** - Found in 1 file(s)
+- **behavior** - Found in 1 file(s)
+- **being** - Found in 1 file(s)
+- **best** - Found in 1 file(s)
+- **between** - Found in 1 file(s)
+- **beyond** - Found in 1 file(s)
+- **blocks** - Found in 1 file(s)
+- **body** - Found in 1 file(s)
+- **both** - Found in 2 file(s)
+- **build** - Found in 1 file(s)
+
+### C
+
+- **Check** - Found in 1 file(s)
+- **Code** - Found in 1 file(s)
+- **Comprehensive** - Found in 1 file(s)
+- **Contract** - Found in 1 file(s)
+- **Coverage** - Found in 1 file(s)
+- **Create** - Found in 2 file(s)
+- **Cypress** - Found in 2 file(s)
+- **Cypress API Testing .cursorrules prompt file** - Found in 1 file(s)
+- **can** - Found in 1 file(s)
+- **check** - Found in 2 file(s)
+- **checking** - Found in 1 file(s)
+- **checks** - Found in 1 file(s)
+- **clearly** - Found in 1 file(s)
+- **code** - Found in 1 file(s)
+- **codes** - Found in 1 file(s)
+- **complete** - Found in 1 file(s)
+- **compliance** - Found in 1 file(s)
+- **components** - Found in 1 file(s)
+- **comprehensive** - Found in 1 file(s)
+- **conditions** - Found in 1 file(s)
+- **configuration** - Found in 1 file(s)
+- **consistent** - Found in 1 file(s)
+- **const** - Found in 1 file(s)
+- **contract** - Found in 1 file(s)
+- **control** - Found in 1 file(s)
+- **correct** - Found in 1 file(s)
+- **correctly** - Found in 1 file(s)
+- **create** - Found in 1 file(s)
+- **created** - Found in 1 file(s)
+- **creating** - Found in 2 file(s)
+- **creation** - Found in 1 file(s)
+- **critical** - Found in 2 file(s)
+- **cursorrules** - Found in 1 file(s)
+- **cypress** - Found in 2 file(s)
+
+### D
+
+- **Data** - Found in 1 file(s)
+- **Define** - Found in 1 file(s)
+- **Descriptive** - Found in 1 file(s)
+- **Detection** - Found in 1 file(s)
+- **Develop** - Found in 1 file(s)
+- **Document** - Found in 1 file(s)
+- **data** - Found in 1 file(s)
+- **deep** - Found in 1 file(s)
+- **definition** - Found in 1 file(s)
+- **definitions** - Found in 2 file(s)
+- **demonstrating** - Found in 1 file(s)
+- **dependencies** - Found in 1 file(s)
+- **describe** - Found in 1 file(s)
+- **described** - Found in 1 file(s)
+- **description** - Found in 1 file(s)
+- **descriptive** - Found in 1 file(s)
+- **detailed** - Found in 1 file(s)
+- **detect** - Found in 1 file(s)
+- **detecting** - Found in 1 file(s)
+- **detection** - Found in 1 file(s)
+- **deterministic** - Found in 2 file(s)
+- **developers** - Found in 1 file(s)
+- **different** - Found in 1 file(s)
+- **documentation** - Found in 1 file(s)
+- **documented** - Found in 1 file(s)
+- **doesn** - Found in 1 file(s)
+- **don** - Found in 2 file(s)
+
+### E
+
+- **Ensure** - Found in 1 file(s)
+- **Error** - Found in 2 file(s)
+- **Example** - Found in 1 file(s)
+- **Expectations** - Found in 1 file(s)
+- **each** - Found in 1 file(s)
+- **emphasizes** - Found in 1 file(s)
+- **empowers** - Found in 1 file(s)
+- **enabling** - Found in 1 file(s)
+- **endpoint** - Found in 2 file(s)
+- **endpoints** - Found in 2 file(s)
+- **engineer** - Found in 1 file(s)
+- **engineers** - Found in 1 file(s)
+- **ensure** - Found in 1 file(s)
+- **ensuring** - Found in 2 file(s)
+- **error** - Found in 2 file(s)
+- **evolve** - Found in 1 file(s)
+- **example** - Found in 1 file(s)
+- **execution** - Found in 1 file(s)
+- **existing** - Found in 2 file(s)
+- **expect** - Found in 1 file(s)
+- **expected** - Found in 2 file(s)
+- **expert** - Found in 1 file(s)
+- **extensions** - Found in 1 file(s)
+
+### F
+
+- **Focus** - Found in 1 file(s)
+- **Framework** - Found in 1 file(s)
+- **factories** - Found in 1 file(s)
+- **failOnStatusCode** - Found in 1 file(s)
+- **false** - Found in 1 file(s)
+- **file** - Found in 2 file(s)
+- **files** - Found in 1 file(s)
+- **fixtures** - Found in 1 file(s)
+- **focus** - Found in 1 file(s)
+- **focused** - Found in 1 file(s)
+- **following** - Found in 1 file(s)
+- **formats** - Found in 1 file(s)
+- **frontend** - Found in 1 file(s)
+- **functionality** - Found in 2 file(s)
+
+### G
+
+- **GET** - Found in 1 file(s)
+- **Group** - Found in 1 file(s)
+- **generate** - Found in 1 file(s)
+- **greaterThan** - Found in 1 file(s)
+- **grouping** - Found in 1 file(s)
+- **guidance** - Found in 1 file(s)
+
+### H
+
+- **Handling** - Found in 2 file(s)
+- **handling** - Found in 2 file(s)
+- **happy** - Found in 1 file(s)
+- **have** - Found in 1 file(s)
+- **headers** - Found in 1 file(s)
+- **how** - Found in 1 file(s)
+
+### I
+
+- **Implement** - Found in 1 file(s)
+- **Independence** - Found in 2 file(s)
+- **Input** - Found in 1 file(s)
+- **identifies** - Found in 1 file(s)
+- **implement** - Found in 1 file(s)
+- **implementation** - Found in 1 file(s)
+- **improve** - Found in 1 file(s)
+- **includes** - Found in 1 file(s)
+- **including** - Found in 1 file(s)
+- **independence** - Found in 1 file(s)
+- **independent** - Found in 1 file(s)
+- **individual** - Found in 1 file(s)
+- **invalid** - Found in 2 file(s)
+- **isolated** - Found in 2 file(s)
+- **items** - Found in 1 file(s)
+- **its** - Found in 1 file(s)
+
+### J
+
+- **JSON** - Found in 1 file(s)
+- **json** - Found in 1 file(s)
+
+### K
+
+- **knowledge** - Found in 1 file(s)
+
+### L
+
+- **Limit** - Found in 1 file(s)
+- **layer** - Found in 1 file(s)
+- **length** - Found in 1 file(s)
+- **like** - Found in 1 file(s)
+- **list** - Found in 1 file(s)
+- **living** - Found in 1 file(s)
+- **looking** - Found in 1 file(s)
+
+### M
+
+- **Management** - Found in 1 file(s)
+- **maintainability** - Found in 1 file(s)
+- **maintainable** - Found in 1 file(s)
+- **manual** - Found in 1 file(s)
+- **match** - Found in 1 file(s)
+- **meets** - Found in 1 file(s)
+- **message** - Found in 1 file(s)
+- **messages** - Found in 1 file(s)
+- **method** - Found in 1 file(s)
+- **missing** - Found in 1 file(s)
+
+### N
+
+- **Names** - Found in 1 file(s)
+- **name** - Found in 1 file(s)
+- **names** - Found in 1 file(s)
+- **naming** - Found in 1 file(s)
+- **number** - Found in 1 file(s)
+
+### O
+
+- **Organization** - Found in 1 file(s)
+- **Output** - Found in 1 file(s)
+- **Overview** - Found in 1 file(s)
+- **Overview of .cursorrules prompt** - Found in 1 file(s)
+- **object** - Found in 1 file(s)
+- **operations** - Found in 2 file(s)
+- **other** - Found in 2 file(s)
+
+### P
+
+- **Persona** - Found in 1 file(s)
+- **Peter** - Found in 1 file(s)
+- **Practices** - Found in 1 file(s)
+- **Promotes** - Found in 1 file(s)
+- **package** - Found in 2 file(s)
+- **paths** - Found in 1 file(s)
+- **pattern** - Found in 1 file(s)
+- **patterns** - Found in 1 file(s)
+- **perform** - Found in 1 file(s)
+- **permissions** - Found in 1 file(s)
+- **practices** - Found in 1 file(s)
+- **present** - Found in 1 file(s)
+- **project** - Found in 1 file(s)
+- **projects** - Found in 1 file(s)
+- **promotes** - Found in 1 file(s)
+- **prompt** - Found in 1 file(s)
+- **proper** - Found in 1 file(s)
+- **properties** - Found in 1 file(s)
+- **property** - Found in 2 file(s)
+- **provides** - Found in 1 file(s)
+- **providing** - Found in 1 file(s)
+
+### R
+
+- **Request** - Found in 1 file(s)
+- **rather** - Found in 1 file(s)
+- **rely** - Found in 2 file(s)
+- **request** - Found in 2 file(s)
+- **requests** - Found in 2 file(s)
+- **required** - Found in 1 file(s)
+- **resource** - Found in 2 file(s)
+- **resources** - Found in 1 file(s)
+- **responds** - Found in 1 file(s)
+- **response** - Found in 2 file(s)
+- **responses** - Found in 1 file(s)
+- **robust** - Found in 1 file(s)
+
+### S
+
+- **Schema** - Found in 2 file(s)
+- **Scope** - Found in 1 file(s)
+- **Souza** - Found in 1 file(s)
+- **Status** - Found in 1 file(s)
+- **Strategy** - Found in 1 file(s)
+- **Suite** - Found in 1 file(s)
+- **Synopsis** - Found in 1 file(s)
+- **safety** - Found in 1 file(s)
+- **scenarios** - Found in 2 file(s)
+- **schema** - Found in 2 file(s)
+- **schemas** - Found in 2 file(s)
+- **server** - Found in 2 file(s)
+- **serving** - Found in 1 file(s)
+- **should** - Found in 1 file(s)
+- **simple** - Found in 1 file(s)
+- **specific** - Found in 1 file(s)
+- **specification** - Found in 1 file(s)
+- **state** - Found in 2 file(s)
+- **status** - Found in 2 file(s)
+- **strategy** - Found in 1 file(s)
+- **string** - Found in 1 file(s)
+- **structured** - Found in 1 file(s)
+- **structures** - Found in 1 file(s)
+- **success** - Found in 1 file(s)
+- **successful** - Found in 2 file(s)
+- **suite** - Found in 1 file(s)
+- **syntax** - Found in 2 file(s)
+- **system** - Found in 1 file(s)
+- **systematically** - Found in 1 file(s)
+
+### T
+
+- **Test** - Found in 2 file(s)
+- **Testing** - Found in 2 file(s)
+- **Tests** - Found in 2 file(s)
+- **This** - Found in 1 file(s)
+- **TypeScript** - Found in 2 file(s)
+- **takes** - Found in 1 file(s)
+- **tasked** - Found in 1 file(s)
+- **test** - Found in 2 file(s)
+- **tested** - Found in 1 file(s)
+- **testing** - Found in 2 file(s)
+- **tests** - Found in 2 file(s)
+- **than** - Found in 1 file(s)
+- **that** - Found in 2 file(s)
+- **then** - Found in 1 file(s)
+- **this** - Found in 2 file(s)
+- **token** - Found in 2 file(s)
+- **tsconfig** - Found in 1 file(s)
+- **tsx** - Found in 1 file(s)
+- **type** - Found in 2 file(s)
+
+### U
+
+- **URL** - Found in 1 file(s)
+- **Unauthorized** - Found in 1 file(s)
+- **Usage** - Found in 1 file(s)
+- **Use** - Found in 1 file(s)
+- **Users** - Found in 1 file(s)
+- **Uses** - Found in 1 file(s)
+- **unauthenticated** - Found in 1 file(s)
+- **unauthorized** - Found in 1 file(s)
+- **under** - Found in 1 file(s)
+- **url** - Found in 1 file(s)
+- **use** - Found in 1 file(s)
+- **user** - Found in 2 file(s)
+- **userSchema** - Found in 1 file(s)
+- **users** - Found in 1 file(s)
+- **uses** - Found in 1 file(s)
+- **using** - Found in 2 file(s)
+
+### V
+
+- **Validate** - Found in 1 file(s)
+- **Validation** - Found in 2 file(s)
+- **Verification** - Found in 1 file(s)
+- **valid** - Found in 1 file(s)
+- **validate** - Found in 2 file(s)
+- **validateSchema** - Found in 1 file(s)
+- **validates** - Found in 1 file(s)
+- **validating** - Found in 1 file(s)
+- **validation** - Found in 1 file(s)
+- **validator** - Found in 2 file(s)
+- **various** - Found in 1 file(s)
+- **verification** - Found in 1 file(s)
+- **verifies** - Found in 1 file(s)
+- **verify** - Found in 2 file(s)
+
+### W
+
+- **What** - Found in 1 file(s)
+- **What you can build** - Found in 1 file(s)
+- **When** - Found in 1 file(s)
+- **web** - Found in 1 file(s)
+- **well** - Found in 1 file(s)
+- **when** - Found in 1 file(s)
+- **where** - Found in 1 file(s)
+- **without** - Found in 1 file(s)
+
+### Y
+
+- **You** - Found in 1 file(s)
+- **you** - Found in 1 file(s)
+- **your** - Found in 1 file(s)
+
+---
+
+*Keywords aggregated from all files in this folder.*

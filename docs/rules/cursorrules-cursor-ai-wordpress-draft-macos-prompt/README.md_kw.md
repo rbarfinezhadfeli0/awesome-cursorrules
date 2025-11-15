@@ -1,0 +1,751 @@
+# Keywords: README.md
+
+**File**: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+**Total Keywords**: 226
+
+## Keyword Index
+
+
+### .
+
+- **.cursorrules Cursor AI WordPress Draft MacOS prompt file** <a name="kw--cursorrules-cursor-ai-wordpress-draft-macos-prompt-file"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### A
+
+- **Allow** <a name="kw-allow"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Analytics** <a name="kw-analytics"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Andrews** <a name="kw-andrews"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Application** <a name="kw-application"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Author** <a name="kw-author"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ability** <a name="kw-ability"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **about** <a name="kw-about"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **account** <a name="kw-account"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **across** <a name="kw-across"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **aging** <a name="kw-aging"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **alerts** <a name="kw-alerts"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **all** <a name="kw-all"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allowing** <a name="kw-allowing"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allows** <a name="kw-allows"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analytics** <a name="kw-analytics"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analyzes** <a name="kw-analyzes"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **any** <a name="kw-any"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **app** <a name="kw-app"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **application** <a name="kw-application"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **are** <a name="kw-are"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **arranged** <a name="kw-arranged"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **automatically** <a name="kw-automatically"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### B
+
+- **Benefits** <a name="kw-benefits"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Blogger** <a name="kw-blogger"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Blogging** <a name="kw-blogging"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **bar** <a name="kw-bar"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **based** <a name="kw-based"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **been** <a name="kw-been"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **before** <a name="kw-before"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **best** <a name="kw-best"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **better** <a name="kw-better"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **between** <a name="kw-between"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **blogging** <a name="kw-blogging"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **build** <a name="kw-build"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **building** <a name="kw-building"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### C
+
+- **Collaboration** <a name="kw-collaboration"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Content** <a name="kw-content"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Cross** <a name="kw-cross"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Cursor** <a name="kw-cursor"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Customizable** <a name="kw-customizable"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **can** <a name="kw-can"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cards** <a name="kw-cards"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **changes** <a name="kw-changes"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **clicking** <a name="kw-clicking"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **collaboration** <a name="kw-collaboration"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **combines** <a name="kw-combines"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **comments** <a name="kw-comments"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **configuration** <a name="kw-configuration"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **connected** <a name="kw-connected"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **connection** <a name="kw-connection"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **continue** <a name="kw-continue"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **count** <a name="kw-count"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **create** <a name="kw-create"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **credentials** <a name="kw-credentials"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cursorrules** <a name="kw-cursorrules"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **customize** <a name="kw-customize"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### D
+
+- **Dashboard** <a name="kw-dashboard"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Develop** <a name="kw-develop"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Developers** <a name="kw-developers"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Draft** <a name="kw-draft"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dashboard** <a name="kw-dashboard"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **data** <a name="kw-data"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **delete** <a name="kw-delete"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **designed** <a name="kw-designed"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **desktop** <a name="kw-desktop"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **device** <a name="kw-device"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **devices** <a name="kw-devices"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **different** <a name="kw-different"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **directly** <a name="kw-directly"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **display** <a name="kw-display"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **displays** <a name="kw-displays"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **downloading** <a name="kw-downloading"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **draft** <a name="kw-draft"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **drafts** <a name="kw-drafts"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### E
+
+- **Editing** <a name="kw-editing"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Expand** <a name="kw-expand"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **edit** <a name="kw-edit"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **engagement** <a name="kw-engagement"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enhanced** <a name="kw-enhanced"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensuring** <a name="kw-ensuring"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **entering** <a name="kw-entering"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **estimated** <a name="kw-estimated"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **experience** <a name="kw-experience"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **extends** <a name="kw-extends"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **extension** <a name="kw-extension"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### F
+
+- **feature** <a name="kw-feature"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **feedback** <a name="kw-feedback"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **filters** <a name="kw-filters"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **functionality** <a name="kw-functionality"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### G
+
+- **Ghost** <a name="kw-ghost"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### H
+
+- **have** <a name="kw-have"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **haven** <a name="kw-haven"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **how** <a name="kw-how"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### I
+
+- **Integration** <a name="kw-integration"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **icon** <a name="kw-icon"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **improvements** <a name="kw-improvements"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **including** <a name="kw-including"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **inform** <a name="kw-inform"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **installing** <a name="kw-installing"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interface** <a name="kw-interface"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interfaces** <a name="kw-interfaces"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **into** <a name="kw-into"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **involves** <a name="kw-involves"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### L
+
+- **lets** <a name="kw-lets"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **like** <a name="kw-like"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **log** <a name="kw-log"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **long** <a name="kw-long"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### M
+
+- **MacOS** <a name="kw-macos"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Manager** <a name="kw-manager"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Medium** <a name="kw-medium"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Mode** <a name="kw-mode"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Multisite** <a name="kw-multisite"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **main** <a name="kw-main"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **manage** <a name="kw-manage"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **management** <a name="kw-management"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **managing** <a name="kw-managing"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **members** <a name="kw-members"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **menu** <a name="kw-menu"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modes** <a name="kw-modes"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modified** <a name="kw-modified"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **multiple** <a name="kw-multiple"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### N
+
+- **Notification** <a name="kw-notification"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **named** <a name="kw-named"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **needing** <a name="kw-needing"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **needs** <a name="kw-needs"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **notifications** <a name="kw-notifications"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **number** <a name="kw-number"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### O
+
+- **Offline** <a name="kw-offline"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Other** <a name="kw-other"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview** <a name="kw-overview"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview of .cursorrules prompt** <a name="kw-overview-of--cursorrules-prompt"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **obtained** <a name="kw-obtained"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **offline** <a name="kw-offline"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **once** <a name="kw-once"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **one** <a name="kw-one"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **opening** <a name="kw-opening"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **options** <a name="kw-options"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **organization** <a name="kw-organization"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **other** <a name="kw-other"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **outlines** <a name="kw-outlines"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### P
+
+- **Password** <a name="kw-password"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Platform** <a name="kw-platform"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Platforms** <a name="kw-platforms"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **PressThat** <a name="kw-pressthat"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **pending** <a name="kw-pending"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **period** <a name="kw-period"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **platforms** <a name="kw-platforms"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **post** <a name="kw-post"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **posts** <a name="kw-posts"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **powered** <a name="kw-powered"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practices** <a name="kw-practices"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **presents** <a name="kw-presents"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **project** <a name="kw-project"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provide** <a name="kw-provide"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **providing** <a name="kw-providing"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **publication** <a name="kw-publication"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **publish** <a name="kw-publish"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### R
+
+- **Reminder** <a name="kw-reminder"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **readability** <a name="kw-readability"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reading** <a name="kw-reading"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **receive** <a name="kw-receive"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **recency** <a name="kw-recency"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reestablished** <a name="kw-reestablished"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reflected** <a name="kw-reflected"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reminders** <a name="kw-reminders"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **requires** <a name="kw-requires"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### S
+
+- **SEO** <a name="kw-seo"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Service** <a name="kw-service"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Sharing** <a name="kw-sharing"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Shaun** <a name="kw-shaun"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Suggestions** <a name="kw-suggestions"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Synchronization** <a name="kw-synchronization"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Synopsis** <a name="kw-synopsis"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **set** <a name="kw-set"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **share** <a name="kw-share"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **showcase** <a name="kw-showcase"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **single** <a name="kw-single"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **site** <a name="kw-site"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **sites** <a name="kw-sites"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **sorting** <a name="kw-sorting"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **statistics** <a name="kw-statistics"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **strategies** <a name="kw-strategies"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggestions** <a name="kw-suggestions"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggests** <a name="kw-suggests"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **support** <a name="kw-support"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **switch** <a name="kw-switch"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **syncing** <a name="kw-syncing"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **syncs** <a name="kw-syncs"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **system** <a name="kw-system"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### T
+
+- **Tool** <a name="kw-tool"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tables** <a name="kw-tables"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **team** <a name="kw-team"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **testing** <a name="kw-testing"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **that** <a name="kw-that"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **their** <a name="kw-their"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **this** <a name="kw-this"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **through** <a name="kw-through"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **time** <a name="kw-time"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tool** <a name="kw-tool"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tools** <a name="kw-tools"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tray** <a name="kw-tray"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### U
+
+- **URL** <a name="kw-url"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Users** <a name="kw-users"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **unified** <a name="kw-unified"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **updated** <a name="kw-updated"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **user** <a name="kw-user"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **username** <a name="kw-username"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **users** <a name="kw-users"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **utilize** <a name="kw-utilize"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### V
+
+- **version** <a name="kw-version"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **via** <a name="kw-via"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **viewed** <a name="kw-viewed"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **viewing** <a name="kw-viewing"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### W
+
+- **What** <a name="kw-what"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What you can build** <a name="kw-what-you-can-build"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **WordPress** <a name="kw-wordpress"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **website** <a name="kw-website"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **websites** <a name="kw-websites"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **within** <a name="kw-within"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **without** <a name="kw-without"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **word** <a name="kw-word"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **working** <a name="kw-working"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Y
+
+- **you** <a name="kw-you"></a>
+  - Found in: `rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)

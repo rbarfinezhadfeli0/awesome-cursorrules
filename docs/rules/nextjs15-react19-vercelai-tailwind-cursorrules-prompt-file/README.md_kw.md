@@ -1,0 +1,796 @@
+# Keywords: README.md
+
+**File**: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+**Total Keywords**: 240
+
+## Keyword Index
+
+
+### A
+
+- **APIs** <a name="kw-apis"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Adam** <a name="kw-adam"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Analysis** <a name="kw-analysis"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **App** <a name="kw-app"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Assistance** <a name="kw-assistance"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Async** <a name="kw-async"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Author** <a name="kw-author"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **accessibility** <a name="kw-accessibility"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **accessible** <a name="kw-accessible"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **across** <a name="kw-across"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **acting** <a name="kw-acting"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **advanced** <a name="kw-advanced"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **aims** <a name="kw-aims"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **aligned** <a name="kw-aligned"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **alignment** <a name="kw-alignment"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **also** <a name="kw-also"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analyzing** <a name="kw-analyzing"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **applications** <a name="kw-applications"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **appropriate** <a name="kw-appropriate"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **are** <a name="kw-are"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **async** <a name="kw-async"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **augmented** <a name="kw-augmented"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **aware** <a name="kw-aware"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### B
+
+- **Benefits** <a name="kw-benefits"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Best** <a name="kw-best"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Build** <a name="kw-build"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **best** <a name="kw-best"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **boost** <a name="kw-boost"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **both** <a name="kw-both"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **build** <a name="kw-build"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **building** <a name="kw-building"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### C
+
+- **CSS** <a name="kw-css"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Can** <a name="kw-can"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Components** <a name="kw-components"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Consistency** <a name="kw-consistency"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Cursor** <a name="kw-cursor"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Customized** <a name="kw-customized"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **can** <a name="kw-can"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **capabilities** <a name="kw-capabilities"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **chat** <a name="kw-chat"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **code** <a name="kw-code"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **coding** <a name="kw-coding"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **com** <a name="kw-com"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **completion** <a name="kw-completion"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **components** <a name="kw-components"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **config** <a name="kw-config"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **configuration** <a name="kw-configuration"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **configurations** <a name="kw-configurations"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **configured** <a name="kw-configured"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **consistent** <a name="kw-consistent"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **context** <a name="kw-context"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **conventions** <a name="kw-conventions"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **couple** <a name="kw-couple"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **create** <a name="kw-create"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cursor** <a name="kw-cursor"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cursorrules** <a name="kw-cursorrules"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cutting** <a name="kw-cutting"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### D
+
+- **Details** <a name="kw-details"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Development** <a name="kw-development"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Directory** <a name="kw-directory"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **date** <a name="kw-date"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **descriptive** <a name="kw-descriptive"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **design** <a name="kw-design"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **designed** <a name="kw-designed"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **detailed** <a name="kw-detailed"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developers** <a name="kw-developers"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **development** <a name="kw-development"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **directory** <a name="kw-directory"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **documentation** <a name="kw-documentation"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **drift** <a name="kw-drift"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### E
+
+- **Emphasis** <a name="kw-emphasis"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Emphasizes** <a name="kw-emphasizes"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Encourages** <a name="kw-encourages"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Ensuring** <a name="kw-ensuring"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **edge** <a name="kw-edge"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **effective** <a name="kw-effective"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enforcing** <a name="kw-enforcing"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **engineer** <a name="kw-engineer"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enhance** <a name="kw-enhance"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensure** <a name="kw-ensure"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensuring** <a name="kw-ensuring"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **error** <a name="kw-error"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **expert** <a name="kw-expert"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### F
+
+- **Founder** <a name="kw-founder"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **features** <a name="kw-features"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **fine** <a name="kw-fine"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### G
+
+- **GitHub** <a name="kw-github"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **generate** <a name="kw-generate"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **github** <a name="kw-github"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guidance** <a name="kw-guidance"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guide** <a name="kw-guide"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### H
+
+- **Handling** <a name="kw-handling"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **handling** <a name="kw-handling"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **help** <a name="kw-help"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **high** <a name="kw-high"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **highest** <a name="kw-highest"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **https** <a name="kw-https"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### I
+
+- **IDE** <a name="kw-ide"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Identifies** <a name="kw-identifies"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Implementation** <a name="kw-implementation"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Includes** <a name="kw-includes"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Integration** <a name="kw-integration"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **implementing** <a name="kw-implementing"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **implications** <a name="kw-implications"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **includes** <a name="kw-includes"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **including** <a name="kw-including"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **incorporating** <a name="kw-incorporating"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **innovations** <a name="kw-innovations"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **inspired** <a name="kw-inspired"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integration** <a name="kw-integration"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interfaces** <a name="kw-interfaces"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **into** <a name="kw-into"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **involved** <a name="kw-involved"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### K
+
+- **kayladotdev** <a name="kw-kayladotdev"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### L
+
+- **Lan** <a name="kw-lan"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Leverage** <a name="kw-leverage"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Libraries** <a name="kw-libraries"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **latest** <a name="kw-latest"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **link** <a name="kw-link"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### M
+
+- **Maintain** <a name="kw-maintain"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Management** <a name="kw-management"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Modern** <a name="kw-modern"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **maintainable** <a name="kw-maintainable"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **members** <a name="kw-members"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modern** <a name="kw-modern"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modular** <a name="kw-modular"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modularity** <a name="kw-modularity"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **most** <a name="kw-most"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### N
+
+- **Next** <a name="kw-next"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Next.js 15, React 19, Vercel AI SDK, Tailwind CSS .cursorrules prompt file** <a name="kw-next-js-15--react-19--vercel-ai-sdk--tailwind-css--cursorrules-prompt-file"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **naming** <a name="kw-naming"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **navigate** <a name="kw-navigate"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **new** <a name="kw-new"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **newest** <a name="kw-newest"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### O
+
+- **Overview** <a name="kw-overview"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview of `.cursorrules` Prompt** <a name="kw-overview-of---cursorrules--prompt"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **offering** <a name="kw-offering"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **official** <a name="kw-official"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimizations** <a name="kw-optimizations"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimize** <a name="kw-optimize"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **original** <a name="kw-original"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **own** <a name="kw-own"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### P
+
+- **Planning** <a name="kw-planning"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Practices** <a name="kw-practices"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Process** <a name="kw-process"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **packages** <a name="kw-packages"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **performance** <a name="kw-performance"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **planning** <a name="kw-planning"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **powered** <a name="kw-powered"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practices** <a name="kw-practices"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **pre** <a name="kw-pre"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **process** <a name="kw-process"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **processes** <a name="kw-processes"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **productivity** <a name="kw-productivity"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **project** <a name="kw-project"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **proper** <a name="kw-proper"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provides** <a name="kw-provides"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Q
+
+- **quality** <a name="kw-quality"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### R
+
+- **Radix** <a name="kw-radix"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **React** <a name="kw-react"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Router** <a name="kw-router"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **rated** <a name="kw-rated"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reducing** <a name="kw-reducing"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **relevant** <a name="kw-relevant"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **rendering** <a name="kw-rendering"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **requests** <a name="kw-requests"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **requirements** <a name="kw-requirements"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **rich** <a name="kw-rich"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **robust** <a name="kw-robust"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### S
+
+- **SDK** <a name="kw-sdk"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Sardo** <a name="kw-sardo"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Server** <a name="kw-server"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Shadcn** <a name="kw-shadcn"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Solution** <a name="kw-solution"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **State** <a name="kw-state"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Strategy** <a name="kw-strategy"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Streamlined** <a name="kw-streamlined"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Suspense** <a name="kw-suspense"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Synopsis** <a name="kw-synopsis"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **safety** <a name="kw-safety"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scalable** <a name="kw-scalable"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **senior** <a name="kw-senior"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **server** <a name="kw-server"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **set** <a name="kw-set"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **sharkqwy** <a name="kw-sharkqwy"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **side** <a name="kw-side"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **software** <a name="kw-software"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **solution** <a name="kw-solution"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **solutions** <a name="kw-solutions"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specialization** <a name="kw-specialization"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specific** <a name="kw-specific"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specifically** <a name="kw-specifically"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **speed** <a name="kw-speed"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **standards** <a name="kw-standards"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **status** <a name="kw-status"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **strategies** <a name="kw-strategies"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **streaming** <a name="kw-streaming"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **streamlined** <a name="kw-streamlined"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **styles** <a name="kw-styles"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **such** <a name="kw-such"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggestions** <a name="kw-suggestions"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **system** <a name="kw-system"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### T
+
+- **Tailwind** <a name="kw-tailwind"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **This** <a name="kw-this"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **TypeScript** <a name="kw-typescript"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **task** <a name="kw-task"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **team** <a name="kw-team"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **technologies** <a name="kw-technologies"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **technology** <a name="kw-technology"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **testing** <a name="kw-testing"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **text** <a name="kw-text"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **this** <a name="kw-this"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **throughout** <a name="kw-throughout"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tunes** <a name="kw-tunes"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tweet** <a name="kw-tweet"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **type** <a name="kw-type"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### U
+
+- **Usage** <a name="kw-usage"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Utilization** <a name="kw-utilization"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **usage** <a name="kw-usage"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **use** <a name="kw-use"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **useActionState** <a name="kw-useactionstate"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **useFormStatus** <a name="kw-useformstatus"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **user** <a name="kw-user"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **utilized** <a name="kw-utilized"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### V
+
+- **Vercel** <a name="kw-vercel"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **v0prompt** <a name="kw-v0prompt"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### W
+
+- **Walkthroughs** <a name="kw-walkthroughs"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Web** <a name="kw-web"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What** <a name="kw-what"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What You Can Build** <a name="kw-what-you-can-build"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Workflow** <a name="kw-workflow"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **web** <a name="kw-web"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **workflows** <a name="kw-workflows"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Y
+
+- **You** <a name="kw-you"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **you** <a name="kw-you"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **your** <a name="kw-your"></a>
+  - Found in: `rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)

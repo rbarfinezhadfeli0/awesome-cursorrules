@@ -1,0 +1,889 @@
+# Keywords: README.md
+
+**File**: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+**Total Keywords**: 271
+
+## Keyword Index
+
+
+### A
+
+- **APIs** <a name="kw-apis"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Additionally** <a name="kw-additionally"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Aravindh** <a name="kw-aravindh"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Augmentation** <a name="kw-augmentation"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Author** <a name="kw-author"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Automated** <a name="kw-automated"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **acceleration** <a name="kw-acceleration"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **accuracy** <a name="kw-accuracy"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **achieve** <a name="kw-achieve"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **addresses** <a name="kw-addresses"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **algorithms** <a name="kw-algorithms"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allows** <a name="kw-allows"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **along** <a name="kw-along"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analysis** <a name="kw-analysis"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **application** <a name="kw-application"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **applications** <a name="kw-applications"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **applies** <a name="kw-applies"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **appropriate** <a name="kw-appropriate"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **are** <a name="kw-are"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **aspects** <a name="kw-aspects"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **asynchronous** <a name="kw-asynchronous"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **augmentation** <a name="kw-augmentation"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **automated** <a name="kw-automated"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **automates** <a name="kw-automates"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### B
+
+- **Bayesian** <a name="kw-bayesian"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Benefits** <a name="kw-benefits"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Biases** <a name="kw-biases"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Build** <a name="kw-build"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **backend** <a name="kw-backend"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **based** <a name="kw-based"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **better** <a name="kw-better"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **between** <a name="kw-between"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **build** <a name="kw-build"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **building** <a name="kw-building"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### C
+
+- **Chemical** <a name="kw-chemical"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Chemistry** <a name="kw-chemistry"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Converter** <a name="kw-converter"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Create** <a name="kw-create"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **can** <a name="kw-can"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **capabilities** <a name="kw-capabilities"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cases** <a name="kw-cases"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **chemical** <a name="kw-chemical"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **chemistry** <a name="kw-chemistry"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **clear** <a name="kw-clear"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cloud** <a name="kw-cloud"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **code** <a name="kw-code"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **coding** <a name="kw-coding"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **comments** <a name="kw-comments"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **components** <a name="kw-components"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **comprehensive** <a name="kw-comprehensive"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **consumption** <a name="kw-consumption"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **conventions** <a name="kw-conventions"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **convert** <a name="kw-convert"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **covered** <a name="kw-covered"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cross** <a name="kw-cross"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cursorrules** <a name="kw-cursorrules"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **custom** <a name="kw-custom"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### D
+
+- **Data** <a name="kw-data"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Dependencies** <a name="kw-dependencies"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Deploy** <a name="kw-deploy"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Design** <a name="kw-design"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Develop** <a name="kw-develop"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Discovery** <a name="kw-discovery"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Drug** <a name="kw-drug"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **data** <a name="kw-data"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **datasets** <a name="kw-datasets"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dedicated** <a name="kw-dedicated"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **deep** <a name="kw-deep"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **defined** <a name="kw-defined"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **design** <a name="kw-design"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **detailed** <a name="kw-detailed"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developing** <a name="kw-developing"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **development** <a name="kw-development"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **different** <a name="kw-different"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **discovery** <a name="kw-discovery"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **documentation** <a name="kw-documentation"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **draw** <a name="kw-draw"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **drug** <a name="kw-drug"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### E
+
+- **easy** <a name="kw-easy"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **efficient** <a name="kw-efficient"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **effort** <a name="kw-effort"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasizing** <a name="kw-emphasizing"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **end** <a name="kw-end"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensemble** <a name="kw-ensemble"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensuring** <a name="kw-ensuring"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **especially** <a name="kw-especially"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **evaluating** <a name="kw-evaluating"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **evaluation** <a name="kw-evaluation"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **examples** <a name="kw-examples"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **experiments** <a name="kw-experiments"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **explains** <a name="kw-explains"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### F
+
+- **File** <a name="kw-file"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Flask** <a name="kw-flask"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Framework** <a name="kw-framework"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **features** <a name="kw-features"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **fingerprints** <a name="kw-fingerprints"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focused** <a name="kw-focused"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **framework** <a name="kw-framework"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **frontend** <a name="kw-frontend"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **functions** <a name="kw-functions"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### G
+
+- **GPU** <a name="kw-gpu"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **generalize** <a name="kw-generalize"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **gradients** <a name="kw-gradients"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **graph** <a name="kw-graph"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **graphs** <a name="kw-graphs"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **grid** <a name="kw-grid"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guideline** <a name="kw-guideline"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guidelines** <a name="kw-guidelines"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### H
+
+- **Hyperparameter** <a name="kw-hyperparameter"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **handling** <a name="kw-handling"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **help** <a name="kw-help"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **high** <a name="kw-high"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **hyperparameter** <a name="kw-hyperparameter"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **hypothesis** <a name="kw-hypothesis"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### I
+
+- **Include** <a name="kw-include"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Integration** <a name="kw-integration"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Interactive** <a name="kw-interactive"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Interpretation** <a name="kw-interpretation"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **implementing** <a name="kw-implementing"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **includes** <a name="kw-includes"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **including** <a name="kw-including"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integrated** <a name="kw-integrated"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integrating** <a name="kw-integrating"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interpret** <a name="kw-interpret"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interpretability** <a name="kw-interpretability"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **involving** <a name="kw-involving"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### K
+
+- **Key** <a name="kw-key"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **key** <a name="kw-key"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### L
+
+- **Learning** <a name="kw-learning"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **learn** <a name="kw-learn"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **learned** <a name="kw-learned"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **learning** <a name="kw-learning"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **lengthy** <a name="kw-lengthy"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **less** <a name="kw-less"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **leverages** <a name="kw-leverages"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **leveraging** <a name="kw-leveraging"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **libraries** <a name="kw-libraries"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **like** <a name="kw-like"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **limited** <a name="kw-limited"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### M
+
+- **MLflow** <a name="kw-mlflow"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Machine** <a name="kw-machine"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Marimuthu** <a name="kw-marimuthu"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Model** <a name="kw-model"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **machine** <a name="kw-machine"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **manual** <a name="kw-manual"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **methods** <a name="kw-methods"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **model** <a name="kw-model"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **models** <a name="kw-models"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modules** <a name="kw-modules"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **molecular** <a name="kw-molecular"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### N
+
+- **naming** <a name="kw-naming"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **network** <a name="kw-network"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **networks** <a name="kw-networks"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **neural** <a name="kw-neural"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **notes** <a name="kw-notes"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### O
+
+- **Offer** <a name="kw-offer"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **OpenBabel** <a name="kw-openbabel"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Optimization** <a name="kw-optimization"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview** <a name="kw-overview"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview of .cursorrules prompt** <a name="kw-overview-of--cursorrules-prompt"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimization** <a name="kw-optimization"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimizing** <a name="kw-optimizing"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **outlined** <a name="kw-outlined"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **outlines** <a name="kw-outlines"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### P
+
+- **Performance** <a name="kw-performance"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Pipelines** <a name="kw-pipelines"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Platform** <a name="kw-platform"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Prediction** <a name="kw-prediction"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Property** <a name="kw-property"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Provide** <a name="kw-provide"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **PyTorch** <a name="kw-pytorch"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **PyTorch Scikit-learn .cursorrules Prompt File** <a name="kw-pytorch-scikit-learn--cursorrules-prompt-file"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Python** <a name="kw-python"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **performance** <a name="kw-performance"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **pipelines** <a name="kw-pipelines"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **platform** <a name="kw-platform"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **potential** <a name="kw-potential"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **pre** <a name="kw-pre"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **predictions** <a name="kw-predictions"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **predicts** <a name="kw-predicts"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **preprocessing** <a name="kw-preprocessing"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **principles** <a name="kw-principles"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **processing** <a name="kw-processing"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **profiling** <a name="kw-profiling"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **project** <a name="kw-project"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **properties** <a name="kw-properties"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **protocols** <a name="kw-protocols"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provides** <a name="kw-provides"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Q
+
+- **QSAR** <a name="kw-qsar"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### R
+
+- **RDKit** <a name="kw-rdkit"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Reproducibility** <a name="kw-reproducibility"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **readability** <a name="kw-readability"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **related** <a name="kw-related"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reliability** <a name="kw-reliability"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **representations** <a name="kw-representations"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reproducibility** <a name="kw-reproducibility"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **research** <a name="kw-research"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **researchers** <a name="kw-researchers"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **responses** <a name="kw-responses"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **robust** <a name="kw-robust"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **robustness** <a name="kw-robustness"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### S
+
+- **SHAP** <a name="kw-shap"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **SMILES** <a name="kw-smiles"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Scikit** <a name="kw-scikit"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Service** <a name="kw-service"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Structure** <a name="kw-structure"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Suite** <a name="kw-suite"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Synopsis** <a name="kw-synopsis"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scaffold** <a name="kw-scaffold"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scalable** <a name="kw-scalable"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scientists** <a name="kw-scientists"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scikit** <a name="kw-scikit"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **search** <a name="kw-search"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **service** <a name="kw-service"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **software** <a name="kw-software"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **solution** <a name="kw-solution"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specific** <a name="kw-specific"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specifically** <a name="kw-specifically"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specifies** <a name="kw-specifies"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **split** <a name="kw-split"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **splits** <a name="kw-splits"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **statistical** <a name="kw-statistical"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **strategies** <a name="kw-strategies"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **structure** <a name="kw-structure"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **structures** <a name="kw-structures"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **style** <a name="kw-style"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **such** <a name="kw-such"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **support** <a name="kw-support"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **system** <a name="kw-system"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### T
+
+- **Testing** <a name="kw-testing"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Tool** <a name="kw-tool"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Toolkit** <a name="kw-toolkit"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tailored** <a name="kw-tailored"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tasks** <a name="kw-tasks"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **technical** <a name="kw-technical"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **test** <a name="kw-test"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **testing** <a name="kw-testing"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tests** <a name="kw-tests"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **that** <a name="kw-that"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **time** <a name="kw-time"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tool** <a name="kw-tool"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **toolkit** <a name="kw-toolkit"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tools** <a name="kw-tools"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tracking** <a name="kw-tracking"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **traditional** <a name="kw-traditional"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **training** <a name="kw-training"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tuning** <a name="kw-tuning"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### U
+
+- **Unit** <a name="kw-unit"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **usage** <a name="kw-usage"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **use** <a name="kw-use"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **users** <a name="kw-users"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **uses** <a name="kw-uses"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **utilities** <a name="kw-utilities"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### V
+
+- **Validation** <a name="kw-validation"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Visual** <a name="kw-visual"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **validating** <a name="kw-validating"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **validation** <a name="kw-validation"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **values** <a name="kw-values"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **variable** <a name="kw-variable"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **visualize** <a name="kw-visualize"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **visualizes** <a name="kw-visualizes"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### W
+
+- **Weights** <a name="kw-weights"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What** <a name="kw-what"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What you can build** <a name="kw-what-you-can-build"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **web** <a name="kw-web"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **writing** <a name="kw-writing"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Y
+
+- **you** <a name="kw-you"></a>
+  - Found in: `rules/pytorch-scikit-learn-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)

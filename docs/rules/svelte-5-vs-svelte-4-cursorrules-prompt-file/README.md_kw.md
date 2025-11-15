@@ -1,0 +1,889 @@
+# Keywords: README.md
+
+**File**: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+**Total Keywords**: 271
+
+## Keyword Index
+
+
+### A
+
+- **Adam** <a name="kw-adam"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Advanced** <a name="kw-advanced"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Analyzer** <a name="kw-analyzer"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Author** <a name="kw-author"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **about** <a name="kw-about"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **addresses** <a name="kw-addresses"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **advanced** <a name="kw-advanced"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **after** <a name="kw-after"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **aiding** <a name="kw-aiding"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **all** <a name="kw-all"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allows** <a name="kw-allows"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **also** <a name="kw-also"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analytics** <a name="kw-analytics"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analyzes** <a name="kw-analyzes"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **app** <a name="kw-app"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **application** <a name="kw-application"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **applications** <a name="kw-applications"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **are** <a name="kw-are"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **areas** <a name="kw-areas"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **assists** <a name="kw-assists"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **automatically** <a name="kw-automatically"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### B
+
+- **Benefits** <a name="kw-benefits"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Boilerplate** <a name="kw-boilerplate"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **based** <a name="kw-based"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **before** <a name="kw-before"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **benefit** <a name="kw-benefit"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **best** <a name="kw-best"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **bindable** <a name="kw-bindable"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **browser** <a name="kw-browser"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **build** <a name="kw-build"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **built** <a name="kw-built"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **buy** <a name="kw-buy"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### C
+
+- **CLI** <a name="kw-cli"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Chrome** <a name="kw-chrome"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Code** <a name="kw-code"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Community** <a name="kw-community"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Component** <a name="kw-component"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **can** <a name="kw-can"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cases** <a name="kw-cases"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **certain** <a name="kw-certain"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **changes** <a name="kw-changes"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **code** <a name="kw-code"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **coding** <a name="kw-coding"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **common** <a name="kw-common"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **compared** <a name="kw-compared"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **comparisons** <a name="kw-comparisons"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **compatibility** <a name="kw-compatibility"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **component** <a name="kw-component"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **components** <a name="kw-components"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **comprehensive** <a name="kw-comprehensive"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **concept** <a name="kw-concept"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **connect** <a name="kw-connect"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **constructing** <a name="kw-constructing"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **constructs** <a name="kw-constructs"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **control** <a name="kw-control"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **could** <a name="kw-could"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **covering** <a name="kw-covering"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **covers** <a name="kw-covers"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **create** <a name="kw-create"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cursorrules** <a name="kw-cursorrules"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### D
+
+- **Developer** <a name="kw-developer"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Developers** <a name="kw-developers"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dashboards** <a name="kw-dashboards"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **data** <a name="kw-data"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **debug** <a name="kw-debug"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **declarations** <a name="kw-declarations"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **declaring** <a name="kw-declaring"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dedicated** <a name="kw-dedicated"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **demonstrate** <a name="kw-demonstrate"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dependencies** <a name="kw-dependencies"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **deprecated** <a name="kw-deprecated"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **deprecation** <a name="kw-deprecation"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **derived** <a name="kw-derived"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **describes** <a name="kw-describes"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **designed** <a name="kw-designed"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **detailed** <a name="kw-detailed"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developers** <a name="kw-developers"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **differences** <a name="kw-differences"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **directive** <a name="kw-directive"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **directives** <a name="kw-directives"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **discussions** <a name="kw-discussions"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **document** <a name="kw-document"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dynamic** <a name="kw-dynamic"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### E
+
+- **Event** <a name="kw-event"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Extension** <a name="kw-extension"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **each** <a name="kw-each"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **editors** <a name="kw-editors"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **effect** <a name="kw-effect"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **effects** <a name="kw-effects"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasizing** <a name="kw-emphasizing"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enhance** <a name="kw-enhance"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enhanced** <a name="kw-enhanced"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **environment** <a name="kw-environment"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **event** <a name="kw-event"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **examples** <a name="kw-examples"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **experienced** <a name="kw-experienced"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **experiment** <a name="kw-experiment"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **explains** <a name="kw-explains"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **extension** <a name="kw-extension"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### F
+
+- **Firefox** <a name="kw-firefox"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Forum** <a name="kw-forum"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Furthermore** <a name="kw-furthermore"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **feature** <a name="kw-feature"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **features** <a name="kw-features"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **flexible** <a name="kw-flexible"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focused** <a name="kw-focused"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focusing** <a name="kw-focusing"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **format** <a name="kw-format"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **forum** <a name="kw-forum"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **functions** <a name="kw-functions"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### G
+
+- **Generator** <a name="kw-generator"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **generates** <a name="kw-generates"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guided** <a name="kw-guided"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### H
+
+- **handler** <a name="kw-handler"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **handlers** <a name="kw-handlers"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **handling** <a name="kw-handling"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **hands** <a name="kw-hands"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **helps** <a name="kw-helps"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **highlighting** <a name="kw-highlighting"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **highlights** <a name="kw-highlights"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **how** <a name="kw-how"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **hub** <a name="kw-hub"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### I
+
+- **Interactive** <a name="kw-interactive"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **illustrate** <a name="kw-illustrate"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **improve** <a name="kw-improve"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **improvements** <a name="kw-improvements"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **includes** <a name="kw-includes"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **including** <a name="kw-including"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **individuals** <a name="kw-individuals"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **inspect** <a name="kw-inspect"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integrated** <a name="kw-integrated"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **intended** <a name="kw-intended"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interactive** <a name="kw-interactive"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **into** <a name="kw-into"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **introduced** <a name="kw-introduced"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **introduction** <a name="kw-introduction"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **its** <a name="kw-its"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### K
+
+- **Key** <a name="kw-key"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### L
+
+- **Lastly** <a name="kw-lastly"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Library** <a name="kw-library"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **learn** <a name="kw-learn"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **lessons** <a name="kw-lessons"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **let** <a name="kw-let"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **level** <a name="kw-level"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **leverages** <a name="kw-leverages"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **library** <a name="kw-library"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **like** <a name="kw-like"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **live** <a name="kw-live"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### M
+
+- **Marketplace** <a name="kw-marketplace"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Migration** <a name="kw-migration"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Modifiers** <a name="kw-modifiers"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **management** <a name="kw-management"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **marketplace** <a name="kw-marketplace"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **markup** <a name="kw-markup"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **migrating** <a name="kw-migrating"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **model** <a name="kw-model"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modern** <a name="kw-modern"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modifiers** <a name="kw-modifiers"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **more** <a name="kw-more"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### N
+
+- **new** <a name="kw-new"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### O
+
+- **Overview** <a name="kw-overview"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview of .cursorrules prompt** <a name="kw-overview-of--cursorrules-prompt"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **offering** <a name="kw-offering"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **offers** <a name="kw-offers"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **online** <a name="kw-online"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimizations** <a name="kw-optimizations"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **organization** <a name="kw-organization"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **other** <a name="kw-other"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **over** <a name="kw-over"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **overview** <a name="kw-overview"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### P
+
+- **Performance** <a name="kw-performance"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Playground** <a name="kw-playground"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Project** <a name="kw-project"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **paradigms** <a name="kw-paradigms"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **performance** <a name="kw-performance"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **platform** <a name="kw-platform"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **popular** <a name="kw-popular"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practical** <a name="kw-practical"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practices** <a name="kw-practices"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **presented** <a name="kw-presented"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **primitives** <a name="kw-primitives"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **processes** <a name="kw-processes"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **project** <a name="kw-project"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **projects** <a name="kw-projects"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **properties** <a name="kw-properties"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **props** <a name="kw-props"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provide** <a name="kw-provide"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provides** <a name="kw-provides"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **providing** <a name="kw-providing"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **purposes** <a name="kw-purposes"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Q
+
+- **quizzes** <a name="kw-quizzes"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### R
+
+- **raw** <a name="kw-raw"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reactive** <a name="kw-reactive"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reactivity** <a name="kw-reactivity"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **real** <a name="kw-real"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **render** <a name="kw-render"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **replacing** <a name="kw-replacing"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **repository** <a name="kw-repository"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reusable** <a name="kw-reusable"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **runes** <a name="kw-runes"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### S
+
+- **Series** <a name="kw-series"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Shand** <a name="kw-shand"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Snippet** <a name="kw-snippet"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Sublime** <a name="kw-sublime"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Suggestion** <a name="kw-suggestion"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Svelte** <a name="kw-svelte"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Svelte 5 vs Svelte 4 .cursorrules prompt file** <a name="kw-svelte-5-vs-svelte-4--cursorrules-prompt-file"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Synopsis** <a name="kw-synopsis"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scenarios** <a name="kw-scenarios"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **sell** <a name="kw-sell"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **series** <a name="kw-series"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **serve** <a name="kw-serve"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **set** <a name="kw-set"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **setup** <a name="kw-setup"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **share** <a name="kw-share"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **sharing** <a name="kw-sharing"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **side** <a name="kw-side"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **simplified** <a name="kw-simplified"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **slots** <a name="kw-slots"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **snippet** <a name="kw-snippet"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **snippets** <a name="kw-snippets"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specifically** <a name="kw-specifically"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **starter** <a name="kw-starter"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **state** <a name="kw-state"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **states** <a name="kw-states"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **such** <a name="kw-such"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggesting** <a name="kw-suggesting"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggestions** <a name="kw-suggestions"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suitable** <a name="kw-suitable"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **syntax** <a name="kw-syntax"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### T
+
+- **Text** <a name="kw-text"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **These** <a name="kw-these"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Tool** <a name="kw-tool"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Tools** <a name="kw-tools"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Tutorial** <a name="kw-tutorial"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **teams** <a name="kw-teams"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **templates** <a name="kw-templates"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **that** <a name="kw-that"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **their** <a name="kw-their"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **time** <a name="kw-time"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tool** <a name="kw-tool"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tools** <a name="kw-tools"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **toolset** <a name="kw-toolset"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **top** <a name="kw-top"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **track** <a name="kw-track"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **transitioning** <a name="kw-transitioning"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **translates** <a name="kw-translates"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tutorial** <a name="kw-tutorial"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### U
+
+- **updated** <a name="kw-updated"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **updates** <a name="kw-updates"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **upgrading** <a name="kw-upgrading"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **usage** <a name="kw-usage"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **use** <a name="kw-use"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### V
+
+- **VSCode** <a name="kw-vscode"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Visualization** <a name="kw-visualization"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **variables** <a name="kw-variables"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **visualizations** <a name="kw-visualizations"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **visualize** <a name="kw-visualize"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### W
+
+- **What** <a name="kw-what"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What you can build** <a name="kw-what-you-can-build"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Workshop** <a name="kw-workshop"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Workshops** <a name="kw-workshops"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **web** <a name="kw-web"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **where** <a name="kw-where"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **world** <a name="kw-world"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **would** <a name="kw-would"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **wrapper** <a name="kw-wrapper"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Y
+
+- **you** <a name="kw-you"></a>
+  - Found in: `rules/svelte-5-vs-svelte-4-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)

@@ -1,0 +1,1234 @@
+# Keywords: README.md
+
+**File**: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+**Total Keywords**: 384
+
+## Keyword Index
+
+
+### A
+
+- **API** <a name="kw-api"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Add** <a name="kw-add"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Additional** <a name="kw-additional"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Adjust** <a name="kw-adjust"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Agent** <a name="kw-agent"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **App** <a name="kw-app"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Application** <a name="kw-application"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Architecture** <a name="kw-architecture"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Assessment** <a name="kw-assessment"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Assurance** <a name="kw-assurance"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Auth** <a name="kw-auth"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Authentication** <a name="kw-authentication"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Awareness** <a name="kw-awareness"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **active** <a name="kw-active"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **add** <a name="kw-add"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **additional** <a name="kw-additional"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **api** <a name="kw-api"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **app** <a name="kw-app"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **appFlow** <a name="kw-appflow"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **applicable** <a name="kw-applicable"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **approach** <a name="kw-approach"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **appropriate** <a name="kw-appropriate"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **archived** <a name="kw-archived"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **are** <a name="kw-are"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **auth** <a name="kw-auth"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **authFlow** <a name="kw-authflow"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **auxiliary** <a name="kw-auxiliary"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **avoid** <a name="kw-avoid"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### B
+
+- **Begin** <a name="kw-begin"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Benefits** <a name="kw-benefits"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Best** <a name="kw-best"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Breaks** <a name="kw-breaks"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Brief** <a name="kw-brief"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Build** <a name="kw-build"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Build Notes Structure** <a name="kw-build-notes-structure"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Build_Notes** <a name="kw-build-notes"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **break** <a name="kw-break"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **build** <a name="kw-build"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **but** <a name="kw-but"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### C
+
+- **Clear** <a name="kw-clear"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Code** <a name="kw-code"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Code Quality & Style** <a name="kw-code-quality---style"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Components** <a name="kw-components"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Concepts** <a name="kw-concepts"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Consistent** <a name="kw-consistent"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Context** <a name="kw-context"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Contributing** <a name="kw-contributing"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Contributions** <a name="kw-contributions"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Conventions** <a name="kw-conventions"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Copy** <a name="kw-copy"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Core** <a name="kw-core"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Core Concepts** <a name="kw-core-concepts"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Create** <a name="kw-create"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Created** <a name="kw-created"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Current** <a name="kw-current"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Cursor** <a name="kw-cursor"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Cursor Rules for Project Context Management** <a name="kw-cursor-rules-for-project-context-management"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Custom** <a name="kw-custom"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Customization** <a name="kw-customization"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **can** <a name="kw-can"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **chat** <a name="kw-chat"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **chats** <a name="kw-chats"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **checklist** <a name="kw-checklist"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **classes** <a name="kw-classes"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **clauses** <a name="kw-clauses"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **clear** <a name="kw-clear"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **client** <a name="kw-client"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **code** <a name="kw-code"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **coding** <a name="kw-coding"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **collaboration** <a name="kw-collaboration"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **com** <a name="kw-com"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **completed** <a name="kw-completed"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **completion** <a name="kw-completion"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **complex** <a name="kw-complex"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **components** <a name="kw-components"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **comprehensive** <a name="kw-comprehensive"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **consistent** <a name="kw-consistent"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **constants** <a name="kw-constants"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **containing** <a name="kw-containing"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **contains** <a name="kw-contains"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **context** <a name="kw-context"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **contexts** <a name="kw-contexts"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **convention** <a name="kw-convention"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **conventions** <a name="kw-conventions"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **coverage** <a name="kw-coverage"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **crafted** <a name="kw-crafted"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **creating** <a name="kw-creating"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **critical** <a name="kw-critical"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **current** <a name="kw-current"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cursorrules** <a name="kw-cursorrules"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **customized** <a name="kw-customized"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### D
+
+- **DRY** <a name="kw-dry"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Dashboard** <a name="kw-dashboard"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Data** <a name="kw-data"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Deprecated** <a name="kw-deprecated"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Description** <a name="kw-description"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Development** <a name="kw-development"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Development Standards** <a name="kw-development-standards"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Documentation** <a name="kw-documentation"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Don** <a name="kw-don"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dashboard** <a name="kw-dashboard"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dashes** <a name="kw-dashes"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **data** <a name="kw-data"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **decision** <a name="kw-decision"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **declarative** <a name="kw-declarative"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **delete** <a name="kw-delete"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **design** <a name="kw-design"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **designed** <a name="kw-designed"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **desired** <a name="kw-desired"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **details** <a name="kw-details"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **development** <a name="kw-development"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **directories** <a name="kw-directories"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **directory** <a name="kw-directory"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **documentation** <a name="kw-documentation"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **down** <a name="kw-down"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### E
+
+- **Each** <a name="kw-each"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Emphasis** <a name="kw-emphasis"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **End** <a name="kw-end"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Enhances** <a name="kw-enhances"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Error** <a name="kw-error"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Error Handling & Validation** <a name="kw-error-handling---validation"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **each** <a name="kw-each"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **end** <a name="kw-end"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enhance** <a name="kw-enhance"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **error** <a name="kw-error"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **errors** <a name="kw-errors"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **exceeded** <a name="kw-exceeded"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### F
+
+- **Feature** <a name="kw-feature"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Features** <a name="kw-features"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Feel** <a name="kw-feel"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Fetching** <a name="kw-fetching"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Files** <a name="kw-files"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Finished** <a name="kw-finished"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Follow** <a name="kw-follow"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Framework** <a name="kw-framework"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Functional** <a name="kw-functional"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Future** <a name="kw-future"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **features** <a name="kw-features"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **fetching** <a name="kw-fetching"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **files** <a name="kw-files"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **first** <a name="kw-first"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **flow** <a name="kw-flow"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **flows** <a name="kw-flows"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focus** <a name="kw-focus"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **folder** <a name="kw-folder"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **fork** <a name="kw-fork"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **form** <a name="kw-form"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **formatting** <a name="kw-formatting"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **free** <a name="kw-free"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **friendly** <a name="kw-friendly"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **function** <a name="kw-function"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **functions** <a name="kw-functions"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **future** <a name="kw-future"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### G
+
+- **Getting** <a name="kw-getting"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Getting Started** <a name="kw-getting-started"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Global** <a name="kw-global"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Goal** <a name="kw-goal"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **github** <a name="kw-github"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **goals** <a name="kw-goals"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **group** <a name="kw-group"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **groups** <a name="kw-groups"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guard** <a name="kw-guard"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guidelines** <a name="kw-guidelines"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### H
+
+- **Handle** <a name="kw-handle"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Handling** <a name="kw-handling"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **hallucinations** <a name="kw-hallucinations"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **hasError** <a name="kw-haserror"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **history** <a name="kw-history"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **hook** <a name="kw-hook"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **hooks** <a name="kw-hooks"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **https** <a name="kw-https"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### I
+
+- **Implement** <a name="kw-implement"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Implementation** <a name="kw-implementation"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Improves** <a name="kw-improves"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Include** <a name="kw-include"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Initial** <a name="kw-initial"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Integration** <a name="kw-integration"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **implementation** <a name="kw-implementation"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **improvements** <a name="kw-improvements"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **include** <a name="kw-include"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **individual** <a name="kw-individual"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **initial** <a name="kw-initial"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **into** <a name="kw-into"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **isLoading** <a name="kw-isloading"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### K
+
+- **Keep** <a name="kw-keep"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Key** <a name="kw-key"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Key Features** <a name="kw-key-features"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **knowledge** <a name="kw-knowledge"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **kryptobaseddev** <a name="kw-kryptobaseddev"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### L
+
+- **License** <a name="kw-license"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Line** <a name="kw-line"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Local** <a name="kw-local"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Lowercase** <a name="kw-lowercase"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **latest** <a name="kw-latest"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **layout** <a name="kw-layout"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **least** <a name="kw-least"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **lib** <a name="kw-lib"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **limiting** <a name="kw-limiting"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **lines** <a name="kw-lines"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **logging** <a name="kw-logging"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **logic** <a name="kw-logic"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### M
+
+- **MIT** <a name="kw-mit"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Maintain** <a name="kw-maintain"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Maintains** <a name="kw-maintains"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Management** <a name="kw-management"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Master** <a name="kw-master"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Maximum** <a name="kw-maximum"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Mobile** <a name="kw-mobile"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Modify** <a name="kw-modify"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Move** <a name="kw-move"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **maintain** <a name="kw-maintain"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **manageable** <a name="kw-manageable"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **management** <a name="kw-management"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **match** <a name="kw-match"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **messages** <a name="kw-messages"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **middleware** <a name="kw-middleware"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **minimum** <a name="kw-minimum"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modify** <a name="kw-modify"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modules** <a name="kw-modules"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **monitoring** <a name="kw-monitoring"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### N
+
+- **Next** <a name="kw-next"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Notes** <a name="kw-notes"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Numbered** <a name="kw-numbered"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **name** <a name="kw-name"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **naming** <a name="kw-naming"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **needed** <a name="kw-needed"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **needs** <a name="kw-needs"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **nesting** <a name="kw-nesting"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **never** <a name="kw-never"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **new** <a name="kw-new"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **non** <a name="kw-non"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **note** <a name="kw-note"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **notes** <a name="kw-notes"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **npx** <a name="kw-npx"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### O
+
+- **OOP** <a name="kw-oop"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Objective** <a name="kw-objective"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Organization** <a name="kw-organization"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview** <a name="kw-overview"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **objectives** <a name="kw-objectives"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **organization** <a name="kw-organization"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **out** <a name="kw-out"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **outcome** <a name="kw-outcome"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **overview** <a name="kw-overview"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **own** <a name="kw-own"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### P
+
+- **PWA** <a name="kw-pwa"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Plan** <a name="kw-plan"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Practices** <a name="kw-practices"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Prefer** <a name="kw-prefer"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Progress** <a name="kw-progress"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Progressive** <a name="kw-progressive"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Project** <a name="kw-project"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Project Structure** <a name="kw-project-structure"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ProjectDocs** <a name="kw-projectdocs"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ProjectDocs Structure** <a name="kw-projectdocs-structure"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Provides** <a name="kw-provides"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **pages** <a name="kw-pages"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **patterns** <a name="kw-patterns"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **plans** <a name="kw-plans"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **preload** <a name="kw-preload"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **principles** <a name="kw-principles"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **programming** <a name="kw-programming"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **progress** <a name="kw-progress"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **project** <a name="kw-project"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **projectContext** <a name="kw-projectcontext"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **projects** <a name="kw-projects"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **proper** <a name="kw-proper"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **pull** <a name="kw-pull"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Q
+
+- **Quality** <a name="kw-quality"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### R
+
+- **RSC** <a name="kw-rsc"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **React** <a name="kw-react"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Reduces** <a name="kw-reduces"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Reference** <a name="kw-reference"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Regular** <a name="kw-regular"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Repeat** <a name="kw-repeat"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Root** <a name="kw-root"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Router** <a name="kw-router"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Rules** <a name="kw-rules"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **rate** <a name="kw-rate"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **react** <a name="kw-react"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **real** <a name="kw-real"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reduce** <a name="kw-reduce"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **refactor** <a name="kw-refactor"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **refactoring** <a name="kw-refactoring"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **related** <a name="kw-related"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **repository** <a name="kw-repository"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **requests** <a name="kw-requests"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **requirements** <a name="kw-requirements"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **responsive** <a name="kw-responsive"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reviews** <a name="kw-reviews"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **root** <a name="kw-root"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **routes** <a name="kw-routes"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **rules** <a name="kw-rules"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### S
+
+- **Semantic** <a name="kw-semantic"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Server** <a name="kw-server"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Set** <a name="kw-set"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Setup** <a name="kw-setup"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Shadcn** <a name="kw-shadcn"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Shared** <a name="kw-shared"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Stack** <a name="kw-stack"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Stack & Framework Conventions** <a name="kw-stack---framework-conventions"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Standards** <a name="kw-standards"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Start** <a name="kw-start"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Started** <a name="kw-started"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **State** <a name="kw-state"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **State Management & Data Fetching** <a name="kw-state-management---data-fetching"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Structure** <a name="kw-structure"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Style** <a name="kw-style"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Supabase** <a name="kw-supabase"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Systematic** <a name="kw-systematic"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **schema** <a name="kw-schema"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **separate** <a name="kw-separate"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **server** <a name="kw-server"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **sessions** <a name="kw-sessions"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **shadcn** <a name="kw-shadcn"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **shared** <a name="kw-shared"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **sharing** <a name="kw-sharing"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **should** <a name="kw-should"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **side** <a name="kw-side"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **size** <a name="kw-size"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **smaller** <a name="kw-smaller"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specific** <a name="kw-specific"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specifically** <a name="kw-specifically"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specifications** <a name="kw-specifications"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **stable** <a name="kw-stable"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **stack** <a name="kw-stack"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **standards** <a name="kw-standards"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **start** <a name="kw-start"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **state** <a name="kw-state"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **steps** <a name="kw-steps"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **structure** <a name="kw-structure"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **summary** <a name="kw-summary"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **supabase** <a name="kw-supabase"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **system** <a name="kw-system"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### T
+
+- **Task** <a name="kw-task"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Tech** <a name="kw-tech"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Technical** <a name="kw-technical"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Technical Standards** <a name="kw-technical-standards"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Testing** <a name="kw-testing"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Testing & Quality Assurance** <a name="kw-testing---quality-assurance"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **This** <a name="kw-this"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Tracking** <a name="kw-tracking"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **task** <a name="kw-task"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tasks** <a name="kw-tasks"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **team** <a name="kw-team"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **test** <a name="kw-test"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **testing** <a name="kw-testing"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tests** <a name="kw-tests"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **these** <a name="kw-these"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **through** <a name="kw-through"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **time** <a name="kw-time"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **title_phase** <a name="kw-title-phase"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **trackable** <a name="kw-trackable"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tracking** <a name="kw-tracking"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tsx** <a name="kw-tsx"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### U
+
+- **Unit** <a name="kw-unit"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Update** <a name="kw-update"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Usage** <a name="kw-usage"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Use** <a name="kw-use"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **units** <a name="kw-units"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **updated** <a name="kw-updated"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **use** <a name="kw-use"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **useActionState** <a name="kw-useactionstate"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **user** <a name="kw-user"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **utilities** <a name="kw-utilities"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **utility** <a name="kw-utility"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **utils** <a name="kw-utils"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### V
+
+- **Validation** <a name="kw-validation"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Vercel** <a name="kw-vercel"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **validation** <a name="kw-validation"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **variable** <a name="kw-variable"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **verbs** <a name="kw-verbs"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### W
+
+- **Web** <a name="kw-web"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **welcome** <a name="kw-welcome"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **when** <a name="kw-when"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **workflow** <a name="kw-workflow"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **workflows** <a name="kw-workflows"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **working** <a name="kw-working"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Y
+
+- **Yourself** <a name="kw-yourself"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **your** <a name="kw-your"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Z
+
+- **Zod** <a name="kw-zod"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Zustand** <a name="kw-zustand"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### _
+
+- **_task** <a name="kw--task"></a>
+  - Found in: `rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)

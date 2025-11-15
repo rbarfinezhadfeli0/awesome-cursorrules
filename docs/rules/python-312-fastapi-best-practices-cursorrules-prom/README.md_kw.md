@@ -1,0 +1,823 @@
+# Keywords: README.md
+
+**File**: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+**Total Keywords**: 249
+
+## Keyword Index
+
+
+### A
+
+- **API** <a name="kw-api"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **APIs** <a name="kw-apis"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Additional** <a name="kw-additional"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **App** <a name="kw-app"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Author** <a name="kw-author"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **abuse** <a name="kw-abuse"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **access** <a name="kw-access"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **accessed** <a name="kw-accessed"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **account** <a name="kw-account"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **accounts** <a name="kw-accounts"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **achievements** <a name="kw-achievements"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **activity** <a name="kw-activity"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **adherence** <a name="kw-adherence"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **alembic** <a name="kw-alembic"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **alerts** <a name="kw-alerts"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **along** <a name="kw-along"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **also** <a name="kw-also"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **applicant** <a name="kw-applicant"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **application** <a name="kw-application"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **applications** <a name="kw-applications"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **attendees** <a name="kw-attendees"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **auth** <a name="kw-auth"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **authentication** <a name="kw-authentication"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **avoiding** <a name="kw-avoiding"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### B
+
+- **Backend** <a name="kw-backend"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Benefits** <a name="kw-benefits"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Best** <a name="kw-best"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Blogging** <a name="kw-blogging"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Board** <a name="kw-board"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Build** <a name="kw-build"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **backend** <a name="kw-backend"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **benefiting** <a name="kw-benefiting"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **best** <a name="kw-best"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **blocks** <a name="kw-blocks"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **blog** <a name="kw-blog"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **blogging** <a name="kw-blogging"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **board** <a name="kw-board"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **browsing** <a name="kw-browsing"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **build** <a name="kw-build"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **building** <a name="kw-building"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **bulk** <a name="kw-bulk"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### C
+
+- **CRUD** <a name="kw-crud"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Cache** <a name="kw-cache"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Course** <a name="kw-course"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Create** <a name="kw-create"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cache** <a name="kw-cache"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **caching** <a name="kw-caching"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **can** <a name="kw-can"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **candidate** <a name="kw-candidate"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **changes** <a name="kw-changes"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **clean** <a name="kw-clean"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **code** <a name="kw-code"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **coding** <a name="kw-coding"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **commerce** <a name="kw-commerce"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **comprehensions** <a name="kw-comprehensions"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **confirmation** <a name="kw-confirmation"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **content** <a name="kw-content"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **course** <a name="kw-course"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **courses** <a name="kw-courses"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **create** <a name="kw-create"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **created** <a name="kw-created"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **creating** <a name="kw-creating"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **creation** <a name="kw-creation"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cursorrules** <a name="kw-cursorrules"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### D
+
+- **Dependency** <a name="kw-dependency"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Design** <a name="kw-design"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Develop** <a name="kw-develop"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Developers** <a name="kw-developers"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **data** <a name="kw-data"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **database** <a name="kw-database"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developing** <a name="kw-developing"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **docstrings** <a name="kw-docstrings"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### E
+
+- **Employ** <a name="kw-employ"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Event** <a name="kw-event"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **efficient** <a name="kw-efficient"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **efficiently** <a name="kw-efficiently"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **email** <a name="kw-email"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emails** <a name="kw-emails"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasizes** <a name="kw-emphasizes"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **employing** <a name="kw-employing"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enrollments** <a name="kw-enrollments"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensure** <a name="kw-ensure"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **entries** <a name="kw-entries"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **environments** <a name="kw-environments"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **event** <a name="kw-event"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **events** <a name="kw-events"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **except** <a name="kw-except"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **extensions** <a name="kw-extensions"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### F
+
+- **FastAPI** <a name="kw-fastapi"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Fitness** <a name="kw-fitness"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **fastapi** <a name="kw-fastapi"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **fitness** <a name="kw-fitness"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focusing** <a name="kw-focusing"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **follow** <a name="kw-follow"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **following** <a name="kw-following"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **frameworks** <a name="kw-frameworks"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **frequently** <a name="kw-frequently"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **functionalities** <a name="kw-functionalities"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### G
+
+- **global** <a name="kw-global"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guidelines** <a name="kw-guidelines"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### H
+
+- **handle** <a name="kw-handle"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **handled** <a name="kw-handled"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **handling** <a name="kw-handling"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **hints** <a name="kw-hints"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### I
+
+- **Implement** <a name="kw-implement"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **implement** <a name="kw-implement"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **include** <a name="kw-include"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **invitations** <a name="kw-invitations"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **invoices** <a name="kw-invoices"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### J
+
+- **Job** <a name="kw-job"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **job** <a name="kw-job"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **jwt** <a name="kw-jwt"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### L
+
+- **Leverage** <a name="kw-leverage"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **large** <a name="kw-large"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **leverage** <a name="kw-leverage"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **libraries** <a name="kw-libraries"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **like** <a name="kw-like"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **limiter** <a name="kw-limiter"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **limiting** <a name="kw-limiting"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **list** <a name="kw-list"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **listing** <a name="kw-listing"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **listings** <a name="kw-listings"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **lists** <a name="kw-lists"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **login** <a name="kw-login"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **logs** <a name="kw-logs"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### M
+
+- **Management** <a name="kw-management"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Mansuy** <a name="kw-mansuy"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **mail** <a name="kw-mail"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **maintainable** <a name="kw-maintainable"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **manage** <a name="kw-manage"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **management** <a name="kw-management"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **managing** <a name="kw-managing"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **meaningful** <a name="kw-meaningful"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **migrations** <a name="kw-migrations"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modern** <a name="kw-modern"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### N
+
+- **Networking** <a name="kw-networking"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **names** <a name="kw-names"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **networking** <a name="kw-networking"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **notifications** <a name="kw-notifications"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **numbers** <a name="kw-numbers"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **nutrition** <a name="kw-nutrition"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### O
+
+- **ORM** <a name="kw-orm"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Online** <a name="kw-online"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview** <a name="kw-overview"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview of .cursorrules prompt** <a name="kw-overview-of--cursorrules-prompt"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **online** <a name="kw-online"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **operations** <a name="kw-operations"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimize** <a name="kw-optimize"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **order** <a name="kw-order"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **outlines** <a name="kw-outlines"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### P
+
+- **PEP** <a name="kw-pep"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Platform** <a name="kw-platform"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Practices** <a name="kw-practices"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Python** <a name="kw-python"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Python 3.12 FastAPI Best Practices .cursorrules prompt file** <a name="kw-python-3-12-fastapi-best-practices--cursorrules-prompt-file"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **pagination** <a name="kw-pagination"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **plans** <a name="kw-plans"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **platform** <a name="kw-platform"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **poetry** <a name="kw-poetry"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **popular** <a name="kw-popular"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **post** <a name="kw-post"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **posts** <a name="kw-posts"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practices** <a name="kw-practices"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prevent** <a name="kw-prevent"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **product** <a name="kw-product"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **profiles** <a name="kw-profiles"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **progress** <a name="kw-progress"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **pydantic** <a name="kw-pydantic"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Q
+
+- **quick** <a name="kw-quick"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **quickly** <a name="kw-quickly"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### R
+
+- **RESTful** <a name="kw-restful"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Raphael** <a name="kw-raphael"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Recipe** <a name="kw-recipe"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **rate** <a name="kw-rate"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **recipe** <a name="kw-recipe"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **recipes** <a name="kw-recipes"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **recommendations** <a name="kw-recommendations"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **recommended** <a name="kw-recommended"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **recruiter** <a name="kw-recruiter"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **registration** <a name="kw-registration"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **relationships** <a name="kw-relationships"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **retrieval** <a name="kw-retrieval"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **retrieve** <a name="kw-retrieve"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **robust** <a name="kw-robust"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### S
+
+- **Send** <a name="kw-send"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Service** <a name="kw-service"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Sharing** <a name="kw-sharing"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Site** <a name="kw-site"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Social** <a name="kw-social"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Subscription** <a name="kw-subscription"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Synopsis** <a name="kw-synopsis"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **System** <a name="kw-system"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scalable** <a name="kw-scalable"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **search** <a name="kw-search"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **secure** <a name="kw-secure"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **sending** <a name="kw-sending"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **serialization** <a name="kw-serialization"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **service** <a name="kw-service"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **several** <a name="kw-several"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **sharing** <a name="kw-sharing"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **should** <a name="kw-should"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **simple** <a name="kw-simple"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **site** <a name="kw-site"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **social** <a name="kw-social"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specifies** <a name="kw-specifies"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **sqlalchemy** <a name="kw-sqlalchemy"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **standards** <a name="kw-standards"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **store** <a name="kw-store"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **strict** <a name="kw-strict"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **student** <a name="kw-student"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **submissions** <a name="kw-submissions"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **subscription** <a name="kw-subscription"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **subscriptions** <a name="kw-subscriptions"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **such** <a name="kw-such"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **summaries** <a name="kw-summaries"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **supporting** <a name="kw-supporting"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### T
+
+- **Task** <a name="kw-task"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Tracking** <a name="kw-tracking"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tasks** <a name="kw-tasks"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tests** <a name="kw-tests"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **token** <a name="kw-token"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tools** <a name="kw-tools"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tracking** <a name="kw-tracking"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **transactions** <a name="kw-transactions"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **try** <a name="kw-try"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **type** <a name="kw-type"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### U
+
+- **Use** <a name="kw-use"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Utilize** <a name="kw-utilize"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **unit** <a name="kw-unit"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **updates** <a name="kw-updates"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ups** <a name="kw-ups"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **use** <a name="kw-use"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **user** <a name="kw-user"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **users** <a name="kw-users"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **utilizing** <a name="kw-utilizing"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### V
+
+- **validating** <a name="kw-validating"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **validation** <a name="kw-validation"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **variables** <a name="kw-variables"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **various** <a name="kw-various"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **virtual** <a name="kw-virtual"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### W
+
+- **What** <a name="kw-what"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What you can build** <a name="kw-what-you-can-build"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **weekly** <a name="kw-weekly"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **workout** <a name="kw-workout"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **writing** <a name="kw-writing"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Y
+
+- **you** <a name="kw-you"></a>
+  - Found in: `rules/python-312-fastapi-best-practices-cursorrules-prom/README.md`
+  - [View in documentation](./README.md_docs.md)

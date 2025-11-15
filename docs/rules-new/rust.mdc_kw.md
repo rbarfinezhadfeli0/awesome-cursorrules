@@ -1,0 +1,1018 @@
+# Keywords: rust.mdc
+
+**File**: `rules-new/rust.mdc`
+**Total Keywords**: 314
+
+## Keyword Index
+
+
+### A
+
+- **ABI** <a name="kw-abi"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **ANCHOR_WALLET** <a name="kw-anchor-wallet"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **AccountInfo** <a name="kw-accountinfo"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Accounts** <a name="kw-accounts"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Actions** <a name="kw-actions"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Add** <a name="kw-add"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Airdrop** <a name="kw-airdrop"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Always** <a name="kw-always"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Anchor** <a name="kw-anchor"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **AnchorDeserialize** <a name="kw-anchordeserialize"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **AnchorSerialize** <a name="kw-anchorserialize"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Avoid** <a name="kw-avoid"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **access** <a name="kw-access"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **account** <a name="kw-account"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **account_info** <a name="kw-account-info"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **accounts** <a name="kw-accounts"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **against** <a name="kw-against"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **all** <a name="kw-all"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **anchor** <a name="kw-anchor"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **anchorProvider** <a name="kw-anchorprovider"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **are** <a name="kw-are"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **attacks** <a name="kw-attacks"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **avoid** <a name="kw-avoid"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+
+### B
+
+- **Best** <a name="kw-best"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Borsh** <a name="kw-borsh"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **bare** <a name="kw-bare"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **based** <a name="kw-based"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **before** <a name="kw-before"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **best** <a name="kw-best"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **between** <a name="kw-between"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **build** <a name="kw-build"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **bump** <a name="kw-bump"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **but** <a name="kw-but"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+
+### C
+
+- **CPI** <a name="kw-cpi"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **CPIs** <a name="kw-cpis"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Carefully** <a name="kw-carefully"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Cargo** <a name="kw-cargo"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Chai** <a name="kw-chai"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Close** <a name="kw-close"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Commit** <a name="kw-commit"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Cross** <a name="kw-cross"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Custom** <a name="kw-custom"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **calls** <a name="kw-calls"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **cargo** <a name="kw-cargo"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **casting** <a name="kw-casting"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **central** <a name="kw-central"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **chain** <a name="kw-chain"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **changes** <a name="kw-changes"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **checked** <a name="kw-checked"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **checks** <a name="kw-checks"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **clear** <a name="kw-clear"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **cli** <a name="kw-cli"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **clippy** <a name="kw-clippy"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **close** <a name="kw-close"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **cloud** <a name="kw-cloud"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **cluster** <a name="kw-cluster"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **code** <a name="kw-code"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **commands** <a name="kw-commands"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **comments** <a name="kw-comments"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **compute** <a name="kw-compute"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **confirmation** <a name="kw-confirmation"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **connection** <a name="kw-connection"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **consistently** <a name="kw-consistently"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **constraint** <a name="kw-constraint"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **context** <a name="kw-context"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **contexts** <a name="kw-contexts"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **contract** <a name="kw-contract"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **contracts** <a name="kw-contracts"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **copy** <a name="kw-copy"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **costs** <a name="kw-costs"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **crate** <a name="kw-crate"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **ctx** <a name="kw-ctx"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **custom** <a name="kw-custom"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+
+### D
+
+- **Define** <a name="kw-define"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Deploy** <a name="kw-deploy"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Dev** <a name="kw-dev"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Document** <a name="kw-document"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Documentation** <a name="kw-documentation"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **data** <a name="kw-data"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **date** <a name="kw-date"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **debugging** <a name="kw-debugging"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **declare_id** <a name="kw-declare-id"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **define** <a name="kw-define"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **definitions** <a name="kw-definitions"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **deploy** <a name="kw-deploy"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **deployed** <a name="kw-deployed"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **deployment** <a name="kw-deployment"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **deploys** <a name="kw-deploys"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **derivation** <a name="kw-derivation"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **derive** <a name="kw-derive"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **description** <a name="kw-description"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **deserialization** <a name="kw-deserialization"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **deserialize** <a name="kw-deserialize"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **deserializing** <a name="kw-deserializing"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **development** <a name="kw-development"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **devnet** <a name="kw-devnet"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **doc** <a name="kw-doc"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+
+### E
+
+- **ErrorCode** <a name="kw-errorcode"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **each** <a name="kw-each"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **end** <a name="kw-end"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **entrypoint** <a name="kw-entrypoint"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **enums** <a name="kw-enums"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **env** <a name="kw-env"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **environments** <a name="kw-environments"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **errors** <a name="kw-errors"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **every** <a name="kw-every"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **examples** <a name="kw-examples"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **expectations** <a name="kw-expectations"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **expected** <a name="kw-expected"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **explicit** <a name="kw-explicit"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+
+### F
+
+- **Format** <a name="kw-format"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Framework** <a name="kw-framework"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **failed** <a name="kw-failed"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **fixed** <a name="kw-fixed"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **floating** <a name="kw-floating"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **fmt** <a name="kw-fmt"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **framework** <a name="kw-framework"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **front** <a name="kw-front"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+
+### G
+
+- **GitHub** <a name="kw-github"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Group** <a name="kw-group"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **globs** <a name="kw-globs"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+
+### H
+
+- **Handle** <a name="kw-handle"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Handling** <a name="kw-handling"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **handlers** <a name="kw-handlers"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **hardcode** <a name="kw-hardcode"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **helpers** <a name="kw-helpers"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+
+### I
+
+- **IDL** <a name="kw-idl"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **IDLs** <a name="kw-idls"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **IPFS** <a name="kw-ipfs"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Include** <a name="kw-include"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Init** <a name="kw-init"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Invocation** <a name="kw-invocation"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **idl** <a name="kw-idl"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **include** <a name="kw-include"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **init** <a name="kw-init"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **initialize** <a name="kw-initialize"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **inspect** <a name="kw-inspect"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **installed** <a name="kw-installed"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **instruction** <a name="kw-instruction"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **instructions** <a name="kw-instructions"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **into** <a name="kw-into"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **is_signer** <a name="kw-is-signer"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **is_writable** <a name="kw-is-writable"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+
+### J
+
+- **JSON** <a name="kw-json"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+
+### K
+
+- **Keep** <a name="kw-keep"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **key** <a name="kw-key"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **keypairs** <a name="kw-keypairs"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **keys** <a name="kw-keys"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+
+### L
+
+- **large** <a name="kw-large"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **layout** <a name="kw-layout"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **lib** <a name="kw-lib"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **lightweight** <a name="kw-lightweight"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **lint** <a name="kw-lint"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **load** <a name="kw-load"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **loading** <a name="kw-loading"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **local** <a name="kw-local"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **localnet** <a name="kw-localnet"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **lock** <a name="kw-lock"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **logMessages** <a name="kw-logmessages"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **logic** <a name="kw-logic"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **logs** <a name="kw-logs"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **loops** <a name="kw-loops"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+
+### M
+
+- **Maintain** <a name="kw-maintain"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Manual** <a name="kw-manual"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Minimize** <a name="kw-minimize"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Mocha** <a name="kw-mocha"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Mut** <a name="kw-mut"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **MyProgram** <a name="kw-myprogram"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **macros** <a name="kw-macros"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **main** <a name="kw-main"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **mainnet** <a name="kw-mainnet"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **manual** <a name="kw-manual"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **math** <a name="kw-math"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **memory** <a name="kw-memory"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **metal** <a name="kw-metal"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **mid** <a name="kw-mid"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **module** <a name="kw-module"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **modules** <a name="kw-modules"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **msg** <a name="kw-msg"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **mut** <a name="kw-mut"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+
+### N
+
+- **Network** <a name="kw-network"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Never** <a name="kw-never"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **never** <a name="kw-never"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **node** <a name="kw-node"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **not** <a name="kw-not"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+
+### O
+
+- **Organize** <a name="kw-organize"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **off** <a name="kw-off"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **oracles** <a name="kw-oracles"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **out** <a name="kw-out"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+
+### P
+
+- **PDA** <a name="kw-pda"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **PDAs** <a name="kw-pdas"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Patterns** <a name="kw-patterns"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Performance** <a name="kw-performance"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Place** <a name="kw-place"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Practices** <a name="kw-practices"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Prefer** <a name="kw-prefer"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Prevent** <a name="kw-prevent"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Profile** <a name="kw-profile"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Program** <a name="kw-program"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **ProgramError** <a name="kw-programerror"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **packed** <a name="kw-packed"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **panic** <a name="kw-panic"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **point** <a name="kw-point"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **practices** <a name="kw-practices"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **prefer** <a name="kw-prefer"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **process** <a name="kw-process"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **production** <a name="kw-production"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **program** <a name="kw-program"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **programs** <a name="kw-programs"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **projects** <a name="kw-projects"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **propagate** <a name="kw-propagate"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **provider** <a name="kw-provider"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **publicKey** <a name="kw-publickey"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+
+### R
+
+- **README** <a name="kw-readme"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Realloc** <a name="kw-realloc"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Run** <a name="kw-run"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Rust** <a name="kw-rust"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **randomness** <a name="kw-randomness"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **reallocating** <a name="kw-reallocating"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **reallocations** <a name="kw-reallocations"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **recursion** <a name="kw-recursion"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **reduce** <a name="kw-reduce"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **registry** <a name="kw-registry"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **rely** <a name="kw-rely"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **rent** <a name="kw-rent"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **replay** <a name="kw-replay"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **repr** <a name="kw-repr"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **requestAirdrop** <a name="kw-requestairdrop"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **reset** <a name="kw-reset"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **reusable** <a name="kw-reusable"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **root** <a name="kw-root"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **run** <a name="kw-run"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+
+### S
+
+- **SDK** <a name="kw-sdk"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **SOL** <a name="kw-sol"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Security** <a name="kw-security"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Separate** <a name="kw-separate"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Serde** <a name="kw-serde"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Serialization** <a name="kw-serialization"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Solana** <a name="kw-solana"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Spin** <a name="kw-spin"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Structure** <a name="kw-structure"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **scaffold** <a name="kw-scaffold"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **seed** <a name="kw-seed"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **seeds** <a name="kw-seeds"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **sender** <a name="kw-sender"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **separate** <a name="kw-separate"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **serializer** <a name="kw-serializer"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **setup** <a name="kw-setup"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **share** <a name="kw-share"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **signer** <a name="kw-signer"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **simulate** <a name="kw-simulate"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **size** <a name="kw-size"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **smart** <a name="kw-smart"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **solana** <a name="kw-solana"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **solana_program** <a name="kw-solana-program"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **src** <a name="kw-src"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **standards** <a name="kw-standards"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **state** <a name="kw-state"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **steps** <a name="kw-steps"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **strict** <a name="kw-strict"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **strictly** <a name="kw-strictly"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **structs** <a name="kw-structs"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **structures** <a name="kw-structures"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **support** <a name="kw-support"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **sync** <a name="kw-sync"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+
+### T
+
+- **Testing** <a name="kw-testing"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **TypeScript** <a name="kw-typescript"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **target** <a name="kw-target"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **target_program** <a name="kw-target-program"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **targets** <a name="kw-targets"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **test** <a name="kw-test"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **tests** <a name="kw-tests"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **tight** <a name="kw-tight"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **timestamps** <a name="kw-timestamps"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **toml** <a name="kw-toml"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **try_from_slice_unchecked** <a name="kw-try-from-slice-unchecked"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **txs** <a name="kw-txs"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **types** <a name="kw-types"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+
+### U
+
+- **Upload** <a name="kw-upload"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Use** <a name="kw-use"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **u128** <a name="kw-u128"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **u32** <a name="kw-u32"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **u64** <a name="kw-u64"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **unchecked** <a name="kw-unchecked"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **under** <a name="kw-under"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **unique** <a name="kw-unique"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **units** <a name="kw-units"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **unsafe** <a name="kw-unsafe"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **unused** <a name="kw-unused"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **update** <a name="kw-update"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **usage** <a name="kw-usage"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **use** <a name="kw-use"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **utils** <a name="kw-utils"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+
+### V
+
+- **VRFs** <a name="kw-vrfs"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Validate** <a name="kw-validate"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Verify** <a name="kw-verify"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **validate** <a name="kw-validate"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **validated** <a name="kw-validated"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **validation** <a name="kw-validation"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **validator** <a name="kw-validator"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **verification** <a name="kw-verification"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **via** <a name="kw-via"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+
+### W
+
+- **Wallet** <a name="kw-wallet"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **When** <a name="kw-when"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Workflow** <a name="kw-workflow"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **Write** <a name="kw-write"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **wallet** <a name="kw-wallet"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **wallets** <a name="kw-wallets"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **when** <a name="kw-when"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **workspace** <a name="kw-workspace"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+
+### Z
+
+- **Zero** <a name="kw-zero"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **zero** <a name="kw-zero"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)
+- **zero_copy** <a name="kw-zero-copy"></a>
+  - Found in: `rules-new/rust.mdc`
+  - [View in documentation](./rust.mdc_docs.md)

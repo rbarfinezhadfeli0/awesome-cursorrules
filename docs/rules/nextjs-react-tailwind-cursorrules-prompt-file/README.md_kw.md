@@ -1,0 +1,832 @@
+# Keywords: README.md
+
+**File**: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+**Total Keywords**: 253
+
+## Keyword Index
+
+
+### A
+
+- **Analyzer** <a name="kw-analyzer"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Animation** <a name="kw-animation"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **App** <a name="kw-app"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Architecture** <a name="kw-architecture"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Author** <a name="kw-author"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **across** <a name="kw-across"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **adherence** <a name="kw-adherence"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **adopting** <a name="kw-adopting"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **advanced** <a name="kw-advanced"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **affecting** <a name="kw-affecting"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allow** <a name="kw-allow"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allows** <a name="kw-allows"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **also** <a name="kw-also"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analyzes** <a name="kw-analyzes"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **animations** <a name="kw-animations"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **app** <a name="kw-app"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **application** <a name="kw-application"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **applications** <a name="kw-applications"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **apps** <a name="kw-apps"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **architecture** <a name="kw-architecture"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **automates** <a name="kw-automates"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **automatically** <a name="kw-automatically"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **avoiding** <a name="kw-avoiding"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### B
+
+- **Benefits** <a name="kw-benefits"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Build** <a name="kw-build"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **based** <a name="kw-based"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **benefit** <a name="kw-benefit"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **best** <a name="kw-best"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **build** <a name="kw-build"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **building** <a name="kw-building"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### C
+
+- **CSS** <a name="kw-css"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Checker** <a name="kw-checker"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Client** <a name="kw-client"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Code** <a name="kw-code"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Component** <a name="kw-component"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Construct** <a name="kw-construct"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Create** <a name="kw-create"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Customization** <a name="kw-customization"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **can** <a name="kw-can"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **certain** <a name="kw-certain"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **clarity** <a name="kw-clarity"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **client** <a name="kw-client"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **code** <a name="kw-code"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **codebases** <a name="kw-codebases"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **coding** <a name="kw-coding"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **component** <a name="kw-component"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **components** <a name="kw-components"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **concise** <a name="kw-concise"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **conventions** <a name="kw-conventions"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **could** <a name="kw-could"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **create** <a name="kw-create"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **creating** <a name="kw-creating"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **critical** <a name="kw-critical"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cursorrules** <a name="kw-cursorrules"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **customize** <a name="kw-customize"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### D
+
+- **Design** <a name="kw-design"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Develop** <a name="kw-develop"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Developers** <a name="kw-developers"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Dynamic** <a name="kw-dynamic"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **declarative** <a name="kw-declarative"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **descriptive** <a name="kw-descriptive"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **design** <a name="kw-design"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **designed** <a name="kw-designed"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **designs** <a name="kw-designs"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developers** <a name="kw-developers"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **device** <a name="kw-device"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **directory** <a name="kw-directory"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **distribution** <a name="kw-distribution"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dynamic** <a name="kw-dynamic"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### E
+
+- **effective** <a name="kw-effective"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **either** <a name="kw-either"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasized** <a name="kw-emphasized"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasizes** <a name="kw-emphasizes"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **employing** <a name="kw-employing"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **encapsulated** <a name="kw-encapsulated"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enhancing** <a name="kw-enhancing"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensure** <a name="kw-ensure"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensuring** <a name="kw-ensuring"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enums** <a name="kw-enums"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **environment** <a name="kw-environment"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **evaluate** <a name="kw-evaluate"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **examples** <a name="kw-examples"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **experience** <a name="kw-experience"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **export** <a name="kw-export"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **extension** <a name="kw-extension"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### F
+
+- **FRAMER** <a name="kw-framer"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Framer** <a name="kw-framer"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **feature** <a name="kw-feature"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **folder** <a name="kw-folder"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **formats** <a name="kw-formats"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **functional** <a name="kw-functional"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### G
+
+- **Generator** <a name="kw-generator"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **generation** <a name="kw-generation"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **generator** <a name="kw-generator"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guidelines** <a name="kw-guidelines"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guiding** <a name="kw-guiding"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### H
+
+- **Hooks** <a name="kw-hooks"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **highlights** <a name="kw-highlights"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **hooks** <a name="kw-hooks"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### I
+
+- **Image** <a name="kw-image"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Integrator** <a name="kw-integrator"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **identifies** <a name="kw-identifies"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **image** <a name="kw-image"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **images** <a name="kw-images"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **implementation** <a name="kw-implementation"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **implements** <a name="kw-implements"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **importance** <a name="kw-importance"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **imports** <a name="kw-imports"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **industry** <a name="kw-industry"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **input** <a name="kw-input"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integrates** <a name="kw-integrates"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interactions** <a name="kw-interactions"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interfaces** <a name="kw-interfaces"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **into** <a name="kw-into"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### L
+
+- **Lazy** <a name="kw-lazy"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Library** <a name="kw-library"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Loading** <a name="kw-loading"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **layout** <a name="kw-layout"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **lazy** <a name="kw-lazy"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **libraries** <a name="kw-libraries"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **library** <a name="kw-library"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **like** <a name="kw-like"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **limiting** <a name="kw-limiting"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **loading** <a name="kw-loading"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### M
+
+- **Management** <a name="kw-management"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Motion** <a name="kw-motion"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **maintain** <a name="kw-maintain"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **management** <a name="kw-management"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modularity** <a name="kw-modularity"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### N
+
+- **Next** <a name="kw-next"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Next.js React Tailwind .cursorrules prompt file** <a name="kw-next-js-react-tailwind--cursorrules-prompt-file"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Node** <a name="kw-node"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Nuqs** <a name="kw-nuqs"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **naming** <a name="kw-naming"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **new** <a name="kw-new"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **non** <a name="kw-non"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **nuqs** <a name="kw-nuqs"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### O
+
+- **Offer** <a name="kw-offer"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Optimization** <a name="kw-optimization"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview** <a name="kw-overview"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview of .cursorrules prompt** <a name="kw-overview-of--cursorrules-prompt"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **offering** <a name="kw-offering"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimal** <a name="kw-optimal"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimization** <a name="kw-optimization"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimizations** <a name="kw-optimizations"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **options** <a name="kw-options"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **organization** <a name="kw-organization"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **organizational** <a name="kw-organizational"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **organized** <a name="kw-organized"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **outlines** <a name="kw-outlines"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **over** <a name="kw-over"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### P
+
+- **Platform** <a name="kw-platform"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Prakash** <a name="kw-prakash"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Project** <a name="kw-project"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Projects** <a name="kw-projects"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **parameter** <a name="kw-parameter"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **patterns** <a name="kw-patterns"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **performance** <a name="kw-performance"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **platform** <a name="kw-platform"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **plugin** <a name="kw-plugin"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **points** <a name="kw-points"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **possible** <a name="kw-possible"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practices** <a name="kw-practices"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **pre** <a name="kw-pre"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **preferring** <a name="kw-preferring"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **previews** <a name="kw-previews"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **programming** <a name="kw-programming"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **project** <a name="kw-project"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **projects** <a name="kw-projects"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provide** <a name="kw-provide"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Q
+
+- **Quality** <a name="kw-quality"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### R
+
+- **React** <a name="kw-react"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Responsive** <a name="kw-responsive"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Router** <a name="kw-router"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **readability** <a name="kw-readability"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ready** <a name="kw-ready"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **real** <a name="kw-real"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **receive** <a name="kw-receive"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **recommended** <a name="kw-recommended"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **responsive** <a name="kw-responsive"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reviews** <a name="kw-reviews"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### S
+
+- **Scheduler** <a name="kw-scheduler"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Server** <a name="kw-server"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Service** <a name="kw-service"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Shadcn** <a name="kw-shadcn"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Shreyas** <a name="kw-shreyas"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **State** <a name="kw-state"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Structuring** <a name="kw-structuring"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Synopsis** <a name="kw-synopsis"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scalability** <a name="kw-scalability"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scalable** <a name="kw-scalable"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scheduler** <a name="kw-scheduler"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **seamlessly** <a name="kw-seamlessly"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **search** <a name="kw-search"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **see** <a name="kw-see"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **server** <a name="kw-server"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **side** <a name="kw-side"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **sizes** <a name="kw-sizes"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specifications** <a name="kw-specifications"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **src** <a name="kw-src"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **standards** <a name="kw-standards"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **state** <a name="kw-state"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **streamline** <a name="kw-streamline"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **structure** <a name="kw-structure"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **structured** <a name="kw-structured"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **structuring** <a name="kw-structuring"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **styles** <a name="kw-styles"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **stylized** <a name="kw-stylized"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **such** <a name="kw-such"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggested** <a name="kw-suggested"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggesting** <a name="kw-suggesting"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggestions** <a name="kw-suggestions"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggests** <a name="kw-suggests"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### T
+
+- **Tailwind** <a name="kw-tailwind"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Template** <a name="kw-template"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Tool** <a name="kw-tool"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **TypeScript** <a name="kw-typescript"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Typescript** <a name="kw-typescript"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tailored** <a name="kw-tailored"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **technical** <a name="kw-technical"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **techniques** <a name="kw-techniques"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **template** <a name="kw-template"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **that** <a name="kw-that"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **their** <a name="kw-their"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **themes** <a name="kw-themes"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **this** <a name="kw-this"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **time** <a name="kw-time"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tool** <a name="kw-tool"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tools** <a name="kw-tools"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **type** <a name="kw-type"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **types** <a name="kw-types"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### U
+
+- **URL** <a name="kw-url"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Users** <a name="kw-users"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **under** <a name="kw-under"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **use** <a name="kw-use"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **user** <a name="kw-user"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **users** <a name="kw-users"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### V
+
+- **various** <a name="kw-various"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **visualization** <a name="kw-visualization"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **visualize** <a name="kw-visualize"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **vitals** <a name="kw-vitals"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### W
+
+- **WebP** <a name="kw-webp"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What** <a name="kw-what"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What you can build** <a name="kw-what-you-can-build"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **web** <a name="kw-web"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **will** <a name="kw-will"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **within** <a name="kw-within"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **without** <a name="kw-without"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **would** <a name="kw-would"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Y
+
+- **you** <a name="kw-you"></a>
+  - Found in: `rules/nextjs-react-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)

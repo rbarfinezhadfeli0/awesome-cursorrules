@@ -1,0 +1,805 @@
+# Keywords: README.md
+
+**File**: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+**Total Keywords**: 244
+
+## Keyword Index
+
+
+### A
+
+- **Additionally** <a name="kw-additionally"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Address** <a name="kw-address"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Auditing** <a name="kw-auditing"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Author** <a name="kw-author"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **access** <a name="kw-access"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **accurate** <a name="kw-accurate"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **addresses** <a name="kw-addresses"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **advocated** <a name="kw-advocated"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **after** <a name="kw-after"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **aggregates** <a name="kw-aggregates"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **alerting** <a name="kw-alerting"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allows** <a name="kw-allows"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **also** <a name="kw-also"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analysis** <a name="kw-analysis"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analyzes** <a name="kw-analyzes"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **app** <a name="kw-app"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **applications** <a name="kw-applications"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **are** <a name="kw-are"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **assurance** <a name="kw-assurance"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **attacks** <a name="kw-attacks"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **audit** <a name="kw-audit"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **audits** <a name="kw-audits"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **automatically** <a name="kw-automatically"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### B
+
+- **Benefits** <a name="kw-benefits"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Blockchain** <a name="kw-blockchain"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **based** <a name="kw-based"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **before** <a name="kw-before"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **best** <a name="kw-best"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **blockchain** <a name="kw-blockchain"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **brolag** <a name="kw-brolag"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **browser** <a name="kw-browser"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **build** <a name="kw-build"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### C
+
+- **Chainlink** <a name="kw-chainlink"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Checker** <a name="kw-checker"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Checks** <a name="kw-checks"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Comprehensive** <a name="kw-comprehensive"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Contract** <a name="kw-contract"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Conversion** <a name="kw-conversion"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Custom** <a name="kw-custom"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **can** <a name="kw-can"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **changes** <a name="kw-changes"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **checks** <a name="kw-checks"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **clear** <a name="kw-clear"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **code** <a name="kw-code"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **coding** <a name="kw-coding"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **comparisons** <a name="kw-comparisons"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **complete** <a name="kw-complete"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **comprehensive** <a name="kw-comprehensive"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **concerns** <a name="kw-concerns"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **concise** <a name="kw-concise"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **configuring** <a name="kw-configuring"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **contract** <a name="kw-contract"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **contracts** <a name="kw-contracts"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **controls** <a name="kw-controls"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **converts** <a name="kw-converts"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **create** <a name="kw-create"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **creation** <a name="kw-creation"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **current** <a name="kw-current"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cursorrules** <a name="kw-cursorrules"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **custom** <a name="kw-custom"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### D
+
+- **Dashboard** <a name="kw-dashboard"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Documentation** <a name="kw-documentation"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dashboard** <a name="kw-dashboard"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **deployed** <a name="kw-deployed"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developers** <a name="kw-developers"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developing** <a name="kw-developing"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **development** <a name="kw-development"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **documentation** <a name="kw-documentation"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **documented** <a name="kw-documented"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### E
+
+- **ERC20Permit** <a name="kw-erc20permit"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Effects** <a name="kw-effects"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Error** <a name="kw-error"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Ethereum** <a name="kw-ethereum"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Event** <a name="kw-event"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **easily** <a name="kw-easily"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **efficiency** <a name="kw-efficiency"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **efficient** <a name="kw-efficient"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **embracing** <a name="kw-embracing"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emitted** <a name="kw-emitted"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasizes** <a name="kw-emphasizes"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **encourages** <a name="kw-encourages"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enhance** <a name="kw-enhance"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **error** <a name="kw-error"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **errors** <a name="kw-errors"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **establishes** <a name="kw-establishes"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **events** <a name="kw-events"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **example** <a name="kw-example"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **examples** <a name="kw-examples"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **explicit** <a name="kw-explicit"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### F
+
+- **Framework** <a name="kw-framework"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Function** <a name="kw-function"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focused** <a name="kw-focused"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focusing** <a name="kw-focusing"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **following** <a name="kw-following"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **friendly** <a name="kw-friendly"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **function** <a name="kw-function"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### G
+
+- **Gas** <a name="kw-gas"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Gasless** <a name="kw-gasless"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **gas** <a name="kw-gas"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **gasless** <a name="kw-gasless"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guided** <a name="kw-guided"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guidelines** <a name="kw-guidelines"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guides** <a name="kw-guides"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### H
+
+- **Hardhat** <a name="kw-hardhat"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **handling** <a name="kw-handling"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **helps** <a name="kw-helps"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **highlights** <a name="kw-highlights"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### I
+
+- **Integration** <a name="kw-integration"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Interaction** <a name="kw-interaction"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Interactions** <a name="kw-interactions"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **identify** <a name="kw-identify"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **implement** <a name="kw-implement"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **implementations** <a name="kw-implementations"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **implementing** <a name="kw-implementing"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **importance** <a name="kw-importance"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **important** <a name="kw-important"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **improved** <a name="kw-improved"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **include** <a name="kw-include"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **including** <a name="kw-including"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **incorporating** <a name="kw-incorporating"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **innovations** <a name="kw-innovations"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integrating** <a name="kw-integrating"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integration** <a name="kw-integration"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interactions** <a name="kw-interactions"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interface** <a name="kw-interface"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **into** <a name="kw-into"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **issues** <a name="kw-issues"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### L
+
+- **Logger** <a name="kw-logger"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **leverage** <a name="kw-leverage"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **library** <a name="kw-library"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **like** <a name="kw-like"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### M
+
+- **Management** <a name="kw-management"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Multisig** <a name="kw-multisig"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Mythril** <a name="kw-mythril"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **maintainability** <a name="kw-maintainability"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **maintaining** <a name="kw-maintaining"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **management** <a name="kw-management"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **managing** <a name="kw-managing"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modifiers** <a name="kw-modifiers"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **monitors** <a name="kw-monitors"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **multisig** <a name="kw-multisig"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### N
+
+- **new** <a name="kw-new"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### O
+
+- **OpenZeppelin** <a name="kw-openzeppelin"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Optimization** <a name="kw-optimization"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview** <a name="kw-overview"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview of .cursorrules prompt** <a name="kw-overview-of--cursorrules-prompt"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimization** <a name="kw-optimization"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimizing** <a name="kw-optimizing"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **other** <a name="kw-other"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **outcomes** <a name="kw-outcomes"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **outlines** <a name="kw-outlines"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### P
+
+- **Platform** <a name="kw-platform"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **pattern** <a name="kw-pattern"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **patterns** <a name="kw-patterns"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **performance** <a name="kw-performance"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **platform** <a name="kw-platform"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **plugin** <a name="kw-plugin"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **potential** <a name="kw-potential"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practices** <a name="kw-practices"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **projects** <a name="kw-projects"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provably** <a name="kw-provably"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provides** <a name="kw-provides"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **providing** <a name="kw-providing"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **proxy** <a name="kw-proxy"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Q
+
+- **quality** <a name="kw-quality"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### R
+
+- **Random** <a name="kw-random"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Reentrancy** <a name="kw-reentrancy"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **random** <a name="kw-random"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **readability** <a name="kw-readability"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **real** <a name="kw-real"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **recent** <a name="kw-recent"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reentrancy** <a name="kw-reentrancy"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **regular** <a name="kw-regular"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **revert** <a name="kw-revert"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### S
+
+- **Safety** <a name="kw-safety"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Service** <a name="kw-service"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Slither** <a name="kw-slither"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Smart** <a name="kw-smart"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Solidity** <a name="kw-solidity"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Solidity Hardhat .cursorrules prompt file** <a name="kw-solidity-hardhat--cursorrules-prompt-file"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Synopsis** <a name="kw-synopsis"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **safety** <a name="kw-safety"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **sample** <a name="kw-sample"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **secure** <a name="kw-secure"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **securing** <a name="kw-securing"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **security** <a name="kw-security"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **service** <a name="kw-service"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **set** <a name="kw-set"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **simplifies** <a name="kw-simplifies"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **slashing** <a name="kw-slashing"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **smart** <a name="kw-smart"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **snippets** <a name="kw-snippets"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specific** <a name="kw-specific"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **standard** <a name="kw-standard"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **state** <a name="kw-state"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **static** <a name="kw-static"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **strategies** <a name="kw-strategies"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **strings** <a name="kw-strings"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **such** <a name="kw-such"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggestions** <a name="kw-suggestions"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### T
+
+- **These** <a name="kw-these"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Timelock** <a name="kw-timelock"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Token** <a name="kw-token"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Tool** <a name="kw-tool"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Tracker** <a name="kw-tracker"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **technologies** <a name="kw-technologies"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **testing** <a name="kw-testing"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **that** <a name="kw-that"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **their** <a name="kw-their"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **this** <a name="kw-this"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **through** <a name="kw-through"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **time** <a name="kw-time"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **timelocks** <a name="kw-timelocks"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **token** <a name="kw-token"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tool** <a name="kw-tool"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tools** <a name="kw-tools"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tracking** <a name="kw-tracking"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **transactions** <a name="kw-transactions"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### U
+
+- **Upgradeable** <a name="kw-upgradeable"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **upgradeable** <a name="kw-upgradeable"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **usage** <a name="kw-usage"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **user** <a name="kw-user"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **users** <a name="kw-users"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **utility** <a name="kw-utility"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **utilizing** <a name="kw-utilizing"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### V
+
+- **VRF** <a name="kw-vrf"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Verifiable** <a name="kw-verifiable"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Vulnerability** <a name="kw-vulnerability"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **variety** <a name="kw-variety"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **via** <a name="kw-via"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **visibility** <a name="kw-visibility"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **visualizes** <a name="kw-visualizes"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **vulnerabilities** <a name="kw-vulnerabilities"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### W
+
+- **What** <a name="kw-what"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What you can build** <a name="kw-what-you-can-build"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Wizard** <a name="kw-wizard"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **warning** <a name="kw-warning"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **web** <a name="kw-web"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **well** <a name="kw-well"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **workflow** <a name="kw-workflow"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Y
+
+- **you** <a name="kw-you"></a>
+  - Found in: `rules/solidity-hardhat-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)

@@ -1,0 +1,751 @@
+# Keywords: README.md
+
+**File**: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+**Total Keywords**: 226
+
+## Keyword Index
+
+
+### A
+
+- **Asset** <a name="kw-asset"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Author** <a name="kw-author"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **accountability** <a name="kw-accountability"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **accurate** <a name="kw-accurate"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **activities** <a name="kw-activities"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allow** <a name="kw-allow"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analyze** <a name="kw-analyze"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **application** <a name="kw-application"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **applications** <a name="kw-applications"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **appointments** <a name="kw-appointments"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **are** <a name="kw-are"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **art** <a name="kw-art"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **assets** <a name="kw-assets"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **assistant** <a name="kw-assistant"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### B
+
+- **Based** <a name="kw-based"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Benefits** <a name="kw-benefits"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Blockchain** <a name="kw-blockchain"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Build** <a name="kw-build"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **backers** <a name="kw-backers"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **banking** <a name="kw-banking"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **based** <a name="kw-based"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **behaviors** <a name="kw-behaviors"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **blockchain** <a name="kw-blockchain"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **build** <a name="kw-build"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **built** <a name="kw-built"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **businesses** <a name="kw-businesses"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### C
+
+- **CRM** <a name="kw-crm"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Chain** <a name="kw-chain"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Chromia** <a name="kw-chromia"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Code** <a name="kw-code"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Construct** <a name="kw-construct"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Contract** <a name="kw-contract"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Create** <a name="kw-create"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Crowdfunding** <a name="kw-crowdfunding"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **can** <a name="kw-can"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **certifications** <a name="kw-certifications"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **chain** <a name="kw-chain"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **code** <a name="kw-code"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **collectible** <a name="kw-collectible"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **commerce** <a name="kw-commerce"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **concepts** <a name="kw-concepts"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **contract** <a name="kw-contract"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **contracts** <a name="kw-contracts"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **contributions** <a name="kw-contributions"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **control** <a name="kw-control"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **core** <a name="kw-core"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **correctness** <a name="kw-correctness"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **courses** <a name="kw-courses"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **covers** <a name="kw-covers"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **create** <a name="kw-create"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **created** <a name="kw-created"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **creating** <a name="kw-creating"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **crowdfunding** <a name="kw-crowdfunding"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cursorrules** <a name="kw-cursorrules"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **customer** <a name="kw-customer"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### D
+
+- **Dapp** <a name="kw-dapp"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Decentralized** <a name="kw-decentralized"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Design** <a name="kw-design"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Detection** <a name="kw-detection"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Develop** <a name="kw-develop"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Digital** <a name="kw-digital"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dapps** <a name="kw-dapps"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **data** <a name="kw-data"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **database** <a name="kw-database"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **decentralized** <a name="kw-decentralized"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **decision** <a name="kw-decision"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **defines** <a name="kw-defines"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **deploy** <a name="kw-deploy"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **description** <a name="kw-description"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **detailed** <a name="kw-detailed"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **detecting** <a name="kw-detecting"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developers** <a name="kw-developers"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developing** <a name="kw-developing"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **different** <a name="kw-different"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **digital** <a name="kw-digital"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **discover** <a name="kw-discover"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### E
+
+- **Educational** <a name="kw-educational"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **educational** <a name="kw-educational"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **efficient** <a name="kw-efficient"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **elections** <a name="kw-elections"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enables** <a name="kw-enables"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensures** <a name="kw-ensures"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensuring** <a name="kw-ensuring"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **entities** <a name="kw-entities"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **estate** <a name="kw-estate"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### F
+
+- **Fraud** <a name="kw-fraud"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **features** <a name="kw-features"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **financial** <a name="kw-financial"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **flag** <a name="kw-flag"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **flow** <a name="kw-flow"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focuses** <a name="kw-focuses"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **follows** <a name="kw-follows"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **fraud** <a name="kw-fraud"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **functions** <a name="kw-functions"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### G
+
+- **generated** <a name="kw-generated"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **goods** <a name="kw-goods"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **grades** <a name="kw-grades"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guidelines** <a name="kw-guidelines"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### H
+
+- **Healthcare** <a name="kw-healthcare"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **healthcare** <a name="kw-healthcare"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **history** <a name="kw-history"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### I
+
+- **Identity** <a name="kw-identity"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Implement** <a name="kw-implement"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **identities** <a name="kw-identities"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **identity** <a name="kw-identity"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **immutability** <a name="kw-immutability"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **immutable** <a name="kw-immutable"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **importing** <a name="kw-importing"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **improve** <a name="kw-improve"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **include** <a name="kw-include"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **includes** <a name="kw-includes"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **information** <a name="kw-information"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interact** <a name="kw-interact"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interactions** <a name="kw-interactions"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### L
+
+- **language** <a name="kw-language"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **leverage** <a name="kw-leverage"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **libraries** <a name="kw-libraries"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **like** <a name="kw-like"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **list** <a name="kw-list"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **logistics** <a name="kw-logistics"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### M
+
+- **Management** <a name="kw-management"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Marketplace** <a name="kw-marketplace"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Modules** <a name="kw-modules"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **maintaining** <a name="kw-maintaining"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **making** <a name="kw-making"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **manage** <a name="kw-manage"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **managed** <a name="kw-managed"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **management** <a name="kw-management"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **managing** <a name="kw-managing"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **markets** <a name="kw-markets"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modules** <a name="kw-modules"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### N
+
+- **namespaces** <a name="kw-namespaces"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### O
+
+- **Optimize** <a name="kw-optimize"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Optimize Rell Blockchain Code .cursorrules prompt file** <a name="kw-optimize-rell-blockchain-code--cursorrules-prompt-file"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview** <a name="kw-overview"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview of .cursorrules prompt** <a name="kw-overview-of--cursorrules-prompt"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **operations** <a name="kw-operations"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **organizations** <a name="kw-organizations"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **other** <a name="kw-other"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **outlines** <a name="kw-outlines"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### P
+
+- **Plane** <a name="kw-plane"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Platform** <a name="kw-platform"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Projects** <a name="kw-projects"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **patient** <a name="kw-patient"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **patterns** <a name="kw-patterns"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **platform** <a name="kw-platform"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **precisely** <a name="kw-precisely"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prescriptions** <a name="kw-prescriptions"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **preventing** <a name="kw-preventing"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **process** <a name="kw-process"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **products** <a name="kw-products"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **programming** <a name="kw-programming"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **projects** <a name="kw-projects"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provide** <a name="kw-provide"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Q
+
+- **queries** <a name="kw-queries"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### R
+
+- **Records** <a name="kw-records"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Rell** <a name="kw-rell"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **readability** <a name="kw-readability"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **readable** <a name="kw-readable"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **real** <a name="kw-real"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **record** <a name="kw-record"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **relationship** <a name="kw-relationship"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **requirements** <a name="kw-requirements"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **review** <a name="kw-review"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### S
+
+- **Smart** <a name="kw-smart"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Supply** <a name="kw-supply"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Synopsis** <a name="kw-synopsis"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **System** <a name="kw-system"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **sales** <a name="kw-sales"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **secure** <a name="kw-secure"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **securely** <a name="kw-securely"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **security** <a name="kw-security"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **service** <a name="kw-service"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **shipments** <a name="kw-shipments"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **smart** <a name="kw-smart"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **solutions** <a name="kw-solutions"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specializing** <a name="kw-specializing"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **stages** <a name="kw-stages"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **store** <a name="kw-store"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **stored** <a name="kw-stored"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **storing** <a name="kw-storing"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **structures** <a name="kw-structures"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **students** <a name="kw-students"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **such** <a name="kw-such"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suitable** <a name="kw-suitable"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **supply** <a name="kw-supply"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suspicious** <a name="kw-suspicious"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **system** <a name="kw-system"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### T
+
+- **This** <a name="kw-this"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Tokenized** <a name="kw-tokenized"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tailored** <a name="kw-tailored"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **that** <a name="kw-that"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **this** <a name="kw-this"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **through** <a name="kw-through"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tokenized** <a name="kw-tokenized"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **track** <a name="kw-track"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tracked** <a name="kw-tracked"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **transaction** <a name="kw-transaction"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **transactions** <a name="kw-transactions"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **transparency** <a name="kw-transparency"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **treatments** <a name="kw-treatments"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **types** <a name="kw-types"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### U
+
+- **Use** <a name="kw-use"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Using** <a name="kw-using"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **use** <a name="kw-use"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **used** <a name="kw-used"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **user** <a name="kw-user"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **users** <a name="kw-users"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### V
+
+- **Verification** <a name="kw-verification"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Viktor** <a name="kw-viktor"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Voting** <a name="kw-voting"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **various** <a name="kw-various"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **verification** <a name="kw-verification"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **verifying** <a name="kw-verifying"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **votes** <a name="kw-votes"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **voting** <a name="kw-voting"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### W
+
+- **What** <a name="kw-what"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What you can build** <a name="kw-what-you-can-build"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **well** <a name="kw-well"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **where** <a name="kw-where"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **which** <a name="kw-which"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **would** <a name="kw-would"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Y
+
+- **you** <a name="kw-you"></a>
+  - Found in: `rules/optimize-rell-blockchain-code-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)

@@ -1,0 +1,844 @@
+# Keywords: README.md
+
+**File**: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+**Total Keywords**: 256
+
+## Keyword Index
+
+
+### A
+
+- **API** <a name="kw-api"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **App** <a name="kw-app"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Author** <a name="kw-author"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **adherence** <a name="kw-adherence"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **aesthetically** <a name="kw-aesthetically"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **aim** <a name="kw-aim"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allows** <a name="kw-allows"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analyze** <a name="kw-analyze"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **application** <a name="kw-application"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **applications** <a name="kw-applications"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **are** <a name="kw-are"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **associated** <a name="kw-associated"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **automated** <a name="kw-automated"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### B
+
+- **Benefits** <a name="kw-benefits"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Builder** <a name="kw-builder"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **based** <a name="kw-based"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **benefit** <a name="kw-benefit"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **best** <a name="kw-best"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **boilerplate** <a name="kw-boilerplate"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **boundaries** <a name="kw-boundaries"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **build** <a name="kw-build"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **builder** <a name="kw-builder"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **building** <a name="kw-building"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **built** <a name="kw-built"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### C
+
+- **CLS** <a name="kw-cls"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Chat** <a name="kw-chat"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Code** <a name="kw-code"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Component** <a name="kw-component"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **caching** <a name="kw-caching"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **can** <a name="kw-can"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **capabilities** <a name="kw-capabilities"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **chat** <a name="kw-chat"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **client** <a name="kw-client"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **code** <a name="kw-code"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **components** <a name="kw-components"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **concise** <a name="kw-concise"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **conventions** <a name="kw-conventions"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **conversations** <a name="kw-conversations"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **courses** <a name="kw-courses"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **create** <a name="kw-create"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **creating** <a name="kw-creating"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **curated** <a name="kw-curated"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cursorrules** <a name="kw-cursorrules"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **customization** <a name="kw-customization"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cycles** <a name="kw-cycles"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### D
+
+- **Dashboard** <a name="kw-dashboard"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Data** <a name="kw-data"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Designer** <a name="kw-designer"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Developers** <a name="kw-developers"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Dynamic** <a name="kw-dynamic"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **data** <a name="kw-data"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **database** <a name="kw-database"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **declarative** <a name="kw-declarative"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **design** <a name="kw-design"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **designs** <a name="kw-designs"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **details** <a name="kw-details"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developers** <a name="kw-developers"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developing** <a name="kw-developing"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **development** <a name="kw-development"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **directives** <a name="kw-directives"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **docs** <a name="kw-docs"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **doing** <a name="kw-doing"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **drag** <a name="kw-drag"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **drop** <a name="kw-drop"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dynamic** <a name="kw-dynamic"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### E
+
+- **Enhancer** <a name="kw-enhancer"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Error** <a name="kw-error"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **easy** <a name="kw-easy"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **educational** <a name="kw-educational"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **efficient** <a name="kw-efficient"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **embed** <a name="kw-embed"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasizes** <a name="kw-emphasizes"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enabling** <a name="kw-enabling"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enhance** <a name="kw-enhance"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensuring** <a name="kw-ensuring"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **environments** <a name="kw-environments"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **error** <a name="kw-error"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **examples** <a name="kw-examples"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **existing** <a name="kw-existing"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### F
+
+- **FID** <a name="kw-fid"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Functional** <a name="kw-functional"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **facilitate** <a name="kw-facilitate"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **facilitating** <a name="kw-facilitating"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **feasible** <a name="kw-feasible"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **features** <a name="kw-features"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **fetching** <a name="kw-fetching"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focus** <a name="kw-focus"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focused** <a name="kw-focused"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **functional** <a name="kw-functional"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### G
+
+- **Generator** <a name="kw-generator"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **GitHub** <a name="kw-github"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **generate** <a name="kw-generate"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **generates** <a name="kw-generates"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guidelines** <a name="kw-guidelines"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### H
+
+- **handling** <a name="kw-handling"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **help** <a name="kw-help"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **high** <a name="kw-high"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### I
+
+- **Interface** <a name="kw-interface"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Its** <a name="kw-its"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **implement** <a name="kw-implement"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **improvement** <a name="kw-improvement"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **improvements** <a name="kw-improvements"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **includes** <a name="kw-includes"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **insights** <a name="kw-insights"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integrates** <a name="kw-integrates"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integration** <a name="kw-integration"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interactive** <a name="kw-interactive"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interface** <a name="kw-interface"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interfaces** <a name="kw-interfaces"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **intuitive** <a name="kw-intuitive"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### K
+
+- **kr3t3n** <a name="kw-kr3t3n"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### L
+
+- **LCP** <a name="kw-lcp"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Learning** <a name="kw-learning"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Library** <a name="kw-library"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Loading** <a name="kw-loading"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **learn** <a name="kw-learn"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **leverages** <a name="kw-leverages"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **libraries** <a name="kw-libraries"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **library** <a name="kw-library"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **loading** <a name="kw-loading"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### M
+
+- **Management** <a name="kw-management"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Model** <a name="kw-model"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Monitoring** <a name="kw-monitoring"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **maintain** <a name="kw-maintain"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **maintainability** <a name="kw-maintainability"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **metadata** <a name="kw-metadata"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **metrics** <a name="kw-metrics"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **models** <a name="kw-models"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modern** <a name="kw-modern"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modular** <a name="kw-modular"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **module** <a name="kw-module"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### N
+
+- **Next** <a name="kw-next"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **naming** <a name="kw-naming"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### O
+
+- **Optimizer** <a name="kw-optimizer"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview** <a name="kw-overview"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview of .cursorrules prompt** <a name="kw-overview-of--cursorrules-prompt"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **offers** <a name="kw-offers"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **online** <a name="kw-online"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **operations** <a name="kw-operations"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimal** <a name="kw-optimal"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimization** <a name="kw-optimization"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimize** <a name="kw-optimize"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimized** <a name="kw-optimized"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **outlines** <a name="kw-outlines"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **outputs** <a name="kw-outputs"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### P
+
+- **Performance** <a name="kw-performance"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Platform** <a name="kw-platform"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Powered** <a name="kw-powered"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Programming** <a name="kw-programming"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **patterns** <a name="kw-patterns"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **performance** <a name="kw-performance"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **platform** <a name="kw-platform"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **pleasing** <a name="kw-pleasing"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **powered** <a name="kw-powered"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practices** <a name="kw-practices"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **pre** <a name="kw-pre"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **principles** <a name="kw-principles"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **programmable** <a name="kw-programmable"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **programming** <a name="kw-programming"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **project** <a name="kw-project"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **projects** <a name="kw-projects"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provide** <a name="kw-provide"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provides** <a name="kw-provides"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **providing** <a name="kw-providing"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **pull** <a name="kw-pull"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Q
+
+- **quicker** <a name="kw-quicker"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### R
+
+- **Radix** <a name="kw-radix"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **React** <a name="kw-react"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Responsive** <a name="kw-responsive"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Review** <a name="kw-review"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Route** <a name="kw-route"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Router** <a name="kw-router"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **rankings** <a name="kw-rankings"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **rapid** <a name="kw-rapid"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **readability** <a name="kw-readability"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ready** <a name="kw-ready"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **real** <a name="kw-real"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **recommend** <a name="kw-recommend"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **rendering** <a name="kw-rendering"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **requests** <a name="kw-requests"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **responsive** <a name="kw-responsive"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **revalidation** <a name="kw-revalidation"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reviews** <a name="kw-reviews"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **routes** <a name="kw-routes"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **routing** <a name="kw-routing"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### S
+
+- **SDK** <a name="kw-sdk"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **SEO** <a name="kw-seo"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **SaaS** <a name="kw-saas"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Server** <a name="kw-server"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Shadcn** <a name="kw-shadcn"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **State** <a name="kw-state"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Supabase** <a name="kw-supabase"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Synopsis** <a name="kw-synopsis"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scalable** <a name="kw-scalable"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scans** <a name="kw-scans"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **schemas** <a name="kw-schemas"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **seamless** <a name="kw-seamless"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **search** <a name="kw-search"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **server** <a name="kw-server"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **service** <a name="kw-service"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **side** <a name="kw-side"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **site** <a name="kw-site"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **snippets** <a name="kw-snippets"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specific** <a name="kw-specific"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specifically** <a name="kw-specifically"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **states** <a name="kw-states"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **strategies** <a name="kw-strategies"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **strong** <a name="kw-strong"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **structure** <a name="kw-structure"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **structured** <a name="kw-structured"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **styling** <a name="kw-styling"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **such** <a name="kw-such"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggest** <a name="kw-suggest"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggestions** <a name="kw-suggestions"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggests** <a name="kw-suggests"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **supports** <a name="kw-supports"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **syntax** <a name="kw-syntax"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **system** <a name="kw-system"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### T
+
+- **Tailwind** <a name="kw-tailwind"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **There** <a name="kw-there"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **This** <a name="kw-this"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Tool** <a name="kw-tool"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **TypeScript** <a name="kw-typescript"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **TypeScript Next.js Supabase .cursorrules prompt file** <a name="kw-typescript-next-js-supabase--cursorrules-prompt-file"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tailored** <a name="kw-tailored"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **teaching** <a name="kw-teaching"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **techniques** <a name="kw-techniques"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **templates** <a name="kw-templates"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **that** <a name="kw-that"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **them** <a name="kw-them"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **time** <a name="kw-time"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tool** <a name="kw-tool"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **track** <a name="kw-track"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **transition** <a name="kw-transition"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### U
+
+- **UIs** <a name="kw-uis"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Using** <a name="kw-using"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **usage** <a name="kw-usage"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **use** <a name="kw-use"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **users** <a name="kw-users"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **uses** <a name="kw-uses"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **utilizing** <a name="kw-utilizing"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### V
+
+- **Vercel** <a name="kw-vercel"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **visibility** <a name="kw-visibility"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### W
+
+- **What** <a name="kw-what"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What you can build** <a name="kw-what-you-can-build"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **web** <a name="kw-web"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **websites** <a name="kw-websites"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **where** <a name="kw-where"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **will** <a name="kw-will"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **within** <a name="kw-within"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **would** <a name="kw-would"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **writing** <a name="kw-writing"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Y
+
+- **you** <a name="kw-you"></a>
+  - Found in: `rules/typescript-nextjs-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)

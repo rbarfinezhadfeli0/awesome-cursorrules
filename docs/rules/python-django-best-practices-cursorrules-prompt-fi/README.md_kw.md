@@ -1,0 +1,817 @@
+# Keywords: README.md
+
+**File**: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+**Total Keywords**: 246
+
+## Keyword Index
+
+
+### A
+
+- **API** <a name="kw-api"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **APIs** <a name="kw-apis"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Author** <a name="kw-author"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **accessed** <a name="kw-accessed"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **accounts** <a name="kw-accounts"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **activity** <a name="kw-activity"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **adheres** <a name="kw-adheres"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **admin** <a name="kw-admin"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **advanced** <a name="kw-advanced"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allows** <a name="kw-allows"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **app** <a name="kw-app"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **application** <a name="kw-application"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **applications** <a name="kw-applications"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **asynchronous** <a name="kw-asynchronous"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **attendee** <a name="kw-attendee"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **authentication** <a name="kw-authentication"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### B
+
+- **Benefits** <a name="kw-benefits"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Best** <a name="kw-best"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Blogging** <a name="kw-blogging"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Booking** <a name="kw-booking"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Build** <a name="kw-build"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **background** <a name="kw-background"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **based** <a name="kw-based"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **best** <a name="kw-best"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **blogging** <a name="kw-blogging"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **booking** <a name="kw-booking"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **build** <a name="kw-build"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **building** <a name="kw-building"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **built** <a name="kw-built"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **business** <a name="kw-business"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **buy** <a name="kw-buy"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### C
+
+- **Celery** <a name="kw-celery"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Configuration** <a name="kw-configuration"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Convention** <a name="kw-convention"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Create** <a name="kw-create"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **caching** <a name="kw-caching"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **can** <a name="kw-can"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **catalogs** <a name="kw-catalogs"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **categories** <a name="kw-categories"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **clear** <a name="kw-clear"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **code** <a name="kw-code"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **coding** <a name="kw-coding"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **collection** <a name="kw-collection"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **comments** <a name="kw-comments"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **commerce** <a name="kw-commerce"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **course** <a name="kw-course"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cover** <a name="kw-cover"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **create** <a name="kw-create"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **creating** <a name="kw-creating"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cursorrules** <a name="kw-cursorrules"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### D
+
+- **Design** <a name="kw-design"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Develop** <a name="kw-develop"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Developers** <a name="kw-developers"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Django** <a name="kw-django"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **data** <a name="kw-data"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **database** <a name="kw-database"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **databases** <a name="kw-databases"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **definitions** <a name="kw-definitions"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dependencies** <a name="kw-dependencies"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developing** <a name="kw-developing"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **development** <a name="kw-development"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **documentation** <a name="kw-documentation"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### E
+
+- **Estate** <a name="kw-estate"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Event** <a name="kw-event"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **email** <a name="kw-email"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasizes** <a name="kw-emphasizes"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **employer** <a name="kw-employer"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enabling** <a name="kw-enabling"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enforces** <a name="kw-enforces"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensure** <a name="kw-ensure"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **error** <a name="kw-error"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **estate** <a name="kw-estate"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **event** <a name="kw-event"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **events** <a name="kw-events"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **examples** <a name="kw-examples"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **external** <a name="kw-external"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### F
+
+- **Forum** <a name="kw-forum"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Framework** <a name="kw-framework"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **feature** <a name="kw-feature"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **features** <a name="kw-features"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **featuring** <a name="kw-featuring"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **feed** <a name="kw-feed"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **filters** <a name="kw-filters"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **follow** <a name="kw-follow"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **forms** <a name="kw-forms"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **forum** <a name="kw-forum"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **framework** <a name="kw-framework"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **frequent** <a name="kw-frequent"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **frequently** <a name="kw-frequently"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **functionalities** <a name="kw-functionalities"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **further** <a name="kw-further"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### G
+
+- **gateways** <a name="kw-gateways"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guide** <a name="kw-guide"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guidelines** <a name="kw-guidelines"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### H
+
+- **Hotel** <a name="kw-hotel"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **handling** <a name="kw-handling"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **highly** <a name="kw-highly"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **hotel** <a name="kw-hotel"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### I
+
+- **Implement** <a name="kw-implement"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Integrate** <a name="kw-integrate"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **implementing** <a name="kw-implementing"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **include** <a name="kw-include"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **including** <a name="kw-including"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **incorporating** <a name="kw-incorporating"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **instructs** <a name="kw-instructs"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integrating** <a name="kw-integrating"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integration** <a name="kw-integration"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interactions** <a name="kw-interactions"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **items** <a name="kw-items"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### J
+
+- **Job** <a name="kw-job"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **job** <a name="kw-job"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### K
+
+- **key** <a name="kw-key"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### L
+
+- **LMS** <a name="kw-lms"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Learning** <a name="kw-learning"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Listing** <a name="kw-listing"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **large** <a name="kw-large"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **leverage** <a name="kw-leverage"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **leveraging** <a name="kw-leveraging"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **like** <a name="kw-like"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **listings** <a name="kw-listings"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **lists** <a name="kw-lists"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **logic** <a name="kw-logic"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### M
+
+- **Management** <a name="kw-management"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Marketplace** <a name="kw-marketplace"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **maintainability** <a name="kw-maintainability"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **maintainable** <a name="kw-maintainable"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **manage** <a name="kw-manage"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **management** <a name="kw-management"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **managing** <a name="kw-managing"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **marketplace** <a name="kw-marketplace"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **messaging** <a name="kw-messaging"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **middleware** <a name="kw-middleware"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **mobile** <a name="kw-mobile"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### N
+
+- **Networking** <a name="kw-networking"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **networking** <a name="kw-networking"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **news** <a name="kw-news"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **notifications** <a name="kw-notifications"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### O
+
+- **ORM** <a name="kw-orm"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Online** <a name="kw-online"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Optimize** <a name="kw-optimize"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Over** <a name="kw-over"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview** <a name="kw-overview"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview of .cursorrules prompt** <a name="kw-overview-of--cursorrules-prompt"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **online** <a name="kw-online"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimization** <a name="kw-optimization"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **outlines** <a name="kw-outlines"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### P
+
+- **Performance** <a name="kw-performance"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Platform** <a name="kw-platform"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Portal** <a name="kw-portal"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Practices** <a name="kw-practices"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Python** <a name="kw-python"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Python Django Best Practices .cursorrules prompt file** <a name="kw-python-django-best-practices--cursorrules-prompt-file"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **pages** <a name="kw-pages"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **panel** <a name="kw-panel"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **payment** <a name="kw-payment"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **performance** <a name="kw-performance"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **placement** <a name="kw-placement"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **platform** <a name="kw-platform"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **portal** <a name="kw-portal"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **post** <a name="kw-post"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **posts** <a name="kw-posts"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practices** <a name="kw-practices"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **precise** <a name="kw-precise"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **preferred** <a name="kw-preferred"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **principle** <a name="kw-principle"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **principles** <a name="kw-principles"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prioritizes** <a name="kw-prioritizes"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **processing** <a name="kw-processing"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **product** <a name="kw-product"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **profiles** <a name="kw-profiles"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **project** <a name="kw-project"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **property** <a name="kw-property"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **pskishere** <a name="kw-pskishere"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Q
+
+- **queries** <a name="kw-queries"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **query** <a name="kw-query"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **quizzes** <a name="kw-quizzes"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### R
+
+- **REST** <a name="kw-rest"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **RSVP** <a name="kw-rsvp"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Real** <a name="kw-real"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Redis** <a name="kw-redis"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **readability** <a name="kw-readability"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **real** <a name="kw-real"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **recommends** <a name="kw-recommends"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **referencing** <a name="kw-referencing"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reply** <a name="kw-reply"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reservations** <a name="kw-reservations"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **responses** <a name="kw-responses"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **resumes** <a name="kw-resumes"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reviews** <a name="kw-reviews"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **rich** <a name="kw-rich"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **room** <a name="kw-room"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### S
+
+- **Site** <a name="kw-site"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Social** <a name="kw-social"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Synopsis** <a name="kw-synopsis"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **System** <a name="kw-system"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scalable** <a name="kw-scalable"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **search** <a name="kw-search"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **searches** <a name="kw-searches"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **secure** <a name="kw-secure"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **security** <a name="kw-security"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **sell** <a name="kw-sell"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **seller** <a name="kw-seller"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **shipping** <a name="kw-shipping"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **signals** <a name="kw-signals"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **social** <a name="kw-social"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specific** <a name="kw-specific"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **streaming** <a name="kw-streaming"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **stressing** <a name="kw-stressing"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **structure** <a name="kw-structure"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **style** <a name="kw-style"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **submission** <a name="kw-submission"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **supports** <a name="kw-supports"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **system** <a name="kw-system"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### T
+
+- **tasks** <a name="kw-tasks"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **technical** <a name="kw-technical"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **techniques** <a name="kw-techniques"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **templates** <a name="kw-templates"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **templating** <a name="kw-templating"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **that** <a name="kw-that"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **their** <a name="kw-their"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **this** <a name="kw-this"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **threads** <a name="kw-threads"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **time** <a name="kw-time"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **topics** <a name="kw-topics"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tracking** <a name="kw-tracking"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### U
+
+- **URL** <a name="kw-url"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Use** <a name="kw-use"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Utilize** <a name="kw-utilize"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **unfollow** <a name="kw-unfollow"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **use** <a name="kw-use"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **user** <a name="kw-user"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **users** <a name="kw-users"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### V
+
+- **validation** <a name="kw-validation"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **video** <a name="kw-video"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **views** <a name="kw-views"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **volumes** <a name="kw-volumes"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### W
+
+- **Website** <a name="kw-website"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What** <a name="kw-what"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What you can build** <a name="kw-what-you-can-build"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **web** <a name="kw-web"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **well** <a name="kw-well"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **where** <a name="kw-where"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Y
+
+- **you** <a name="kw-you"></a>
+  - Found in: `rules/python-django-best-practices-cursorrules-prompt-fi/README.md`
+  - [View in documentation](./README.md_docs.md)

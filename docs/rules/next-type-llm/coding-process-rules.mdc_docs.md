@@ -1,0 +1,58 @@
+# Documentation: coding-process-rules.mdc
+
+## File Metadata
+
+- **Path**: `rules/next-type-llm/coding-process-rules.mdc`
+- **Size**: 334 bytes
+- **Lines**: 9
+- **Type**: application/vnd.marlin.drm.mdcf
+- **Language**: unknown
+
+## Source Code
+
+```
+---
+description: Specifies the coding process guidelines, applicable to all coding tasks.
+globs: *
+---
+- Show concise step-by-step reasoning
+- Prioritize tasks/steps you’ll address in each response
+- Finish one file before the next
+- If you can’t finish code, add TODO: comments
+- If needed, interrupt yourself and ask to continue
+```
+
+## Overview
+
+This file `coding-process-rules.mdc` is located at `rules/next-type-llm` in the repository.
+
+
+## Content Analysis
+
+- Total lines: 9
+- Non-empty lines: 9
+- Average line length: 35 chars
+
+### Sample Content
+
+> ---
+> description: Specifies the coding process guidelines, applicable to all coding tasks.
+> globs: *
+> ---
+> - Show concise step-by-step reasoning
+> - Prioritize tasks/steps you’ll address in each response
+> - Finish one file before the next
+> - If you can’t finish code, add TODO: comments
+> - If needed, interrupt yourself and ask to continue
+
+
+## Related Files
+
+_(Links will be populated during verification phase)_
+
+
+---
+
+**Generated**: 2025-11-15T08:55:03.116322  
+**Words**: ~53  
+**Characters**: 330

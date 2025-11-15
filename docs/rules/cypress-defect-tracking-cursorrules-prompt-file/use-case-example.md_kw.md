@@ -1,0 +1,802 @@
+# Keywords: use-case-example.md
+
+**File**: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+**Total Keywords**: 243
+
+## Keyword Index
+
+
+### A
+
+- **Adding** <a name="kw-adding"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **Apply** <a name="kw-apply"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **Applying** <a name="kw-applying"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **accessibility** <a name="kw-accessibility"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **add** <a name="kw-add"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **additional** <a name="kw-additional"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **all** <a name="kw-all"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **allows** <a name="kw-allows"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **api** <a name="kw-api"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **applied** <a name="kw-applied"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **apply** <a name="kw-apply"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **approach** <a name="kw-approach"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **appropriate** <a name="kw-appropriate"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **are** <a name="kw-are"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+
+### B
+
+- **Benefits** <a name="kw-benefits"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **Benefits of Hierarchical Tagging** <a name="kw-benefits-of-hierarchical-tagging"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **based** <a name="kw-based"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **beforeEach** <a name="kw-beforeeach"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **best** <a name="kw-best"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **block** <a name="kw-block"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **both** <a name="kw-both"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **broad** <a name="kw-broad"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **but** <a name="kw-but"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+
+### C
+
+- **C5001** <a name="kw-c5001"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **C5002** <a name="kw-c5002"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **C5003** <a name="kw-c5003"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **Cart** <a name="kw-cart"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **CartTeam** <a name="kw-cartteam"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **Case** <a name="kw-case"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **Categories** <a name="kw-categories"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **CheckoutTeam** <a name="kw-checkoutteam"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **Cleaner** <a name="kw-cleaner"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **Code** <a name="kw-code"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **Cypress** <a name="kw-cypress"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **can** <a name="kw-can"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **cart** <a name="kw-cart"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **case** <a name="kw-case"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **categories** <a name="kw-categories"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **categorization** <a name="kw-categorization"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **categorizations** <a name="kw-categorizations"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **category** <a name="kw-category"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **cleaner** <a name="kw-cleaner"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **click** <a name="kw-click"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **code** <a name="kw-code"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **codes** <a name="kw-codes"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **com** <a name="kw-com"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **common** <a name="kw-common"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **complete** <a name="kw-complete"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **configuration** <a name="kw-configuration"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **const** <a name="kw-const"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **contain** <a name="kw-contain"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **context** <a name="kw-context"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **correctly** <a name="kw-correctly"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **count** <a name="kw-count"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **create** <a name="kw-create"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **csvDownloadsPath** <a name="kw-csvdownloadspath"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **cypress** <a name="kw-cypress"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+
+### D
+
+- **Defect** <a name="kw-defect"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **Discount** <a name="kw-discount"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **data** <a name="kw-data"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **default** <a name="kw-default"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **describe** <a name="kw-describe"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **determine** <a name="kw-determine"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **different** <a name="kw-different"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **discount** <a name="kw-discount"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **docs** <a name="kw-docs"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **don** <a name="kw-don"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **downloads** <a name="kw-downloads"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+
+### E
+
+- **Each** <a name="kw-each"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **Example** <a name="kw-example"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **easier** <a name="kw-easier"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **easy** <a name="kw-easy"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **edit** <a name="kw-edit"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **engineer** <a name="kw-engineer"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **enough** <a name="kw-enough"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **ensure** <a name="kw-ensure"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **exports** <a name="kw-exports"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+
+### F
+
+- **First** <a name="kw-first"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **Flexibility** <a name="kw-flexibility"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **feature** <a name="kw-feature"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **filtered** <a name="kw-filtered"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **final** <a name="kw-final"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **find** <a name="kw-find"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **first** <a name="kw-first"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+
+### G
+
+- **Get** <a name="kw-get"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **Goal** <a name="kw-goal"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **generate** <a name="kw-generate"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **get** <a name="kw-get"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **google** <a name="kw-google"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **googleCredentials** <a name="kw-googlecredentials"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **googleKeyFilePath** <a name="kw-googlekeyfilepath"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **googleSpreadsheetUrl** <a name="kw-googlespreadsheeturl"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+
+### H
+
+- **Have** <a name="kw-have"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **Hierarchical** <a name="kw-hierarchical"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **has** <a name="kw-has"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **have** <a name="kw-have"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **hierarchical** <a name="kw-hierarchical"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **https** <a name="kw-https"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+
+### I
+
+- **IDs** <a name="kw-ids"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **Identification** <a name="kw-identification"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **identify** <a name="kw-identify"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **implementation** <a name="kw-implementation"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **included** <a name="kw-included"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **individual** <a name="kw-individual"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **inputs** <a name="kw-inputs"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **intelligent** <a name="kw-intelligent"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **item** <a name="kw-item"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **items** <a name="kw-items"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **its** <a name="kw-its"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+
+### J
+
+- **javascript** <a name="kw-javascript"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **json** <a name="kw-json"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+
+### L
+
+- **level** <a name="kw-level"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **list** <a name="kw-list"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+
+### M
+
+- **Might** <a name="kw-might"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **Mixed** <a name="kw-mixed"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **Monday** <a name="kw-monday"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **maintain** <a name="kw-maintain"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **maintainable** <a name="kw-maintainable"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **maintains** <a name="kw-maintains"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **making** <a name="kw-making"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **management** <a name="kw-management"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **mobile** <a name="kw-mobile"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **module** <a name="kw-module"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **more** <a name="kw-more"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **much** <a name="kw-much"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+
+### N
+
+- **Name** <a name="kw-name"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **name** <a name="kw-name"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **need** <a name="kw-need"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **needed** <a name="kw-needed"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **needs** <a name="kw-needs"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **not** <a name="kw-not"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+
+### O
+
+- **Only** <a name="kw-only"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **off** <a name="kw-off"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **once** <a name="kw-once"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **one** <a name="kw-one"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **only** <a name="kw-only"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **our** <a name="kw-our"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **output** <a name="kw-output"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **owns** <a name="kw-owns"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+
+### P
+
+- **Please** <a name="kw-please"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **Product** <a name="kw-product"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **ProductTeam** <a name="kw-productteam"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **Prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **Proper** <a name="kw-proper"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **package** <a name="kw-package"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **parent** <a name="kw-parent"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **performance** <a name="kw-performance"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **price** <a name="kw-price"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **processed** <a name="kw-processed"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **product** <a name="kw-product"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **proper** <a name="kw-proper"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **properly** <a name="kw-properly"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+
+### R
+
+- **Removing** <a name="kw-removing"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **ReportTracker** <a name="kw-reporttracker"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **Result** <a name="kw-result"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **recognize** <a name="kw-recognize"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **reducing** <a name="kw-reducing"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **redundancy** <a name="kw-redundancy"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **regression** <a name="kw-regression"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **removal** <a name="kw-removal"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **remove** <a name="kw-remove"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **report** <a name="kw-report"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **reports** <a name="kw-reports"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **require** <a name="kw-require"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **requirements** <a name="kw-requirements"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **results** <a name="kw-results"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **run** <a name="kw-run"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+
+### S
+
+- **SAVE20** <a name="kw-save20"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **Setup** <a name="kw-setup"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **Shopping** <a name="kw-shopping"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **Specific** <a name="kw-specific"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **shadow** <a name="kw-shadow"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **shadowReportConfig** <a name="kw-shadowreportconfig"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **share** <a name="kw-share"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **sheet** <a name="kw-sheet"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **shopping** <a name="kw-shopping"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **should** <a name="kw-should"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **since** <a name="kw-since"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **smoke** <a name="kw-smoke"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **specific** <a name="kw-specific"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **specified** <a name="kw-specified"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **spreadsheets** <a name="kw-spreadsheets"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **still** <a name="kw-still"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **suite** <a name="kw-suite"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **system** <a name="kw-system"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+
+### T
+
+- **Tagging** <a name="kw-tagging"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **Team** <a name="kw-team"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **Test** <a name="kw-test"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **Tests** <a name="kw-tests"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **They** <a name="kw-they"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **This** <a name="kw-this"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **Traceability** <a name="kw-traceability"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **Tracking** <a name="kw-tracking"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **Type** <a name="kw-type"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **tag** <a name="kw-tag"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **tagged** <a name="kw-tagged"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **tagging** <a name="kw-tagging"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **tags** <a name="kw-tags"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **team** <a name="kw-team"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **teamNames** <a name="kw-teamnames"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **test** <a name="kw-test"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **testCategories** <a name="kw-testcategories"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **testData** <a name="kw-testdata"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **testTypes** <a name="kw-testtypes"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **testid** <a name="kw-testid"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **tests** <a name="kw-tests"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **than** <a name="kw-than"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **that** <a name="kw-that"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **their** <a name="kw-their"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **these** <a name="kw-these"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **this** <a name="kw-this"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **tool** <a name="kw-tool"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **top** <a name="kw-top"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **total** <a name="kw-total"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **traceability** <a name="kw-traceability"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **type** <a name="kw-type"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+
+### U
+
+- **Use** <a name="kw-use"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **Use Case Example for Cypress Defect Tracking Prompt** <a name="kw-use-case-example-for-cypress-defect-tracking-prompt"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **User** <a name="kw-user"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **User's Goal** <a name="kw-user-s-goal"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **usability** <a name="kw-usability"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **use** <a name="kw-use"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **user** <a name="kw-user"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+
+### V
+
+- **Variations** <a name="kw-variations"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **various** <a name="kw-various"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **verify** <a name="kw-verify"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **visit** <a name="kw-visit"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+
+### W
+
+- **What** <a name="kw-what"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **What Result They Would Get** <a name="kw-what-result-they-would-get"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **What if Tests Have Mixed Categories?** <a name="kw-what-if-tests-have-mixed-categories-"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **What the User Might Type** <a name="kw-what-the-user-might-type"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **When** <a name="kw-when"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **Would** <a name="kw-would"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **want** <a name="kw-want"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **weeklySummaryStartDay** <a name="kw-weeklysummarystartday"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **when** <a name="kw-when"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **which** <a name="kw-which"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **will** <a name="kw-will"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **working** <a name="kw-working"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+- **would** <a name="kw-would"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)
+
+### Y
+
+- **your** <a name="kw-your"></a>
+  - Found in: `rules/cypress-defect-tracking-cursorrules-prompt-file/use-case-example.md`
+  - [View in documentation](./use-case-example.md_docs.md)

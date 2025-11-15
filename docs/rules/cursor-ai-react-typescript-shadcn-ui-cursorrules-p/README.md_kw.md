@@ -1,0 +1,757 @@
+# Keywords: README.md
+
+**File**: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+**Total Keywords**: 229
+
+## Keyword Index
+
+
+### A
+
+- **App** <a name="kw-app"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Audit** <a name="kw-audit"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Author** <a name="kw-author"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **accurate** <a name="kw-accurate"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **adhering** <a name="kw-adhering"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **advises** <a name="kw-advises"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **aid** <a name="kw-aid"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **aligning** <a name="kw-aligning"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **all** <a name="kw-all"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allows** <a name="kw-allows"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **also** <a name="kw-also"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analyzes** <a name="kw-analyzes"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **app** <a name="kw-app"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **application** <a name="kw-application"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **applications** <a name="kw-applications"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **approach** <a name="kw-approach"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **approaches** <a name="kw-approaches"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **are** <a name="kw-are"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **assistant** <a name="kw-assistant"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **audit** <a name="kw-audit"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **automatically** <a name="kw-automatically"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **avoiding** <a name="kw-avoiding"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### B
+
+- **Benefits** <a name="kw-benefits"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Bootstraper** <a name="kw-bootstraper"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Builder** <a name="kw-builder"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **benefit** <a name="kw-benefit"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **best** <a name="kw-best"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **bug** <a name="kw-bug"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **build** <a name="kw-build"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **building** <a name="kw-building"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### C
+
+- **CSS** <a name="kw-css"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Code** <a name="kw-code"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Coding** <a name="kw-coding"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Component** <a name="kw-component"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Components** <a name="kw-components"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Cursor** <a name="kw-cursor"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Cursor AI React TypeScript Shadcn UI .cursorrules prompt file** <a name="kw-cursor-ai-react-typescript-shadcn-ui--cursorrules-prompt-file"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Customizer** <a name="kw-customizer"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **can** <a name="kw-can"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **classes** <a name="kw-classes"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **clean** <a name="kw-clean"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **clear** <a name="kw-clear"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **client** <a name="kw-client"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **code** <a name="kw-code"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **codebase** <a name="kw-codebase"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **compliance** <a name="kw-compliance"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **components** <a name="kw-components"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **concise** <a name="kw-concise"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **configurations** <a name="kw-configurations"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **conventions** <a name="kw-conventions"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **create** <a name="kw-create"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **creating** <a name="kw-creating"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cursorrules** <a name="kw-cursorrules"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **customize** <a name="kw-customize"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### D
+
+- **Design** <a name="kw-design"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Developers** <a name="kw-developers"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **described** <a name="kw-described"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **descriptive** <a name="kw-descriptive"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **design** <a name="kw-design"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **designed** <a name="kw-designed"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developers** <a name="kw-developers"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developing** <a name="kw-developing"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **development** <a name="kw-development"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **drag** <a name="kw-drag"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **drop** <a name="kw-drop"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dynamic** <a name="kw-dynamic"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### E
+
+- **Example** <a name="kw-example"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **educational** <a name="kw-educational"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasizes** <a name="kw-emphasizes"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enabling** <a name="kw-enabling"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensure** <a name="kw-ensure"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensuring** <a name="kw-ensuring"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **etc** <a name="kw-etc"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **examples** <a name="kw-examples"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **existing** <a name="kw-existing"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **export** <a name="kw-export"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **extension** <a name="kw-extension"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### F
+
+- **facilitate** <a name="kw-facilitate"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **features** <a name="kw-features"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **first** <a name="kw-first"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focusing** <a name="kw-focusing"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **follow** <a name="kw-follow"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **following** <a name="kw-following"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **frameworks** <a name="kw-frameworks"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **free** <a name="kw-free"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **fully** <a name="kw-fully"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **functional** <a name="kw-functional"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### G
+
+- **Generator** <a name="kw-generator"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Guide** <a name="kw-guide"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **generating** <a name="kw-generating"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **generation** <a name="kw-generation"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guidance** <a name="kw-guidance"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guidelines** <a name="kw-guidelines"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### I
+
+- **Integration** <a name="kw-integration"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **illustrating** <a name="kw-illustrating"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **importance** <a name="kw-importance"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **improvements** <a name="kw-improvements"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **incomplete** <a name="kw-incomplete"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integrating** <a name="kw-integrating"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interactive** <a name="kw-interactive"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interface** <a name="kw-interface"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **into** <a name="kw-into"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### J
+
+- **JavaScript** <a name="kw-javascript"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### L
+
+- **Library** <a name="kw-library"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **latest** <a name="kw-latest"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **leveraging** <a name="kw-leveraging"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **library** <a name="kw-library"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **like** <a name="kw-like"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **loading** <a name="kw-loading"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### M
+
+- **Mentor** <a name="kw-mentor"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Mia** <a name="kw-mia"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **maintainable** <a name="kw-maintainable"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **maintaining** <a name="kw-maintaining"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **minimize** <a name="kw-minimize"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **mobile** <a name="kw-mobile"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modern** <a name="kw-modern"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modular** <a name="kw-modular"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modularized** <a name="kw-modularized"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### N
+
+- **Next** <a name="kw-next"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Node** <a name="kw-node"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **names** <a name="kw-names"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **naming** <a name="kw-naming"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **next** <a name="kw-next"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### O
+
+- **Optimizer** <a name="kw-optimizer"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview** <a name="kw-overview"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview of .cursorrules prompt** <a name="kw-overview-of--cursorrules-prompt"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **offers** <a name="kw-offers"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **opportunities** <a name="kw-opportunities"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimal** <a name="kw-optimal"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimally** <a name="kw-optimally"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimizations** <a name="kw-optimizations"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **organization** <a name="kw-organization"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **outlines** <a name="kw-outlines"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### P
+
+- **Performance** <a name="kw-performance"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Platform** <a name="kw-platform"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Plug** <a name="kw-plug"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Powered** <a name="kw-powered"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Project** <a name="kw-project"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **patterns** <a name="kw-patterns"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **per** <a name="kw-per"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **performance** <a name="kw-performance"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **performing** <a name="kw-performing"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **placeholders** <a name="kw-placeholders"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **plan** <a name="kw-plan"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **platform** <a name="kw-platform"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practices** <a name="kw-practices"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prescribed** <a name="kw-prescribed"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **programming** <a name="kw-programming"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **projects** <a name="kw-projects"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provides** <a name="kw-provides"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **providing** <a name="kw-providing"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **publish** <a name="kw-publish"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### R
+
+- **React** <a name="kw-react"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Router** <a name="kw-router"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **readability** <a name="kw-readability"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ready** <a name="kw-ready"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **real** <a name="kw-real"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **recommending** <a name="kw-recommending"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **recommends** <a name="kw-recommends"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **refactors** <a name="kw-refactors"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **rendering** <a name="kw-rendering"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **repository** <a name="kw-repository"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **requirements** <a name="kw-requirements"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **resource** <a name="kw-resource"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **responsive** <a name="kw-responsive"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reusable** <a name="kw-reusable"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### S
+
+- **Server** <a name="kw-server"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Shadcn** <a name="kw-shadcn"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Structure** <a name="kw-structure"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Suspense** <a name="kw-suspense"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Synopsis** <a name="kw-synopsis"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **System** <a name="kw-system"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scalable** <a name="kw-scalable"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **security** <a name="kw-security"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **server** <a name="kw-server"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **service** <a name="kw-service"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **setState** <a name="kw-setstate"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **side** <a name="kw-side"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specialized** <a name="kw-specialized"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **stable** <a name="kw-stable"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **standardized** <a name="kw-standardized"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **standards** <a name="kw-standards"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **step** <a name="kw-step"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **strategies** <a name="kw-strategies"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **stresses** <a name="kw-stresses"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **structural** <a name="kw-structural"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **structure** <a name="kw-structure"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **structuring** <a name="kw-structuring"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **style** <a name="kw-style"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **styled** <a name="kw-styled"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **styling** <a name="kw-styling"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **stylistic** <a name="kw-stylistic"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **such** <a name="kw-such"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggest** <a name="kw-suggest"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **systems** <a name="kw-systems"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### T
+
+- **Tailwind** <a name="kw-tailwind"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Theme** <a name="kw-theme"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Tool** <a name="kw-tool"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Type** <a name="kw-type"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **TypeScript** <a name="kw-typescript"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tailored** <a name="kw-tailored"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **technologies** <a name="kw-technologies"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **template** <a name="kw-template"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **that** <a name="kw-that"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **themes** <a name="kw-themes"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **they** <a name="kw-they"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **thorough** <a name="kw-thorough"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **time** <a name="kw-time"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tool** <a name="kw-tool"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **types** <a name="kw-types"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### U
+
+- **use** <a name="kw-use"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **useEffect** <a name="kw-useeffect"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **user** <a name="kw-user"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **users** <a name="kw-users"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### V
+
+- **Validator** <a name="kw-validator"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **variable** <a name="kw-variable"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **various** <a name="kw-various"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **versions** <a name="kw-versions"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### W
+
+- **What** <a name="kw-what"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What you can build** <a name="kw-what-you-can-build"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **web** <a name="kw-web"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **will** <a name="kw-will"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **without** <a name="kw-without"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **write** <a name="kw-write"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **writing** <a name="kw-writing"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Y
+
+- **you** <a name="kw-you"></a>
+  - Found in: `rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p/README.md`
+  - [View in documentation](./README.md_docs.md)

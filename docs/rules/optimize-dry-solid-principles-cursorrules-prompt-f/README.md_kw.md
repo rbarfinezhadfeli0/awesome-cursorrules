@@ -1,0 +1,817 @@
+# Keywords: README.md
+
+**File**: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+**Total Keywords**: 247
+
+## Keyword Index
+
+
+### A
+
+- **Additionally** <a name="kw-additionally"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Assistant** <a name="kw-assistant"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Author** <a name="kw-author"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **abstractions** <a name="kw-abstractions"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **according** <a name="kw-according"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **across** <a name="kw-across"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **adapts** <a name="kw-adapts"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **adherence** <a name="kw-adherence"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **advocates** <a name="kw-advocates"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allowing** <a name="kw-allowing"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **alternative** <a name="kw-alternative"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analyzers** <a name="kw-analyzers"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analyzes** <a name="kw-analyzes"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **app** <a name="kw-app"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **application** <a name="kw-application"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **approach** <a name="kw-approach"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **approaches** <a name="kw-approaches"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **architecture** <a name="kw-architecture"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ask** <a name="kw-ask"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **assumptions** <a name="kw-assumptions"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### B
+
+- **Benefits** <a name="kw-benefits"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **based** <a name="kw-based"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **benefit** <a name="kw-benefit"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **benefits** <a name="kw-benefits"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **best** <a name="kw-best"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **better** <a name="kw-better"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **bossjones** <a name="kw-bossjones"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **break** <a name="kw-break"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **breaking** <a name="kw-breaking"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **build** <a name="kw-build"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **bulleted** <a name="kw-bulleted"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### C
+
+- **Checker** <a name="kw-checker"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Code** <a name="kw-code"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Coding** <a name="kw-coding"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Collaborative** <a name="kw-collaborative"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Communication** <a name="kw-communication"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Component** <a name="kw-component"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Creator** <a name="kw-creator"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **can** <a name="kw-can"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cases** <a name="kw-cases"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **catalogs** <a name="kw-catalogs"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **choices** <a name="kw-choices"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **clarifying** <a name="kw-clarifying"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **clarity** <a name="kw-clarity"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **clearly** <a name="kw-clearly"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **code** <a name="kw-code"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **codebase** <a name="kw-codebase"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **coders** <a name="kw-coders"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **coding** <a name="kw-coding"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **collaborative** <a name="kw-collaborative"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **common** <a name="kw-common"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **communication** <a name="kw-communication"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **complete** <a name="kw-complete"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **complex** <a name="kw-complex"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **components** <a name="kw-components"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **composability** <a name="kw-composability"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **concise** <a name="kw-concise"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **consistency** <a name="kw-consistency"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **conventions** <a name="kw-conventions"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **converts** <a name="kw-converts"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **create** <a name="kw-create"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **current** <a name="kw-current"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cursorrules** <a name="kw-cursorrules"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### D
+
+- **DRY** <a name="kw-dry"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **DSL** <a name="kw-dsl"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Dark** <a name="kw-dark"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Declarative** <a name="kw-declarative"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Develop** <a name="kw-develop"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Developers** <a name="kw-developers"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Domain** <a name="kw-domain"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **declarative** <a name="kw-declarative"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **define** <a name="kw-define"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **defined** <a name="kw-defined"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **demonstrating** <a name="kw-demonstrating"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **detail** <a name="kw-detail"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developers** <a name="kw-developers"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **development** <a name="kw-development"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dialogue** <a name="kw-dialogue"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **documentation** <a name="kw-documentation"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **domain** <a name="kw-domain"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **down** <a name="kw-down"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### E
+
+- **Engine** <a name="kw-engine"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **each** <a name="kw-each"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **edge** <a name="kw-edge"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **effective** <a name="kw-effective"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **effectively** <a name="kw-effectively"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **efficient** <a name="kw-efficient"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasizes** <a name="kw-emphasizes"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **encourages** <a name="kw-encourages"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enhance** <a name="kw-enhance"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensuring** <a name="kw-ensuring"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **error** <a name="kw-error"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **errors** <a name="kw-errors"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **expertise** <a name="kw-expertise"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **experts** <a name="kw-experts"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### F
+
+- **feedback** <a name="kw-feedback"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **formatting** <a name="kw-formatting"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **fostering** <a name="kw-fostering"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **framework** <a name="kw-framework"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **functional** <a name="kw-functional"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **future** <a name="kw-future"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### G
+
+- **Guidance** <a name="kw-guidance"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guidance** <a name="kw-guidance"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guidelines** <a name="kw-guidelines"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### H
+
+- **handles** <a name="kw-handles"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **handling** <a name="kw-handling"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **helps** <a name="kw-helps"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **highlighted** <a name="kw-highlighted"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### I
+
+- **Interactive** <a name="kw-interactive"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **identifies** <a name="kw-identifies"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **immutability** <a name="kw-immutability"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **imperative** <a name="kw-imperative"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **implementing** <a name="kw-implementing"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **importance** <a name="kw-importance"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **improve** <a name="kw-improve"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **improvements** <a name="kw-improvements"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **input** <a name="kw-input"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **instructions** <a name="kw-instructions"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **intelligent** <a name="kw-intelligent"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **into** <a name="kw-into"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **issues** <a name="kw-issues"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### J
+
+- **Jones** <a name="kw-jones"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### L
+
+- **Language** <a name="kw-language"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Library** <a name="kw-library"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Limitations** <a name="kw-limitations"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **level** <a name="kw-level"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **library** <a name="kw-library"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **like** <a name="kw-like"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **limitations** <a name="kw-limitations"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **linguistic** <a name="kw-linguistic"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **lists** <a name="kw-lists"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **logging** <a name="kw-logging"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### M
+
+- **Malcolm** <a name="kw-malcolm"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **maintainable** <a name="kw-maintainable"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **maintaining** <a name="kw-maintaining"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **manageable** <a name="kw-manageable"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **markdown** <a name="kw-markdown"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **mentorship** <a name="kw-mentorship"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **meta** <a name="kw-meta"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **models** <a name="kw-models"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modifications** <a name="kw-modifications"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modular** <a name="kw-modular"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### N
+
+- **naming** <a name="kw-naming"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **needed** <a name="kw-needed"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### O
+
+- **Operational** <a name="kw-operational"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Optimize** <a name="kw-optimize"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Optimize DRY SOLID Principles .cursorrules prompt file** <a name="kw-optimize-dry-solid-principles--cursorrules-prompt-file"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview** <a name="kw-overview"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview of .cursorrules prompt** <a name="kw-overview-of--cursorrules-prompt"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **offering** <a name="kw-offering"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **operational** <a name="kw-operational"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **outlined** <a name="kw-outlined"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### P
+
+- **Paradigm** <a name="kw-paradigm"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Platform** <a name="kw-platform"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Principles** <a name="kw-principles"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **paradigms** <a name="kw-paradigms"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **patterns** <a name="kw-patterns"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **performance** <a name="kw-performance"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **platform** <a name="kw-platform"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **platforms** <a name="kw-platforms"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practices** <a name="kw-practices"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **principles** <a name="kw-principles"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **problem** <a name="kw-problem"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **problems** <a name="kw-problems"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **process** <a name="kw-process"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **programming** <a name="kw-programming"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **projects** <a name="kw-projects"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **proposing** <a name="kw-proposing"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provides** <a name="kw-provides"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **providing** <a name="kw-providing"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **pyproject** <a name="kw-pyproject"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Q
+
+- **Quality** <a name="kw-quality"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **quality** <a name="kw-quality"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **questions** <a name="kw-questions"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### R
+
+- **Recorder** <a name="kw-recorder"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Refactoring** <a name="kw-refactoring"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Reusable** <a name="kw-reusable"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Review** <a name="kw-review"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **real** <a name="kw-real"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **receive** <a name="kw-receive"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **record** <a name="kw-record"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **refactoring** <a name="kw-refactoring"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reference** <a name="kw-reference"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **requirements** <a name="kw-requirements"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **response** <a name="kw-response"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **responses** <a name="kw-responses"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reusable** <a name="kw-reusable"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reuse** <a name="kw-reuse"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### S
+
+- **SOLID** <a name="kw-solid"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Simulation** <a name="kw-simulation"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Suggestion** <a name="kw-suggestion"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Synopsis** <a name="kw-synopsis"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **System** <a name="kw-system"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **seeking** <a name="kw-seeking"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **semantic** <a name="kw-semantic"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **service** <a name="kw-service"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **services** <a name="kw-services"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **sets** <a name="kw-sets"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **share** <a name="kw-share"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **snippets** <a name="kw-snippets"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **software** <a name="kw-software"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **solution** <a name="kw-solution"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **solutions** <a name="kw-solutions"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **solving** <a name="kw-solving"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specific** <a name="kw-specific"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **stakeholders** <a name="kw-stakeholders"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **standards** <a name="kw-standards"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **state** <a name="kw-state"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **step** <a name="kw-step"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **steps** <a name="kw-steps"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **structured** <a name="kw-structured"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **style** <a name="kw-style"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **such** <a name="kw-such"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggestions** <a name="kw-suggestions"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggests** <a name="kw-suggests"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### T
+
+- **Technical** <a name="kw-technical"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Tony** <a name="kw-tony"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tables** <a name="kw-tables"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **technical** <a name="kw-technical"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **techniques** <a name="kw-techniques"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **testing** <a name="kw-testing"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **that** <a name="kw-that"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **their** <a name="kw-their"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **thinking** <a name="kw-thinking"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **thorough** <a name="kw-thorough"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **through** <a name="kw-through"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **time** <a name="kw-time"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **toml** <a name="kw-toml"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tone** <a name="kw-tone"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tool** <a name="kw-tool"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tools** <a name="kw-tools"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### U
+
+- **uncertainty** <a name="kw-uncertainty"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **use** <a name="kw-use"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **user** <a name="kw-user"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **uses** <a name="kw-uses"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### V
+
+- **validates** <a name="kw-validates"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **validating** <a name="kw-validating"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### W
+
+- **What** <a name="kw-what"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What you can build** <a name="kw-what-you-can-build"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **well** <a name="kw-well"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **when** <a name="kw-when"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **where** <a name="kw-where"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **would** <a name="kw-would"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Y
+
+- **you** <a name="kw-you"></a>
+  - Found in: `rules/optimize-dry-solid-principles-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)

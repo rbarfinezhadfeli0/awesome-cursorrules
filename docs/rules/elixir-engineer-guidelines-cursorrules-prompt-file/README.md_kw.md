@@ -1,0 +1,892 @@
+# Keywords: README.md
+
+**File**: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+**Total Keywords**: 271
+
+## Keyword Index
+
+
+### A
+
+- **API** <a name="kw-api"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Author** <a name="kw-author"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Automated** <a name="kw-automated"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **across** <a name="kw-across"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **add** <a name="kw-add"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **after** <a name="kw-after"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **alerting** <a name="kw-alerting"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allow** <a name="kw-allow"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allowing** <a name="kw-allowing"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **also** <a name="kw-also"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **alterations** <a name="kw-alterations"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **application** <a name="kw-application"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **applications** <a name="kw-applications"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **approach** <a name="kw-approach"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **automates** <a name="kw-automates"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **automatically** <a name="kw-automatically"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **automation** <a name="kw-automation"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### B
+
+- **Based** <a name="kw-based"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Benefits** <a name="kw-benefits"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Build** <a name="kw-build"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **before** <a name="kw-before"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **benefit** <a name="kw-benefit"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **best** <a name="kw-best"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **body** <a name="kw-body"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **build** <a name="kw-build"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **building** <a name="kw-building"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### C
+
+- **CSS** <a name="kw-css"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Cloud** <a name="kw-cloud"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Cluster** <a name="kw-cluster"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Collaboration** <a name="kw-collaboration"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Communication** <a name="kw-communication"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Create** <a name="kw-create"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Credo** <a name="kw-credo"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Customizable** <a name="kw-customizable"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **can** <a name="kw-can"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **categorization** <a name="kw-categorization"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **changes** <a name="kw-changes"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **clarity** <a name="kw-clarity"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **code** <a name="kw-code"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **coding** <a name="kw-coding"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **collaborate** <a name="kw-collaborate"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **commerce** <a name="kw-commerce"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **commit** <a name="kw-commit"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **comprehensive** <a name="kw-comprehensive"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **confirmation** <a name="kw-confirmation"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **consideration** <a name="kw-consideration"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **considered** <a name="kw-considered"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **consistency** <a name="kw-consistency"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **containerization** <a name="kw-containerization"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **continuous** <a name="kw-continuous"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **coverage** <a name="kw-coverage"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **creating** <a name="kw-creating"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cursorrules** <a name="kw-cursorrules"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **custom** <a name="kw-custom"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **customized** <a name="kw-customized"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### D
+
+- **DNS** <a name="kw-dns"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Dashboarding** <a name="kw-dashboarding"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Design** <a name="kw-design"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **DevOps** <a name="kw-devops"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Develop** <a name="kw-develop"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Developers** <a name="kw-developers"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Docker** <a name="kw-docker"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dashboard** <a name="kw-dashboard"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dashboards** <a name="kw-dashboards"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **data** <a name="kw-data"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **deployment** <a name="kw-deployment"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **description** <a name="kw-description"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **design** <a name="kw-design"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **detailing** <a name="kw-detailing"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developers** <a name="kw-developers"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **development** <a name="kw-development"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **distributed** <a name="kw-distributed"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dynamic** <a name="kw-dynamic"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### E
+
+- **Ecto** <a name="kw-ecto"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Elixir** <a name="kw-elixir"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Elixir Engineer Guidelines .cursorrules prompt file** <a name="kw-elixir-engineer-guidelines--cursorrules-prompt-file"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Employ** <a name="kw-employ"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Engineer** <a name="kw-engineer"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ExCoveralls** <a name="kw-excoveralls"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ExUnit** <a name="kw-exunit"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **easily** <a name="kw-easily"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **easy** <a name="kw-easy"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **email** <a name="kw-email"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emails** <a name="kw-emails"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasizes** <a name="kw-emphasizes"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **engineer** <a name="kw-engineer"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enhance** <a name="kw-enhance"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enhanced** <a name="kw-enhanced"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensure** <a name="kw-ensure"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensures** <a name="kw-ensures"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **exercise** <a name="kw-exercise"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **experience** <a name="kw-experience"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **expert** <a name="kw-expert"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### F
+
+- **Finch** <a name="kw-finch"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **feedback** <a name="kw-feedback"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **follow** <a name="kw-follow"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **footer** <a name="kw-footer"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **friendly** <a name="kw-friendly"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### G
+
+- **Gateway** <a name="kw-gateway"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Gettext** <a name="kw-gettext"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Guidelines** <a name="kw-guidelines"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **gateway** <a name="kw-gateway"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **git** <a name="kw-git"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guidelines** <a name="kw-guidelines"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### H
+
+- **HTTP** <a name="kw-http"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **How** <a name="kw-how"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **hooks** <a name="kw-hooks"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### I
+
+- **Incident** <a name="kw-incident"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Incorporate** <a name="kw-incorporate"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Integrate** <a name="kw-integrate"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Interactive** <a name="kw-interactive"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **importance** <a name="kw-importance"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **incident** <a name="kw-incident"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **includes** <a name="kw-includes"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **incorporating** <a name="kw-incorporating"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **insightful** <a name="kw-insightful"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **insights** <a name="kw-insights"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integrate** <a name="kw-integrate"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integrates** <a name="kw-integrates"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integrations** <a name="kw-integrations"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interactive** <a name="kw-interactive"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **issues** <a name="kw-issues"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### J
+
+- **Jason** <a name="kw-jason"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### L
+
+- **Learning** <a name="kw-learning"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **LeftHook** <a name="kw-lefthook"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **LiveDashboard** <a name="kw-livedashboard"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **LiveView** <a name="kw-liveview"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Localisation** <a name="kw-localisation"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **language** <a name="kw-language"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **leveraging** <a name="kw-leveraging"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **libraries** <a name="kw-libraries"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **listings** <a name="kw-listings"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **logging** <a name="kw-logging"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### M
+
+- **Management** <a name="kw-management"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Microservices** <a name="kw-microservices"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Monitoring** <a name="kw-monitoring"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **made** <a name="kw-made"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **maintainable** <a name="kw-maintainable"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **manage** <a name="kw-manage"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **management** <a name="kw-management"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **managing** <a name="kw-managing"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **messages** <a name="kw-messages"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **messaging** <a name="kw-messaging"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **metrics** <a name="kw-metrics"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **microservices** <a name="kw-microservices"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **middleware** <a name="kw-middleware"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modern** <a name="kw-modern"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **monitor** <a name="kw-monitor"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **monitoring** <a name="kw-monitoring"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **multilingual** <a name="kw-multilingual"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **multiple** <a name="kw-multiple"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### N
+
+- **network** <a name="kw-network"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### O
+
+- **Overview** <a name="kw-overview"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview of .cursorrules prompt** <a name="kw-overview-of--cursorrules-prompt"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optional** <a name="kw-optional"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **order** <a name="kw-order"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **other** <a name="kw-other"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **outbound** <a name="kw-outbound"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **outlines** <a name="kw-outlines"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### P
+
+- **Phoenix** <a name="kw-phoenix"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Pipeline** <a name="kw-pipeline"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Platform** <a name="kw-platform"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Plug** <a name="kw-plug"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **PostgreSQL** <a name="kw-postgresql"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Provide** <a name="kw-provide"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **platform** <a name="kw-platform"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **potential** <a name="kw-potential"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practices** <a name="kw-practices"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **processes** <a name="kw-processes"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **product** <a name="kw-product"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **project** <a name="kw-project"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **projects** <a name="kw-projects"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **proper** <a name="kw-proper"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provide** <a name="kw-provide"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provides** <a name="kw-provides"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provision** <a name="kw-provision"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Q
+
+- **quality** <a name="kw-quality"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **questions** <a name="kw-questions"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### R
+
+- **Real** <a name="kw-real"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Response** <a name="kw-response"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Riley** <a name="kw-riley"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **real** <a name="kw-real"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reload** <a name="kw-reload"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reports** <a name="kw-reports"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **requests** <a name="kw-requests"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **requirements** <a name="kw-requirements"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **responses** <a name="kw-responses"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **responsive** <a name="kw-responsive"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **robust** <a name="kw-robust"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **route** <a name="kw-route"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **rules** <a name="kw-rules"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### S
+
+- **Secure** <a name="kw-secure"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Sobelow** <a name="kw-sobelow"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Solution** <a name="kw-solution"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Support** <a name="kw-support"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Swoosh** <a name="kw-swoosh"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Synopsis** <a name="kw-synopsis"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **System** <a name="kw-system"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scalability** <a name="kw-scalability"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scalable** <a name="kw-scalable"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scans** <a name="kw-scans"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scope** <a name="kw-scope"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **seamless** <a name="kw-seamless"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **secure** <a name="kw-secure"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **security** <a name="kw-security"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **sending** <a name="kw-sending"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **senior** <a name="kw-senior"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **serialization** <a name="kw-serialization"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **services** <a name="kw-services"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **set** <a name="kw-set"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **should** <a name="kw-should"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **simultaneously** <a name="kw-simultaneously"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **software** <a name="kw-software"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **solution** <a name="kw-solution"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **stack** <a name="kw-stack"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **standardizing** <a name="kw-standardizing"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **storage** <a name="kw-storage"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **structured** <a name="kw-structured"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **style** <a name="kw-style"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **styling** <a name="kw-styling"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **support** <a name="kw-support"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **system** <a name="kw-system"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### T
+
+- **Tailwind** <a name="kw-tailwind"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **This** <a name="kw-this"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Time** <a name="kw-time"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Tool** <a name="kw-tool"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tech** <a name="kw-tech"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **test** <a name="kw-test"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **texts** <a name="kw-texts"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **that** <a name="kw-that"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **their** <a name="kw-their"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **them** <a name="kw-them"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **thorough** <a name="kw-thorough"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **through** <a name="kw-through"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **time** <a name="kw-time"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tool** <a name="kw-tool"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tools** <a name="kw-tools"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **traffic** <a name="kw-traffic"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **transaction** <a name="kw-transaction"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **translations** <a name="kw-translations"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tutorials** <a name="kw-tutorials"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **types** <a name="kw-types"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### U
+
+- **Use** <a name="kw-use"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Utilize** <a name="kw-utilize"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **update** <a name="kw-update"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **updates** <a name="kw-updates"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **usage** <a name="kw-usage"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **use** <a name="kw-use"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **user** <a name="kw-user"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **users** <a name="kw-users"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **utilizing** <a name="kw-utilizing"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### V
+
+- **various** <a name="kw-various"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **via** <a name="kw-via"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **visual** <a name="kw-visual"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **visualize** <a name="kw-visualize"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### W
+
+- **What** <a name="kw-what"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What you can build** <a name="kw-what-you-can-build"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **watcher** <a name="kw-watcher"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ways** <a name="kw-ways"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **web** <a name="kw-web"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **what** <a name="kw-what"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **when** <a name="kw-when"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **within** <a name="kw-within"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **working** <a name="kw-working"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **would** <a name="kw-would"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **writing** <a name="kw-writing"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Y
+
+- **you** <a name="kw-you"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Z
+
+- **Zane** <a name="kw-zane"></a>
+  - Found in: `rules/elixir-engineer-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)

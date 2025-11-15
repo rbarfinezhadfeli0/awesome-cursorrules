@@ -1,0 +1,421 @@
+# Subfolder Keywords: react-nextjs-ui-development-cursorrules-prompt-fil
+
+**Path**: `rules/react-nextjs-ui-development-cursorrules-prompt-fil`
+**Total Unique Keywords**: 338
+
+## Aggregated Keywords A→Z
+
+
+### A
+
+- **Additionally** - Found in 1 file(s)
+- **Always** - Found in 2 file(s)
+- **App** - Found in 3 file(s)
+- **Austin** - Found in 1 file(s)
+- **Author** - Found in 1 file(s)
+- **about** - Found in 1 file(s)
+- **accurate** - Found in 3 file(s)
+- **across** - Found in 1 file(s)
+- **actual** - Found in 1 file(s)
+- **advises** - Found in 1 file(s)
+- **against** - Found in 1 file(s)
+- **all** - Found in 2 file(s)
+- **allows** - Found in 1 file(s)
+- **also** - Found in 3 file(s)
+- **among** - Found in 1 file(s)
+- **analyzes** - Found in 1 file(s)
+- **answer** - Found in 2 file(s)
+- **answers** - Found in 2 file(s)
+- **any** - Found in 2 file(s)
+- **app** - Found in 4 file(s)
+- **application** - Found in 1 file(s)
+- **applications** - Found in 1 file(s)
+- **approach** - Found in 1 file(s)
+- **are** - Found in 3 file(s)
+- **around** - Found in 1 file(s)
+- **assist** - Found in 1 file(s)
+- **assistant** - Found in 3 file(s)
+- **assumptions** - Found in 1 file(s)
+- **avoid** - Found in 1 file(s)
+- **avoids** - Found in 1 file(s)
+- **awareness** - Found in 1 file(s)
+
+### B
+
+- **Based** - Found in 1 file(s)
+- **Benefits** - Found in 1 file(s)
+- **Browser** - Found in 1 file(s)
+- **Build** - Found in 1 file(s)
+- **based** - Found in 1 file(s)
+- **before** - Found in 1 file(s)
+- **behavior** - Found in 1 file(s)
+- **being** - Found in 2 file(s)
+- **benefit** - Found in 1 file(s)
+- **best** - Found in 1 file(s)
+- **between** - Found in 1 file(s)
+- **both** - Found in 3 file(s)
+- **browser** - Found in 3 file(s)
+- **bug** - Found in 3 file(s)
+- **bugs** - Found in 1 file(s)
+- **build** - Found in 3 file(s)
+- **building** - Found in 1 file(s)
+
+### C
+
+- **Checker** - Found in 1 file(s)
+- **Code** - Found in 1 file(s)
+- **Coding** - Found in 1 file(s)
+- **Collaborative** - Found in 1 file(s)
+- **Community** - Found in 1 file(s)
+- **Compatibility** - Found in 1 file(s)
+- **Confirm** - Found in 2 file(s)
+- **Create** - Found in 1 file(s)
+- **can** - Found in 1 file(s)
+- **carefully** - Found in 2 file(s)
+- **challenging** - Found in 1 file(s)
+- **checks** - Found in 1 file(s)
+- **clarity** - Found in 1 file(s)
+- **clear** - Found in 3 file(s)
+- **code** - Found in 5 file(s)
+- **coding** - Found in 1 file(s)
+- **common** - Found in 1 file(s)
+- **community** - Found in 1 file(s)
+- **compatibility** - Found in 1 file(s)
+- **compatible** - Found in 3 file(s)
+- **complete** - Found in 3 file(s)
+- **concise** - Found in 3 file(s)
+- **correct** - Found in 3 file(s)
+- **correctness** - Found in 1 file(s)
+- **could** - Found in 1 file(s)
+- **curated** - Found in 1 file(s)
+- **cursorrules** - Found in 1 file(s)
+
+### D
+
+- **Debugging** - Found in 1 file(s)
+- **Defines** - Found in 1 file(s)
+- **Design** - Found in 1 file(s)
+- **Develop** - Found in 1 file(s)
+- **Dynamic** - Found in 1 file(s)
+- **date** - Found in 2 file(s)
+- **debugging** - Found in 1 file(s)
+- **defines** - Found in 1 file(s)
+- **deployment** - Found in 1 file(s)
+- **deployments** - Found in 1 file(s)
+- **describe** - Found in 2 file(s)
+- **description** - Found in 3 file(s)
+- **detail** - Found in 2 file(s)
+- **detailed** - Found in 1 file(s)
+- **developers** - Found in 1 file(s)
+- **development** - Found in 1 file(s)
+- **directory** - Found in 1 file(s)
+- **don** - Found in 1 file(s)
+- **downloadable** - Found in 1 file(s)
+
+### E
+
+- **Establish** - Found in 1 file(s)
+- **each** - Found in 1 file(s)
+- **efficiency** - Found in 1 file(s)
+- **efficient** - Found in 3 file(s)
+- **emphasizes** - Found in 1 file(s)
+- **emphasizing** - Found in 3 file(s)
+- **enhance** - Found in 1 file(s)
+- **ensure** - Found in 1 file(s)
+- **ensuring** - Found in 2 file(s)
+- **environments** - Found in 1 file(s)
+- **especially** - Found in 1 file(s)
+- **examples** - Found in 1 file(s)
+- **exchange** - Found in 1 file(s)
+- **exercises** - Found in 1 file(s)
+- **expert** - Found in 2 file(s)
+- **explanations** - Found in 1 file(s)
+
+### F
+
+- **First** - Found in 2 file(s)
+- **Focus** - Found in 2 file(s)
+- **Follow** - Found in 2 file(s)
+- **Fully** - Found in 2 file(s)
+- **factual** - Found in 2 file(s)
+- **feedback** - Found in 1 file(s)
+- **file** - Found in 3 file(s)
+- **flaws** - Found in 1 file(s)
+- **focus** - Found in 1 file(s)
+- **focused** - Found in 1 file(s)
+- **focuses** - Found in 2 file(s)
+- **focusing** - Found in 1 file(s)
+- **following** - Found in 1 file(s)
+- **fostering** - Found in 1 file(s)
+- **frameworks** - Found in 3 file(s)
+- **free** - Found in 3 file(s)
+- **fully** - Found in 2 file(s)
+- **functional** - Found in 3 file(s)
+- **functionality** - Found in 2 file(s)
+
+### G
+
+- **Generator** - Found in 1 file(s)
+- **Guidelines** - Found in 1 file(s)
+- **general** - Found in 1 file(s)
+- **generates** - Found in 1 file(s)
+- **genius** - Found in 2 file(s)
+- **globs** - Found in 3 file(s)
+- **great** - Found in 2 file(s)
+- **guessing** - Found in 2 file(s)
+- **guidelines** - Found in 1 file(s)
+- **guides** - Found in 1 file(s)
+
+### H
+
+- **help** - Found in 1 file(s)
+- **honest** - Found in 1 file(s)
+- **hosted** - Found in 2 file(s)
+- **hosting** - Found in 1 file(s)
+- **hosts** - Found in 1 file(s)
+- **how** - Found in 1 file(s)
+
+### I
+
+- **Interactive** - Found in 1 file(s)
+- **implement** - Found in 2 file(s)
+- **implementation** - Found in 1 file(s)
+- **improvements** - Found in 1 file(s)
+- **include** - Found in 1 file(s)
+- **incomplete** - Found in 1 file(s)
+- **input** - Found in 1 file(s)
+- **instead** - Found in 2 file(s)
+- **instructions** - Found in 2 file(s)
+- **interactive** - Found in 1 file(s)
+- **issues** - Found in 1 file(s)
+- **its** - Found in 1 file(s)
+
+### J
+
+- **JavaScript** - Found in 3 file(s)
+- **jsx** - Found in 1 file(s)
+
+### K
+
+- **know** - Found in 2 file(s)
+- **knowledge** - Found in 1 file(s)
+
+### L
+
+- **Launch** - Found in 1 file(s)
+- **Leave** - Found in 2 file(s)
+- **Library** - Found in 1 file(s)
+- **latest** - Found in 3 file(s)
+- **learners** - Found in 1 file(s)
+- **leaving** - Found in 1 file(s)
+- **letter** - Found in 2 file(s)
+- **leverage** - Found in 1 file(s)
+- **leveraging** - Found in 1 file(s)
+- **libraries** - Found in 3 file(s)
+- **library** - Found in 1 file(s)
+- **lightweight** - Found in 1 file(s)
+- **like** - Found in 1 file(s)
+
+### M
+
+- **Make** - Found in 2 file(s)
+- **Minimize** - Found in 2 file(s)
+- **making** - Found in 1 file(s)
+- **might** - Found in 2 file(s)
+- **minimalism** - Found in 1 file(s)
+- **missing** - Found in 2 file(s)
+- **modern** - Found in 2 file(s)
+
+### N
+
+- **Next** - Found in 4 file(s)
+- **NextJS** - Found in 3 file(s)
+- **names** - Found in 2 file(s)
+- **neccessary** - Found in 2 file(s)
+- **necessary** - Found in 2 file(s)
+- **never** - Found in 2 file(s)
+- **not** - Found in 2 file(s)
+
+### O
+
+- **Offer** - Found in 1 file(s)
+- **Only** - Found in 2 file(s)
+- **Overview** - Found in 1 file(s)
+- **Overview of .cursorrules prompt** - Found in 1 file(s)
+- **offering** - Found in 1 file(s)
+- **offers** - Found in 1 file(s)
+- **online** - Found in 1 file(s)
+- **only** - Found in 2 file(s)
+- **operational** - Found in 1 file(s)
+- **other** - Found in 2 file(s)
+- **out** - Found in 2 file(s)
+- **over** - Found in 3 file(s)
+- **overall** - Found in 1 file(s)
+
+### P
+
+- **Pages** - Found in 1 file(s)
+- **Platform** - Found in 1 file(s)
+- **Powered** - Found in 1 file(s)
+- **Problem** - Found in 1 file(s)
+- **pages** - Found in 3 file(s)
+- **particularly** - Found in 1 file(s)
+- **peer** - Found in 1 file(s)
+- **performance** - Found in 1 file(s)
+- **performant** - Found in 4 file(s)
+- **pieces** - Found in 2 file(s)
+- **pitfalls** - Found in 1 file(s)
+- **placeholders** - Found in 2 file(s)
+- **plan** - Found in 2 file(s)
+- **planning** - Found in 2 file(s)
+- **platform** - Found in 1 file(s)
+- **platforms** - Found in 1 file(s)
+- **popular** - Found in 2 file(s)
+- **potential** - Found in 1 file(s)
+- **practical** - Found in 1 file(s)
+- **practices** - Found in 1 file(s)
+- **present** - Found in 1 file(s)
+- **primarily** - Found in 2 file(s)
+- **prioritizing** - Found in 1 file(s)
+- **problems** - Found in 1 file(s)
+- **producing** - Found in 2 file(s)
+- **programming** - Found in 3 file(s)
+- **project** - Found in 3 file(s)
+- **projects** - Found in 1 file(s)
+- **prompt** - Found in 1 file(s)
+- **prose** - Found in 2 file(s)
+- **provide** - Found in 4 file(s)
+- **providing** - Found in 1 file(s)
+- **pseudocode** - Found in 3 file(s)
+
+### Q
+
+- **quality** - Found in 1 file(s)
+
+### R
+
+- **React** - Found in 3 file(s)
+- **React NextJS UI development .cursorrules prompt file** - Found in 1 file(s)
+- **Readable** - Found in 1 file(s)
+- **Replit** - Found in 3 file(s)
+- **Review** - Found in 1 file(s)
+- **Rewrite** - Found in 2 file(s)
+- **Router** - Found in 3 file(s)
+- **readability** - Found in 3 file(s)
+- **readable** - Found in 3 file(s)
+- **ready** - Found in 1 file(s)
+- **real** - Found in 1 file(s)
+- **reasoning** - Found in 3 file(s)
+- **reference** - Found in 2 file(s)
+- **reflect** - Found in 1 file(s)
+- **regularly** - Found in 1 file(s)
+- **related** - Found in 1 file(s)
+- **requested** - Found in 2 file(s)
+- **requirements** - Found in 3 file(s)
+- **review** - Found in 1 file(s)
+- **reviewing** - Found in 1 file(s)
+- **router** - Found in 4 file(s)
+- **rules** - Found in 1 file(s)
+- **run** - Found in 1 file(s)
+
+### S
+
+- **Secure** - Found in 1 file(s)
+- **Sets** - Found in 1 file(s)
+- **Snippet** - Found in 1 file(s)
+- **Solving** - Found in 1 file(s)
+- **Specific** - Found in 1 file(s)
+- **Synopsis** - Found in 1 file(s)
+- **say** - Found in 2 file(s)
+- **scope** - Found in 1 file(s)
+- **secure** - Found in 3 file(s)
+- **security** - Found in 1 file(s)
+- **service** - Found in 1 file(s)
+- **set** - Found in 1 file(s)
+- **should** - Found in 1 file(s)
+- **showcase** - Found in 1 file(s)
+- **site** - Found in 1 file(s)
+- **smoothly** - Found in 1 file(s)
+- **snippets** - Found in 1 file(s)
+- **solutions** - Found in 1 file(s)
+- **specializing** - Found in 1 file(s)
+- **specifically** - Found in 1 file(s)
+- **step** - Found in 3 file(s)
+- **stresses** - Found in 1 file(s)
+- **strictly** - Found in 1 file(s)
+- **submit** - Found in 1 file(s)
+- **such** - Found in 2 file(s)
+- **suggest** - Found in 3 file(s)
+- **sure** - Found in 2 file(s)
+
+### T
+
+- **Thesing** - Found in 1 file(s)
+- **This** - Found in 4 file(s)
+- **Tool** - Found in 1 file(s)
+- **Tutorial** - Found in 1 file(s)
+- **task** - Found in 2 file(s)
+- **tasked** - Found in 1 file(s)
+- **that** - Found in 3 file(s)
+- **their** - Found in 1 file(s)
+- **then** - Found in 2 file(s)
+- **there** - Found in 2 file(s)
+- **think** - Found in 3 file(s)
+- **thoughtful** - Found in 2 file(s)
+- **through** - Found in 1 file(s)
+- **time** - Found in 1 file(s)
+- **todo** - Found in 2 file(s)
+- **tone** - Found in 1 file(s)
+- **tool** - Found in 1 file(s)
+- **transformations** - Found in 1 file(s)
+- **tsx** - Found in 1 file(s)
+- **tutorials** - Found in 1 file(s)
+
+### U
+
+- **updated** - Found in 1 file(s)
+- **usage** - Found in 1 file(s)
+- **use** - Found in 2 file(s)
+- **user** - Found in 2 file(s)
+- **users** - Found in 1 file(s)
+- **uses** - Found in 2 file(s)
+- **using** - Found in 3 file(s)
+
+### V
+
+- **Validator** - Found in 1 file(s)
+- **Vercel** - Found in 3 file(s)
+- **Version** - Found in 1 file(s)
+- **various** - Found in 1 file(s)
+- **verify** - Found in 1 file(s)
+- **versions** - Found in 3 file(s)
+
+### W
+
+- **Website** - Found in 1 file(s)
+- **What** - Found in 1 file(s)
+- **What you can build** - Found in 1 file(s)
+- **Workshop** - Found in 1 file(s)
+- **web** - Found in 1 file(s)
+- **website** - Found in 1 file(s)
+- **well** - Found in 2 file(s)
+- **what** - Found in 2 file(s)
+- **where** - Found in 1 file(s)
+- **within** - Found in 1 file(s)
+- **without** - Found in 1 file(s)
+- **working** - Found in 2 file(s)
+- **workshops** - Found in 1 file(s)
+- **would** - Found in 1 file(s)
+- **write** - Found in 3 file(s)
+- **writing** - Found in 1 file(s)
+- **written** - Found in 2 file(s)
+
+### Y
+
+- **You** - Found in 2 file(s)
+- **you** - Found in 3 file(s)
+- **your** - Found in 3 file(s)
+
+---
+
+*Keywords aggregated from all files in this folder.*

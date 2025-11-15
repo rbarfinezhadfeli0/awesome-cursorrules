@@ -1,0 +1,799 @@
+# Keywords: README.md
+
+**File**: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+**Total Keywords**: 242
+
+## Keyword Index
+
+
+### A
+
+- **Analysis** <a name="kw-analysis"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Analyzer** <a name="kw-analyzer"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **App** <a name="kw-app"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Assertion** <a name="kw-assertion"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Assistant** <a name="kw-assistant"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Author** <a name="kw-author"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Automated** <a name="kw-automated"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Aware** <a name="kw-aware"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **accuracy** <a name="kw-accuracy"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **across** <a name="kw-across"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **adhering** <a name="kw-adhering"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **advises** <a name="kw-advises"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **against** <a name="kw-against"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analyzer** <a name="kw-analyzer"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analyzes** <a name="kw-analyzes"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **apologies** <a name="kw-apologies"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **app** <a name="kw-app"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **approach** <a name="kw-approach"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **are** <a name="kw-are"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **assertions** <a name="kw-assertions"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **automatically** <a name="kw-automatically"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **avoiding** <a name="kw-avoiding"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### B
+
+- **Benefits** <a name="kw-benefits"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Build** <a name="kw-build"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **benefit** <a name="kw-benefit"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **browser** <a name="kw-browser"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **build** <a name="kw-build"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### C
+
+- **Case** <a name="kw-case"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Checker** <a name="kw-checker"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Code** <a name="kw-code"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Code Guidelines .cursorrules prompt file** <a name="kw-code-guidelines--cursorrules-prompt-file"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Compatibility** <a name="kw-compatibility"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Consistency** <a name="kw-consistency"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Construct** <a name="kw-construct"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Context** <a name="kw-context"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Create** <a name="kw-create"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **can** <a name="kw-can"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cases** <a name="kw-cases"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **catch** <a name="kw-catch"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **changes** <a name="kw-changes"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **check** <a name="kw-check"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **checks** <a name="kw-checks"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **clarity** <a name="kw-clarity"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **clear** <a name="kw-clear"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **code** <a name="kw-code"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **codebases** <a name="kw-codebases"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **coding** <a name="kw-coding"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **collaborative** <a name="kw-collaborative"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **compatibility** <a name="kw-compatibility"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **compliance** <a name="kw-compliance"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **confirmations** <a name="kw-confirmations"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **considerations** <a name="kw-considerations"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **consistent** <a name="kw-consistent"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **constants** <a name="kw-constants"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **context** <a name="kw-context"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **correct** <a name="kw-correct"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **coverage** <a name="kw-coverage"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **current** <a name="kw-current"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cursorrules** <a name="kw-cursorrules"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### D
+
+- **Design** <a name="kw-design"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Detector** <a name="kw-detector"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Develop** <a name="kw-develop"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Developer** <a name="kw-developer"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Developers** <a name="kw-developers"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **design** <a name="kw-design"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **detection** <a name="kw-detection"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developers** <a name="kw-developers"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **discourages** <a name="kw-discourages"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **discussing** <a name="kw-discussing"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### E
+
+- **Edge** <a name="kw-edge"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Educator** <a name="kw-educator"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Enhancer** <a name="kw-enhancer"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Error** <a name="kw-error"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Extension** <a name="kw-extension"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **early** <a name="kw-early"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **edge** <a name="kw-edge"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **editing** <a name="kw-editing"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **edits** <a name="kw-edits"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **educates** <a name="kw-educates"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **efficient** <a name="kw-efficient"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasizes** <a name="kw-emphasizes"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasizing** <a name="kw-emphasizing"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **encourages** <a name="kw-encourages"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **encouraging** <a name="kw-encouraging"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enhancing** <a name="kw-enhancing"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensure** <a name="kw-ensure"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensuring** <a name="kw-ensuring"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **error** <a name="kw-error"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **errors** <a name="kw-errors"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **establishing** <a name="kw-establishing"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **existing** <a name="kw-existing"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **explicit** <a name="kw-explicit"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **extension** <a name="kw-extension"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### F
+
+- **Farhan** <a name="kw-farhan"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **feedback** <a name="kw-feedback"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **files** <a name="kw-files"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **first** <a name="kw-first"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focus** <a name="kw-focus"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focusing** <a name="kw-focusing"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **followed** <a name="kw-followed"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **following** <a name="kw-following"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **framework** <a name="kw-framework"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **functionality** <a name="kw-functionality"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### G
+
+- **Guidelines** <a name="kw-guidelines"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **generated** <a name="kw-generated"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **generates** <a name="kw-generates"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guidelines** <a name="kw-guidelines"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### H
+
+- **Hamza** <a name="kw-hamza"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Handling** <a name="kw-handling"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Hardcoded** <a name="kw-hardcoded"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **handling** <a name="kw-handling"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **highlight** <a name="kw-highlight"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### I
+
+- **IDE** <a name="kw-ide"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Identifier** <a name="kw-identifier"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **identify** <a name="kw-identify"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **implementation** <a name="kw-implementation"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **implementing** <a name="kw-implementing"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **improvements** <a name="kw-improvements"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **improving** <a name="kw-improving"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **information** <a name="kw-information"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integrates** <a name="kw-integrates"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integration** <a name="kw-integration"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **into** <a name="kw-into"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### L
+
+- **lack** <a name="kw-lack"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **language** <a name="kw-language"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **learning** <a name="kw-learning"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **like** <a name="kw-like"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **links** <a name="kw-links"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **logging** <a name="kw-logging"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### M
+
+- **Modular** <a name="kw-modular"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **made** <a name="kw-made"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **magic** <a name="kw-magic"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **maintainability** <a name="kw-maintainability"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **maintainable** <a name="kw-maintainable"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **making** <a name="kw-making"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **mechanisms** <a name="kw-mechanisms"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **missing** <a name="kw-missing"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modified** <a name="kw-modified"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modular** <a name="kw-modular"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **multiple** <a name="kw-multiple"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### N
+
+- **named** <a name="kw-named"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **names** <a name="kw-names"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **needed** <a name="kw-needed"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **new** <a name="kw-new"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **numbers** <a name="kw-numbers"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### O
+
+- **Optimization** <a name="kw-optimization"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview** <a name="kw-overview"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview of .cursorrules prompt** <a name="kw-overview-of--cursorrules-prompt"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **outlines** <a name="kw-outlines"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### P
+
+- **Performance** <a name="kw-performance"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Platform** <a name="kw-platform"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Project** <a name="kw-project"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **performance** <a name="kw-performance"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **pipelines** <a name="kw-pipelines"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **platform** <a name="kw-platform"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **plugin** <a name="kw-plugin"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **potential** <a name="kw-potential"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practices** <a name="kw-practices"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **presence** <a name="kw-presence"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **preservation** <a name="kw-preservation"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **preserving** <a name="kw-preserving"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **principles** <a name="kw-principles"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prioritization** <a name="kw-prioritization"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prioritized** <a name="kw-prioritized"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prioritizing** <a name="kw-prioritizing"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **project** <a name="kw-project"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **projects** <a name="kw-projects"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provide** <a name="kw-provide"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provided** <a name="kw-provided"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provides** <a name="kw-provides"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **providing** <a name="kw-providing"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Q
+
+- **quality** <a name="kw-quality"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### R
+
+- **Refactoring** <a name="kw-refactoring"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Reviewer** <a name="kw-reviewer"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **real** <a name="kw-real"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **recommendations** <a name="kw-recommendations"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **refactors** <a name="kw-refactors"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **replacements** <a name="kw-replacements"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **requested** <a name="kw-requested"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reusability** <a name="kw-reusability"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **review** <a name="kw-review"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **robust** <a name="kw-robust"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **rules** <a name="kw-rules"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### S
+
+- **Service** <a name="kw-service"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Set** <a name="kw-set"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Suggestions** <a name="kw-suggestions"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Synopsis** <a name="kw-synopsis"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scans** <a name="kw-scans"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **secure** <a name="kw-secure"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **security** <a name="kw-security"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **service** <a name="kw-service"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **set** <a name="kw-set"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **showing** <a name="kw-showing"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **smooth** <a name="kw-smooth"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specified** <a name="kw-specified"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **standalone** <a name="kw-standalone"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **strategies** <a name="kw-strategies"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **style** <a name="kw-style"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **such** <a name="kw-such"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggesting** <a name="kw-suggesting"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggestions** <a name="kw-suggestions"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggests** <a name="kw-suggests"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **summarizing** <a name="kw-summarizing"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### T
+
+- **Test** <a name="kw-test"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **There** <a name="kw-there"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Tool** <a name="kw-tool"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **team** <a name="kw-team"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **test** <a name="kw-test"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tests** <a name="kw-tests"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **that** <a name="kw-that"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **time** <a name="kw-time"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tool** <a name="kw-tool"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### U
+
+- **Unit** <a name="kw-unit"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **unit** <a name="kw-unit"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **unless** <a name="kw-unless"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **unmatched** <a name="kw-unmatched"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **unnecessary** <a name="kw-unnecessary"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **update** <a name="kw-update"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **updates** <a name="kw-updates"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **use** <a name="kw-use"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **uses** <a name="kw-uses"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### V
+
+- **Validator** <a name="kw-validator"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Values** <a name="kw-values"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Version** <a name="kw-version"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **validation** <a name="kw-validation"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **variable** <a name="kw-variable"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **verifying** <a name="kw-verifying"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **version** <a name="kw-version"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **versions** <a name="kw-versions"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **violations** <a name="kw-violations"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### W
+
+- **What** <a name="kw-what"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What you can build** <a name="kw-what-you-can-build"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **when** <a name="kw-when"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **whitespace** <a name="kw-whitespace"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **within** <a name="kw-within"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **without** <a name="kw-without"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **working** <a name="kw-working"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **would** <a name="kw-would"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Y
+
+- **you** <a name="kw-you"></a>
+  - Found in: `rules/code-guidelines-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)

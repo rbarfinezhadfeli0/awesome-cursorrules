@@ -1,0 +1,892 @@
+# Keywords: README.md
+
+**File**: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+**Total Keywords**: 273
+
+## Keyword Index
+
+
+### A
+
+- **APIs** <a name="kw-apis"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Aggregator** <a name="kw-aggregator"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **App** <a name="kw-app"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Aravindh** <a name="kw-aravindh"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Author** <a name="kw-author"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Axios** <a name="kw-axios"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **access** <a name="kw-access"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **account** <a name="kw-account"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **accurate** <a name="kw-accurate"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **accurately** <a name="kw-accurately"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **add** <a name="kw-add"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **additional** <a name="kw-additional"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **aggregator** <a name="kw-aggregator"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **aid** <a name="kw-aid"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **algorithms** <a name="kw-algorithms"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allowing** <a name="kw-allowing"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allows** <a name="kw-allows"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **also** <a name="kw-also"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **any** <a name="kw-any"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **app** <a name="kw-app"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **application** <a name="kw-application"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **applications** <a name="kw-applications"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **architecture** <a name="kw-architecture"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **articles** <a name="kw-articles"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **authentication** <a name="kw-authentication"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### B
+
+- **Benefits** <a name="kw-benefits"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Build** <a name="kw-build"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **backend** <a name="kw-backend"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **background** <a name="kw-background"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **based** <a name="kw-based"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **basic** <a name="kw-basic"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **benefit** <a name="kw-benefit"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **best** <a name="kw-best"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **browsing** <a name="kw-browsing"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **build** <a name="kw-build"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **building** <a name="kw-building"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### C
+
+- **Create** <a name="kw-create"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Cross** <a name="kw-cross"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Customizable** <a name="kw-customizable"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **calculations** <a name="kw-calculations"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **calendar** <a name="kw-calendar"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **can** <a name="kw-can"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **capabilities** <a name="kw-capabilities"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **clean** <a name="kw-clean"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **coding** <a name="kw-coding"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **communication** <a name="kw-communication"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **component** <a name="kw-component"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **components** <a name="kw-components"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **consulting** <a name="kw-consulting"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **content** <a name="kw-content"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **conventions** <a name="kw-conventions"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **course** <a name="kw-course"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **covers** <a name="kw-covers"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **create** <a name="kw-create"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **creating** <a name="kw-creating"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cross** <a name="kw-cross"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cursorrules** <a name="kw-cursorrules"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **customize** <a name="kw-customize"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### D
+
+- **Dependencies** <a name="kw-dependencies"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Design** <a name="kw-design"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Desktop** <a name="kw-desktop"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Develop** <a name="kw-develop"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Developers** <a name="kw-developers"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Document** <a name="kw-document"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dashboard** <a name="kw-dashboard"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **data** <a name="kw-data"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **databases** <a name="kw-databases"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **decrypt** <a name="kw-decrypt"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **delivery** <a name="kw-delivery"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **deployment** <a name="kw-deployment"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **desktop** <a name="kw-desktop"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developers** <a name="kw-developers"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **development** <a name="kw-development"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **device** <a name="kw-device"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dietary** <a name="kw-dietary"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **document** <a name="kw-document"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **documentation** <a name="kw-documentation"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dynamic** <a name="kw-dynamic"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dynamically** <a name="kw-dynamically"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### E
+
+- **Editor** <a name="kw-editor"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Encryption** <a name="kw-encryption"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **editing** <a name="kw-editing"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **efficient** <a name="kw-efficient"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **efficiently** <a name="kw-efficiently"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **elements** <a name="kw-elements"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasis** <a name="kw-emphasis"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasizes** <a name="kw-emphasizes"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enabling** <a name="kw-enabling"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **encrypt** <a name="kw-encrypt"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **encryption** <a name="kw-encryption"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **end** <a name="kw-end"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enforcing** <a name="kw-enforcing"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **engaging** <a name="kw-engaging"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enhancement** <a name="kw-enhancement"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensure** <a name="kw-ensure"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensures** <a name="kw-ensures"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensuring** <a name="kw-ensuring"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **exercise** <a name="kw-exercise"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **external** <a name="kw-external"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### F
+
+- **File** <a name="kw-file"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Finance** <a name="kw-finance"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Fitness** <a name="kw-fitness"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **features** <a name="kw-features"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **feeds** <a name="kw-feeds"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **fetching** <a name="kw-fetching"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **files** <a name="kw-files"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **finance** <a name="kw-finance"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **financial** <a name="kw-financial"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **fitness** <a name="kw-fitness"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focus** <a name="kw-focus"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **friendly** <a name="kw-friendly"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **front** <a name="kw-front"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **functionality** <a name="kw-functionality"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### G
+
+- **Guide** <a name="kw-guide"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guidelines** <a name="kw-guidelines"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### H
+
+- **HTTPS** <a name="kw-https"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Health** <a name="kw-health"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **handle** <a name="kw-handle"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **handles** <a name="kw-handles"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **handling** <a name="kw-handling"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **health** <a name="kw-health"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### I
+
+- **IPC** <a name="kw-ipc"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Implement** <a name="kw-implement"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Include** <a name="kw-include"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **implement** <a name="kw-implement"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **include** <a name="kw-include"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **insights** <a name="kw-insights"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integrates** <a name="kw-integrates"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integration** <a name="kw-integration"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interface** <a name="kw-interface"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **intuitive** <a name="kw-intuitive"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### K
+
+- **key** <a name="kw-key"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### L
+
+- **Learning** <a name="kw-learning"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Leverage** <a name="kw-leverage"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Local** <a name="kw-local"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **learning** <a name="kw-learning"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **lets** <a name="kw-lets"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **leverage** <a name="kw-leverage"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **leverages** <a name="kw-leverages"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **libraries** <a name="kw-libraries"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **like** <a name="kw-like"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **local** <a name="kw-local"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **log** <a name="kw-log"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### M
+
+- **Management** <a name="kw-management"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Manager** <a name="kw-manager"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Marimuthu** <a name="kw-marimuthu"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **management** <a name="kw-management"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **manager** <a name="kw-manager"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **manages** <a name="kw-manages"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **managing** <a name="kw-managing"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **markdown** <a name="kw-markdown"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **measures** <a name="kw-measures"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **metadata** <a name="kw-metadata"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **metrics** <a name="kw-metrics"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **models** <a name="kw-models"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modular** <a name="kw-modular"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### N
+
+- **News** <a name="kw-news"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Note** <a name="kw-note"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **native** <a name="kw-native"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **nature** <a name="kw-nature"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **necessary** <a name="kw-necessary"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **news** <a name="kw-news"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **note** <a name="kw-note"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **notes** <a name="kw-notes"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **notifications** <a name="kw-notifications"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### O
+
+- **Organizer** <a name="kw-organizer"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview** <a name="kw-overview"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview of .cursorrules prompt** <a name="kw-overview-of--cursorrules-prompt"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **offers** <a name="kw-offers"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **official** <a name="kw-official"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **offline** <a name="kw-offline"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **online** <a name="kw-online"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimization** <a name="kw-optimization"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **organization** <a name="kw-organization"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **organize** <a name="kw-organize"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **organized** <a name="kw-organized"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **organizing** <a name="kw-organizing"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **outlines** <a name="kw-outlines"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### P
+
+- **Personal** <a name="kw-personal"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Photo** <a name="kw-photo"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Platform** <a name="kw-platform"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Project** <a name="kw-project"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **performance** <a name="kw-performance"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **performant** <a name="kw-performant"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **personal** <a name="kw-personal"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **photo** <a name="kw-photo"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **photos** <a name="kw-photos"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **platform** <a name="kw-platform"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practices** <a name="kw-practices"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **preview** <a name="kw-preview"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **principles** <a name="kw-principles"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **privacy** <a name="kw-privacy"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **processes** <a name="kw-processes"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **progress** <a name="kw-progress"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **project** <a name="kw-project"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provide** <a name="kw-provide"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provides** <a name="kw-provides"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### R
+
+- **Recipe** <a name="kw-recipe"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reactive** <a name="kw-reactive"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reactivity** <a name="kw-reactivity"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **real** <a name="kw-real"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **recipe** <a name="kw-recipe"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **recipes** <a name="kw-recipes"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reliable** <a name="kw-reliable"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **responsive** <a name="kw-responsive"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **retrieval** <a name="kw-retrieval"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **rich** <a name="kw-rich"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **robust** <a name="kw-robust"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### S
+
+- **Secure** <a name="kw-secure"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Svelte** <a name="kw-svelte"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Synopsis** <a name="kw-synopsis"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **safe** <a name="kw-safe"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **safety** <a name="kw-safety"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **save** <a name="kw-save"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **seamless** <a name="kw-seamless"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **secure** <a name="kw-secure"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **securely** <a name="kw-securely"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **security** <a name="kw-security"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **sensors** <a name="kw-sensors"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **services** <a name="kw-services"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **settings** <a name="kw-settings"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **simple** <a name="kw-simple"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **smooth** <a name="kw-smooth"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **state** <a name="kw-state"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **storage** <a name="kw-storage"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **strategies** <a name="kw-strategies"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **structure** <a name="kw-structure"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **structuring** <a name="kw-structuring"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **style** <a name="kw-style"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **such** <a name="kw-such"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **support** <a name="kw-support"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **synchronization** <a name="kw-synchronization"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **system** <a name="kw-system"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### T
+
+- **Taking** <a name="kw-taking"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Task** <a name="kw-task"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Tauri** <a name="kw-tauri"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Tauri Svelte TypeScript Guide .cursorrules prompt file** <a name="kw-tauri-svelte-typescript-guide--cursorrules-prompt-file"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **This** <a name="kw-this"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Tool** <a name="kw-tool"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Tracker** <a name="kw-tracker"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **TypeScript** <a name="kw-typescript"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **taking** <a name="kw-taking"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **task** <a name="kw-task"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **testing** <a name="kw-testing"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **that** <a name="kw-that"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **their** <a name="kw-their"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **through** <a name="kw-through"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **time** <a name="kw-time"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tool** <a name="kw-tool"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tracking** <a name="kw-tracking"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **transactions** <a name="kw-transactions"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **type** <a name="kw-type"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **types** <a name="kw-types"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### U
+
+- **Use** <a name="kw-use"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Utilize** <a name="kw-utilize"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **update** <a name="kw-update"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **usage** <a name="kw-usage"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **used** <a name="kw-used"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **user** <a name="kw-user"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **users** <a name="kw-users"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **uses** <a name="kw-uses"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **utilized** <a name="kw-utilized"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **utilizes** <a name="kw-utilizes"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### V
+
+- **Vite** <a name="kw-vite"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **various** <a name="kw-various"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### W
+
+- **What** <a name="kw-what"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What you can build** <a name="kw-what-you-can-build"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **way** <a name="kw-way"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **will** <a name="kw-will"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Y
+
+- **you** <a name="kw-you"></a>
+  - Found in: `rules/tauri-svelte-typescript-guide-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)

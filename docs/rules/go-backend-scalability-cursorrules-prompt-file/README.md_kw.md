@@ -1,0 +1,775 @@
+# Keywords: README.md
+
+**File**: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+**Total Keywords**: 233
+
+## Keyword Index
+
+
+### A
+
+- **API** <a name="kw-api"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Advisor** <a name="kw-advisor"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Analyzer** <a name="kw-analyzer"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Apps** <a name="kw-apps"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Architecture** <a name="kw-architecture"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Assistant** <a name="kw-assistant"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Author** <a name="kw-author"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Automated** <a name="kw-automated"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **according** <a name="kw-according"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **across** <a name="kw-across"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **advice** <a name="kw-advice"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **also** <a name="kw-also"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analysis** <a name="kw-analysis"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analyzes** <a name="kw-analyzes"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **application** <a name="kw-application"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **applications** <a name="kw-applications"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **architecture** <a name="kw-architecture"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **architectures** <a name="kw-architectures"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **areas** <a name="kw-areas"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **assistant** <a name="kw-assistant"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **automated** <a name="kw-automated"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **automatically** <a name="kw-automatically"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### B
+
+- **Backend** <a name="kw-backend"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Balancer** <a name="kw-balancer"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Benefits** <a name="kw-benefits"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Blueprint** <a name="kw-blueprint"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Buffers** <a name="kw-buffers"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **backend** <a name="kw-backend"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **balancers** <a name="kw-balancers"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **based** <a name="kw-based"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **beginning** <a name="kw-beginning"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **best** <a name="kw-best"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **blueprints** <a name="kw-blueprints"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **both** <a name="kw-both"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **bottlenecks** <a name="kw-bottlenecks"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **brokers** <a name="kw-brokers"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **build** <a name="kw-build"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **building** <a name="kw-building"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### C
+
+- **Caching** <a name="kw-caching"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Comprehensive** <a name="kw-comprehensive"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Configuration** <a name="kw-configuration"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Cygan** <a name="kw-cygan"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **caching** <a name="kw-caching"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **can** <a name="kw-can"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cloud** <a name="kw-cloud"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **code** <a name="kw-code"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **complete** <a name="kw-complete"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **concludes** <a name="kw-concludes"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **configurations** <a name="kw-configurations"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **configuring** <a name="kw-configuring"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **considering** <a name="kw-considering"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cursorrules** <a name="kw-cursorrules"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **customized** <a name="kw-customized"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### D
+
+- **Dashboard** <a name="kw-dashboard"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Data** <a name="kw-data"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Database** <a name="kw-database"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Driven** <a name="kw-driven"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dashboard** <a name="kw-dashboard"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **data** <a name="kw-data"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **database** <a name="kw-database"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **databases** <a name="kw-databases"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **defines** <a name="kw-defines"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **deployments** <a name="kw-deployments"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **design** <a name="kw-design"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **detailed** <a name="kw-detailed"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developers** <a name="kw-developers"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **development** <a name="kw-development"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **distribution** <a name="kw-distribution"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### E
+
+- **ease** <a name="kw-ease"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **educational** <a name="kw-educational"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **efficient** <a name="kw-efficient"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasizes** <a name="kw-emphasizes"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **engineering** <a name="kw-engineering"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensuring** <a name="kw-ensuring"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **examples** <a name="kw-examples"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **expertise** <a name="kw-expertise"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **explanations** <a name="kw-explanations"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### F
+
+- **fault** <a name="kw-fault"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focusing** <a name="kw-focusing"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### G
+
+- **Generator** <a name="kw-generator"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Go Backend Scalability .cursorrules prompt file** <a name="kw-go-backend-scalability--cursorrules-prompt-file"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **gRPC** <a name="kw-grpc"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **generates** <a name="kw-generates"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **goals** <a name="kw-goals"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guidance** <a name="kw-guidance"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guide** <a name="kw-guide"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guidelines** <a name="kw-guidelines"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### H
+
+- **handling** <a name="kw-handling"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **hands** <a name="kw-hands"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **help** <a name="kw-help"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **highlighting** <a name="kw-highlighting"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **how** <a name="kw-how"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### I
+
+- **Infrastructure** <a name="kw-infrastructure"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Interactive** <a name="kw-interactive"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **implement** <a name="kw-implement"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **improve** <a name="kw-improve"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **including** <a name="kw-including"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **industry** <a name="kw-industry"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **infrastructure** <a name="kw-infrastructure"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **insights** <a name="kw-insights"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **instructs** <a name="kw-instructs"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integrating** <a name="kw-integrating"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integration** <a name="kw-integration"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interactive** <a name="kw-interactive"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### K
+
+- **Kafka** <a name="kw-kafka"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **key** <a name="kw-key"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### L
+
+- **Load** <a name="kw-load"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **labs** <a name="kw-labs"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **languages** <a name="kw-languages"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **latency** <a name="kw-latency"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **latest** <a name="kw-latest"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **leverage** <a name="kw-leverage"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **like** <a name="kw-like"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **load** <a name="kw-load"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### M
+
+- **Memcached** <a name="kw-memcached"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Microservices** <a name="kw-microservices"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **management** <a name="kw-management"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **message** <a name="kw-message"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **microservices** <a name="kw-microservices"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modifications** <a name="kw-modifications"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **multiple** <a name="kw-multiple"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### N
+
+- **NoSQL** <a name="kw-nosql"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### O
+
+- **Optimization** <a name="kw-optimization"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview** <a name="kw-overview"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview of .cursorrules prompt** <a name="kw-overview-of--cursorrules-prompt"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **offering** <a name="kw-offering"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimal** <a name="kw-optimal"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimization** <a name="kw-optimization"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimizations** <a name="kw-optimizations"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimize** <a name="kw-optimize"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimizing** <a name="kw-optimizing"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **outlines** <a name="kw-outlines"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **outside** <a name="kw-outside"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### P
+
+- **Pair** <a name="kw-pair"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Performance** <a name="kw-performance"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Pipeline** <a name="kw-pipeline"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Planner** <a name="kw-planner"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Profiler** <a name="kw-profiler"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Programming** <a name="kw-programming"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Protocol** <a name="kw-protocol"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **patterns** <a name="kw-patterns"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **performance** <a name="kw-performance"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **performant** <a name="kw-performant"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **pipeline** <a name="kw-pipeline"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **platform** <a name="kw-platform"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **platforms** <a name="kw-platforms"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **points** <a name="kw-points"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practical** <a name="kw-practical"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practices** <a name="kw-practices"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **preferred** <a name="kw-preferred"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **profile** <a name="kw-profile"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **programming** <a name="kw-programming"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **project** <a name="kw-project"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **providers** <a name="kw-providers"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provides** <a name="kw-provides"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **providing** <a name="kw-providing"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Q
+
+- **queries** <a name="kw-queries"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **query** <a name="kw-query"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### R
+
+- **RabbitMQ** <a name="kw-rabbitmq"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Real** <a name="kw-real"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Redis** <a name="kw-redis"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **real** <a name="kw-real"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **recommendations** <a name="kw-recommendations"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **relevant** <a name="kw-relevant"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reliability** <a name="kw-reliability"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **remediation** <a name="kw-remediation"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **requirements** <a name="kw-requirements"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **respond** <a name="kw-respond"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **role** <a name="kw-role"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### S
+
+- **SQL** <a name="kw-sql"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Scalability** <a name="kw-scalability"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Scalable** <a name="kw-scalable"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Security** <a name="kw-security"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Server** <a name="kw-server"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Service** <a name="kw-service"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Side** <a name="kw-side"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Strategy** <a name="kw-strategy"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Suggestion** <a name="kw-suggestion"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Synopsis** <a name="kw-synopsis"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scalability** <a name="kw-scalability"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scalable** <a name="kw-scalable"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scan** <a name="kw-scan"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **schemas** <a name="kw-schemas"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scope** <a name="kw-scope"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **secure** <a name="kw-secure"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **security** <a name="kw-security"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **server** <a name="kw-server"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **service** <a name="kw-service"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **setting** <a name="kw-setting"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **should** <a name="kw-should"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **side** <a name="kw-side"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **software** <a name="kw-software"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **solutions** <a name="kw-solutions"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specializing** <a name="kw-specializing"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specified** <a name="kw-specified"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specifies** <a name="kw-specifies"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **strategies** <a name="kw-strategies"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggest** <a name="kw-suggest"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggesting** <a name="kw-suggesting"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggestions** <a name="kw-suggestions"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **summarizing** <a name="kw-summarizing"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **supporting** <a name="kw-supporting"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### T
+
+- **Time** <a name="kw-time"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Tool** <a name="kw-tool"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tailored** <a name="kw-tailored"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **technologies** <a name="kw-technologies"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **that** <a name="kw-that"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **their** <a name="kw-their"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **this** <a name="kw-this"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **those** <a name="kw-those"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **throughput** <a name="kw-throughput"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tolerant** <a name="kw-tolerant"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tool** <a name="kw-tool"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tools** <a name="kw-tools"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **traffic** <a name="kw-traffic"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tutorials** <a name="kw-tutorials"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### U
+
+- **unclear** <a name="kw-unclear"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **user** <a name="kw-user"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **uses** <a name="kw-uses"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **utilizing** <a name="kw-utilizing"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### V
+
+- **various** <a name="kw-various"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **visualize** <a name="kw-visualize"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **vulnerabilities** <a name="kw-vulnerabilities"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### W
+
+- **What** <a name="kw-what"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What you can build** <a name="kw-what-you-can-build"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Will** <a name="kw-will"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Workshop** <a name="kw-workshop"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **when** <a name="kw-when"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **workshops** <a name="kw-workshops"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **world** <a name="kw-world"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Y
+
+- **you** <a name="kw-you"></a>
+  - Found in: `rules/go-backend-scalability-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)

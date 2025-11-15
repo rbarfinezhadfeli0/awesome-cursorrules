@@ -1,0 +1,970 @@
+# Keywords: general-scala-development-practices.mdc
+
+**File**: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+**Total Keywords**: 298
+
+## Keyword Index
+
+
+### A
+
+- **ADT** <a name="kw-adt"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **APIs** <a name="kw-apis"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **AnyFlatSpec** <a name="kw-anyflatspec"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **Applies** <a name="kw-applies"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **Avoid** <a name="kw-avoid"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **accidental** <a name="kw-accidental"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **adding** <a name="kw-adding"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **adhere** <a name="kw-adhere"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **adopted** <a name="kw-adopted"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **algebraic** <a name="kw-algebraic"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **align** <a name="kw-align"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **allowed** <a name="kw-allowed"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **alternatives** <a name="kw-alternatives"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **always** <a name="kw-always"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **alwaysApply** <a name="kw-alwaysapply"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **any** <a name="kw-any"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **are** <a name="kw-are"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **auto** <a name="kw-auto"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **avoid** <a name="kw-avoid"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+
+### B
+
+- **BUILD** <a name="kw-build"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **Break** <a name="kw-break"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **back** <a name="kw-back"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **based** <a name="kw-based"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **before** <a name="kw-before"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **behaviour** <a name="kw-behaviour"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **belongs** <a name="kw-belongs"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **best** <a name="kw-best"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **blocking** <a name="kw-blocking"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **blocks** <a name="kw-blocks"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **boilerplate** <a name="kw-boilerplate"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **bounce** <a name="kw-bounce"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **boundary** <a name="kw-boundary"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **branch** <a name="kw-branch"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **build** <a name="kw-build"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **business** <a name="kw-business"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+
+### C
+
+- **CLEAN** <a name="kw-clean"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **Catch** <a name="kw-catch"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **Class** <a name="kw-class"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **Constants** <a name="kw-constants"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **Convert** <a name="kw-convert"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **calls** <a name="kw-calls"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **case** <a name="kw-case"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **catch** <a name="kw-catch"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **cats** <a name="kw-cats"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **chains** <a name="kw-chains"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **cheaper** <a name="kw-cheaper"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **checked** <a name="kw-checked"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **class** <a name="kw-class"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **classes** <a name="kw-classes"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **classic** <a name="kw-classic"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **closing** <a name="kw-closing"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **coding** <a name="kw-coding"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **collections** <a name="kw-collections"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **common** <a name="kw-common"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **composable** <a name="kw-composable"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **comprehensions** <a name="kw-comprehensions"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **considered** <a name="kw-considered"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **constant** <a name="kw-constant"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **context** <a name="kw-context"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **convenient** <a name="kw-convenient"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **convert** <a name="kw-convert"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **critical** <a name="kw-critical"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+
+### D
+
+- **DRY** <a name="kw-dry"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **Developer** <a name="kw-developer"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **data** <a name="kw-data"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **debug** <a name="kw-debug"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **dedicated** <a name="kw-dedicated"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **default** <a name="kw-default"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **defensive** <a name="kw-defensive"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **description** <a name="kw-description"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **development** <a name="kw-development"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **digits** <a name="kw-digits"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **domain** <a name="kw-domain"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+
+### E
+
+- **ERROR** <a name="kw-error"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **Either** <a name="kw-either"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **Embrace** <a name="kw-embrace"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **Enums** <a name="kw-enums"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **Exception** <a name="kw-exception"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **Extract** <a name="kw-extract"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **effect** <a name="kw-effect"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **effects** <a name="kw-effects"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **empty** <a name="kw-empty"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **ended** <a name="kw-ended"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **enums** <a name="kw-enums"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **equivalents** <a name="kw-equivalents"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **error** <a name="kw-error"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **every** <a name="kw-every"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **evidence** <a name="kw-evidence"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **exceptions** <a name="kw-exceptions"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **exhaustively** <a name="kw-exhaustively"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **experienced** <a name="kw-experienced"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **explicit** <a name="kw-explicit"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **expressions** <a name="kw-expressions"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **extension** <a name="kw-extension"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+
+### F
+
+- **FEATURES** <a name="kw-features"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **Focus** <a name="kw-focus"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **final** <a name="kw-final"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **finite** <a name="kw-finite"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **first** <a name="kw-first"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **flatMap** <a name="kw-flatmap"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **focusing** <a name="kw-focusing"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **fold** <a name="kw-fold"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **formatting** <a name="kw-formatting"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **forth** <a name="kw-forth"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **functional** <a name="kw-functional"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **functions** <a name="kw-functions"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+
+### G
+
+- **GENERAL** <a name="kw-general"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **Given** <a name="kw-given"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **general** <a name="kw-general"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **given** <a name="kw-given"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **globs** <a name="kw-globs"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+
+### H
+
+- **HANDLING** <a name="kw-handling"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **handle** <a name="kw-handle"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **helpers** <a name="kw-helpers"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **higher** <a name="kw-higher"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+
+### I
+
+- **idiomatic** <a name="kw-idiomatic"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **idioms** <a name="kw-idioms"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **immutable** <a name="kw-immutable"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **imperative** <a name="kw-imperative"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **implicit** <a name="kw-implicit"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **inheritance** <a name="kw-inheritance"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **inside** <a name="kw-inside"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **instead** <a name="kw-instead"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **integration** <a name="kw-integration"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **into** <a name="kw-into"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **invariants** <a name="kw-invariants"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+
+### J
+
+- **Java** <a name="kw-java"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+
+### K
+
+- **KISS** <a name="kw-kiss"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **Kafka** <a name="kw-kafka"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **Keep** <a name="kw-keep"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+
+### L
+
+- **LOC** <a name="kw-loc"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **LOGGING** <a name="kw-logging"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **Leverage** <a name="kw-leverage"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **Logback** <a name="kw-logback"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **large** <a name="kw-large"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **layout** <a name="kw-layout"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **level** <a name="kw-level"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **lists** <a name="kw-lists"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **literals** <a name="kw-literals"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **load** <a name="kw-load"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **log** <a name="kw-log"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **logging** <a name="kw-logging"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **logic** <a name="kw-logic"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **long** <a name="kw-long"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **loops** <a name="kw-loops"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **lowerCamelCase** <a name="kw-lowercamelcase"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+
+### M
+
+- **MODERN** <a name="kw-modern"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **Match** <a name="kw-match"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **Methods** <a name="kw-methods"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **make** <a name="kw-make"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **map** <a name="kw-map"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **match** <a name="kw-match"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **matching** <a name="kw-matching"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **may** <a name="kw-may"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **meaningful** <a name="kw-meaningful"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **member** <a name="kw-member"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **members** <a name="kw-members"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **message** <a name="kw-message"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **methods** <a name="kw-methods"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **minimise** <a name="kw-minimise"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **misuse** <a name="kw-misuse"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **module** <a name="kw-module"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **most** <a name="kw-most"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **must** <a name="kw-must"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **mutability** <a name="kw-mutability"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+
+### N
+
+- **NAMING** <a name="kw-naming"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **NotificationStreamApp** <a name="kw-notificationstreamapp"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **named** <a name="kw-named"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **names** <a name="kw-names"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **nested** <a name="kw-nested"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **never** <a name="kw-never"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **non** <a name="kw-non"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **not** <a name="kw-not"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **nouns** <a name="kw-nouns"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **null** <a name="kw-null"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **numeric** <a name="kw-numeric"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+
+### O
+
+- **Option** <a name="kw-option"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **object** <a name="kw-object"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **off** <a name="kw-off"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **once** <a name="kw-once"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **only** <a name="kw-only"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **opaque** <a name="kw-opaque"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **open** <a name="kw-open"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **order** <a name="kw-order"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **over** <a name="kw-over"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **owns** <a name="kw-owns"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+
+### P
+
+- **PERFORMANCE** <a name="kw-performance"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **PRINCIPLES** <a name="kw-principles"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **Prefer** <a name="kw-prefer"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **Property** <a name="kw-property"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **package** <a name="kw-package"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **parameters** <a name="kw-parameters"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **paths** <a name="kw-paths"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **pattern** <a name="kw-pattern"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **pool** <a name="kw-pool"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **practices** <a name="kw-practices"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **prefer** <a name="kw-prefer"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **primitive** <a name="kw-primitive"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **principles** <a name="kw-principles"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **println** <a name="kw-println"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **private** <a name="kw-private"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **process** <a name="kw-process"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **processing** <a name="kw-processing"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **productKey** <a name="kw-productkey"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **programming** <a name="kw-programming"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **project** <a name="kw-project"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **proven** <a name="kw-proven"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **public** <a name="kw-public"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **pure** <a name="kw-pure"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+
+### R
+
+- **Replace** <a name="kw-replace"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **Resource** <a name="kw-resource"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **required** <a name="kw-required"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **resources** <a name="kw-resources"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+
+### S
+
+- **SAFETY** <a name="kw-safety"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **SCALA** <a name="kw-scala"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **SCREAMING_SNAKE_CASE** <a name="kw-screaming-snake-case"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **SLF4J** <a name="kw-slf4j"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **SOLID** <a name="kw-solid"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **SYNTAX** <a name="kw-syntax"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **Scala** <a name="kw-scala"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **ScalaCheck** <a name="kw-scalacheck"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **ScalaTest** <a name="kw-scalatest"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **Senior** <a name="kw-senior"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **Set** <a name="kw-set"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **Similar** <a name="kw-similar"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **Streams** <a name="kw-streams"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **Symbolic** <a name="kw-symbolic"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **safe** <a name="kw-safe"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **sbt** <a name="kw-sbt"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **scala** <a name="kw-scala"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **scalafmt** <a name="kw-scalafmt"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **sealed** <a name="kw-sealed"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **separated** <a name="kw-separated"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **serde** <a name="kw-serde"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **side** <a name="kw-side"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **simple** <a name="kw-simple"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **small** <a name="kw-small"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **smallest** <a name="kw-smallest"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **specific** <a name="kw-specific"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **standard** <a name="kw-standard"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **standards** <a name="kw-standards"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **static** <a name="kw-static"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **stream** <a name="kw-stream"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **style** <a name="kw-style"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **subproject** <a name="kw-subproject"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **supported** <a name="kw-supported"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **surface** <a name="kw-surface"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **syntax** <a name="kw-syntax"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+
+### T
+
+- **TESTING** <a name="kw-testing"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **Tailored** <a name="kw-tailored"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **Task** <a name="kw-task"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **Then** <a name="kw-then"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **Try** <a name="kw-try"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **task** <a name="kw-task"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **test** <a name="kw-test"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **tests** <a name="kw-tests"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **that** <a name="kw-that"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **them** <a name="kw-them"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **then** <a name="kw-then"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **they** <a name="kw-they"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **thread** <a name="kw-thread"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **timeoutMs** <a name="kw-timeoutms"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **together** <a name="kw-together"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **trait** <a name="kw-trait"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **traits** <a name="kw-traits"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **treat** <a name="kw-treat"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **trivial** <a name="kw-trivial"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **true** <a name="kw-true"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **truly** <a name="kw-truly"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **two** <a name="kw-two"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **type** <a name="kw-type"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **types** <a name="kw-types"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+
+### U
+
+- **UpperCamelCase** <a name="kw-uppercamelcase"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **Use** <a name="kw-use"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **Using** <a name="kw-using"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **unavoidable** <a name="kw-unavoidable"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **underscore** <a name="kw-underscore"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **unless** <a name="kw-unless"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **use** <a name="kw-use"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **uses** <a name="kw-uses"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **util** <a name="kw-util"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+
+### V
+
+- **val** <a name="kw-val"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **vals** <a name="kw-vals"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **var** <a name="kw-var"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **verbs** <a name="kw-verbs"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **violation** <a name="kw-violation"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+
+### W
+
+- **When** <a name="kw-when"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **Where** <a name="kw-where"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **what** <a name="kw-what"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **when** <a name="kw-when"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **where** <a name="kw-where"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **widespread** <a name="kw-widespread"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **wiring** <a name="kw-wiring"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **wrapper** <a name="kw-wrapper"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **wrappers** <a name="kw-wrappers"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+
+### Y
+
+- **YAGNI** <a name="kw-yagni"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)
+- **You** <a name="kw-you"></a>
+  - Found in: `rules/scala-kafka-cursorrules-prompt-file/general-scala-development-practices.mdc`
+  - [View in documentation](./general-scala-development-practices.mdc_docs.md)

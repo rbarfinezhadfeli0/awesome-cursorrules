@@ -1,0 +1,838 @@
+# Keywords: README.md
+
+**File**: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+**Total Keywords**: 254
+
+## Keyword Index
+
+
+### A
+
+- **AceternityUI** <a name="kw-aceternityui"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Additionally** <a name="kw-additionally"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Analyzer** <a name="kw-analyzer"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Animation** <a name="kw-animation"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **App** <a name="kw-app"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Author** <a name="kw-author"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ability** <a name="kw-ability"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **accelerating** <a name="kw-accelerating"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **access** <a name="kw-access"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **aceternityui** <a name="kw-aceternityui"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **additional** <a name="kw-additional"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **advice** <a name="kw-advice"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **affect** <a name="kw-affect"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **alias** <a name="kw-alias"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allowing** <a name="kw-allowing"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **alongside** <a name="kw-alongside"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analyzes** <a name="kw-analyzes"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **animation** <a name="kw-animation"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **animations** <a name="kw-animations"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **app** <a name="kw-app"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **application** <a name="kw-application"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **applications** <a name="kw-applications"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **are** <a name="kw-are"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **authentication** <a name="kw-authentication"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### B
+
+- **Benefits** <a name="kw-benefits"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Builder** <a name="kw-builder"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **backend** <a name="kw-backend"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **based** <a name="kw-based"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **benefit** <a name="kw-benefit"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **best** <a name="kw-best"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **browser** <a name="kw-browser"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **build** <a name="kw-build"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **building** <a name="kw-building"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **built** <a name="kw-built"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **but** <a name="kw-but"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **buy** <a name="kw-buy"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### C
+
+- **CKEditor5** <a name="kw-ckeditor5"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **CSS** <a name="kw-css"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Code** <a name="kw-code"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Component** <a name="kw-component"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Components** <a name="kw-components"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Customizer** <a name="kw-customizer"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **can** <a name="kw-can"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **changes** <a name="kw-changes"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **client** <a name="kw-client"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **code** <a name="kw-code"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **codebase** <a name="kw-codebase"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **codebases** <a name="kw-codebases"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **combine** <a name="kw-combine"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **component** <a name="kw-component"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **components** <a name="kw-components"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **comprehensive** <a name="kw-comprehensive"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **connects** <a name="kw-connects"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **content** <a name="kw-content"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **courses** <a name="kw-courses"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **create** <a name="kw-create"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **created** <a name="kw-created"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **creating** <a name="kw-creating"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **crucial** <a name="kw-crucial"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **curated** <a name="kw-curated"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cursorrules** <a name="kw-cursorrules"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **customizable** <a name="kw-customizable"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **customize** <a name="kw-customize"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **customizing** <a name="kw-customizing"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### D
+
+- **Database** <a name="kw-database"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Developers** <a name="kw-developers"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **database** <a name="kw-database"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **default** <a name="kw-default"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **definitions** <a name="kw-definitions"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dependencies** <a name="kw-dependencies"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **design** <a name="kw-design"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **devDependencies** <a name="kw-devdependencies"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developer** <a name="kw-developer"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developers** <a name="kw-developers"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **development** <a name="kw-development"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **different** <a name="kw-different"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **directly** <a name="kw-directly"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **directory** <a name="kw-directory"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **discovery** <a name="kw-discovery"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **displays** <a name="kw-displays"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **diverse** <a name="kw-diverse"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### E
+
+- **ESLint** <a name="kw-eslint"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Editor** <a name="kw-editor"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **easily** <a name="kw-easily"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **easy** <a name="kw-easy"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **edit** <a name="kw-edit"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **editing** <a name="kw-editing"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **editor** <a name="kw-editor"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **editors** <a name="kw-editors"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **educational** <a name="kw-educational"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **elements** <a name="kw-elements"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasis** <a name="kw-emphasis"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enables** <a name="kw-enables"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **environment** <a name="kw-environment"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **export** <a name="kw-export"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **extension** <a name="kw-extension"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **extensive** <a name="kw-extensive"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### F
+
+- **Finder** <a name="kw-finder"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Framer** <a name="kw-framer"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **facilitates** <a name="kw-facilitates"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focus** <a name="kw-focus"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focused** <a name="kw-focused"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **friendly** <a name="kw-friendly"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### G
+
+- **Generator** <a name="kw-generator"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **graph** <a name="kw-graph"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### H
+
+- **how** <a name="kw-how"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### I
+
+- **Icon** <a name="kw-icon"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **icons** <a name="kw-icons"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **immediate** <a name="kw-immediate"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **implementing** <a name="kw-implementing"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **include** <a name="kw-include"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **included** <a name="kw-included"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **includes** <a name="kw-includes"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **insert** <a name="kw-insert"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integrate** <a name="kw-integrate"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integrated** <a name="kw-integrated"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integrates** <a name="kw-integrates"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integration** <a name="kw-integration"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integrations** <a name="kw-integrations"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interactive** <a name="kw-interactive"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **into** <a name="kw-into"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **isn** <a name="kw-isn"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### K
+
+- **Key** <a name="kw-key"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **knowledge** <a name="kw-knowledge"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### L
+
+- **LaurentP** <a name="kw-laurentp"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Library** <a name="kw-library"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **leverages** <a name="kw-leverages"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **leveraging** <a name="kw-leveraging"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **libraries** <a name="kw-libraries"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **library** <a name="kw-library"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **like** <a name="kw-like"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **listed** <a name="kw-listed"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **lists** <a name="kw-lists"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### M
+
+- **MUI** <a name="kw-mui"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Marketplace** <a name="kw-marketplace"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Material** <a name="kw-material"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Motion** <a name="kw-motion"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **management** <a name="kw-management"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **managing** <a name="kw-managing"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **marketplace** <a name="kw-marketplace"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **material** <a name="kw-material"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **merges** <a name="kw-merges"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **models** <a name="kw-models"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modern** <a name="kw-modern"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modifications** <a name="kw-modifications"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **mui** <a name="kw-mui"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### N
+
+- **Next** <a name="kw-next"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Next.js Material UI Tailwind CSS .cursorrules prompt file** <a name="kw-next-js-material-ui-tailwind-css--cursorrules-prompt-file"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **named** <a name="kw-named"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **needing** <a name="kw-needing"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### O
+
+- **Overview** <a name="kw-overview"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview of .cursorrules prompt** <a name="kw-overview-of--cursorrules-prompt"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **offer** <a name="kw-offer"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **offering** <a name="kw-offering"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **offers** <a name="kw-offers"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **opts** <a name="kw-opts"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **out** <a name="kw-out"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **outlines** <a name="kw-outlines"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### P
+
+- **Portfolio** <a name="kw-portfolio"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Portfolio2** <a name="kw-portfolio2"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **PostCSS** <a name="kw-postcss"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Prisma** <a name="kw-prisma"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **packages** <a name="kw-packages"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **patterns** <a name="kw-patterns"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **personalized** <a name="kw-personalized"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **platform** <a name="kw-platform"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **portfolio** <a name="kw-portfolio"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **portfolios** <a name="kw-portfolios"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practices** <a name="kw-practices"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **preview** <a name="kw-preview"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **project** <a name="kw-project"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **projects** <a name="kw-projects"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provides** <a name="kw-provides"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Q
+
+- **Quality** <a name="kw-quality"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **quality** <a name="kw-quality"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **quick** <a name="kw-quick"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### R
+
+- **React** <a name="kw-react"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Router** <a name="kw-router"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **range** <a name="kw-range"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **real** <a name="kw-real"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **relevant** <a name="kw-relevant"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **resulting** <a name="kw-resulting"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reuse** <a name="kw-reuse"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **rich** <a name="kw-rich"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### S
+
+- **Schema** <a name="kw-schema"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Shadcn** <a name="kw-shadcn"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Styled** <a name="kw-styled"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Synopsis** <a name="kw-synopsis"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **schemas** <a name="kw-schemas"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **seamlessly** <a name="kw-seamlessly"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **search** <a name="kw-search"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **security** <a name="kw-security"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **select** <a name="kw-select"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **sell** <a name="kw-sell"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **sequences** <a name="kw-sequences"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **service** <a name="kw-service"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **set** <a name="kw-set"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **setup** <a name="kw-setup"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **shadcn** <a name="kw-shadcn"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **share** <a name="kw-share"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specific** <a name="kw-specific"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specified** <a name="kw-specified"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specifies** <a name="kw-specifies"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **src** <a name="kw-src"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **strong** <a name="kw-strong"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **structure** <a name="kw-structure"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **stunning** <a name="kw-stunning"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **styled** <a name="kw-styled"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **styles** <a name="kw-styles"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **styling** <a name="kw-styling"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **such** <a name="kw-such"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### T
+
+- **Tailwind** <a name="kw-tailwind"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **TailwindCSS** <a name="kw-tailwindcss"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Template** <a name="kw-template"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Theme** <a name="kw-theme"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Tutorials** <a name="kw-tutorials"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **TypeScript** <a name="kw-typescript"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tailored** <a name="kw-tailored"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **technologies** <a name="kw-technologies"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **templates** <a name="kw-templates"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **test** <a name="kw-test"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **text** <a name="kw-text"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **that** <a name="kw-that"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **their** <a name="kw-their"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **them** <a name="kw-them"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **themes** <a name="kw-themes"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **this** <a name="kw-this"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **time** <a name="kw-time"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tool** <a name="kw-tool"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tutorials** <a name="kw-tutorials"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tweak** <a name="kw-tweak"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **type** <a name="kw-type"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### U
+
+- **Users** <a name="kw-users"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **use** <a name="kw-use"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **used** <a name="kw-used"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **user** <a name="kw-user"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **users** <a name="kw-users"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **utilize** <a name="kw-utilize"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### V
+
+- **Visualizer** <a name="kw-visualizer"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **various** <a name="kw-various"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **visualize** <a name="kw-visualize"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **visually** <a name="kw-visually"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### W
+
+- **What** <a name="kw-what"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What you can build** <a name="kw-what-you-can-build"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **web** <a name="kw-web"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **website** <a name="kw-website"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **where** <a name="kw-where"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **within** <a name="kw-within"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **without** <a name="kw-without"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **would** <a name="kw-would"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Y
+
+- **you** <a name="kw-you"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)

@@ -1,0 +1,742 @@
+# Keywords: README.md
+
+**File**: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+**Total Keywords**: 223
+
+## Keyword Index
+
+
+### A
+
+- **API** <a name="kw-api"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **APIs** <a name="kw-apis"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Additionally** <a name="kw-additionally"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Advanced** <a name="kw-advanced"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Analytics** <a name="kw-analytics"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Author** <a name="kw-author"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Auto** <a name="kw-auto"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **access** <a name="kw-access"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **accessed** <a name="kw-accessed"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **accounts** <a name="kw-accounts"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **across** <a name="kw-across"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **activity** <a name="kw-activity"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **adding** <a name="kw-adding"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **additions** <a name="kw-additions"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **adds** <a name="kw-adds"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **adhering** <a name="kw-adhering"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **admin** <a name="kw-admin"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allowing** <a name="kw-allowing"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analysis** <a name="kw-analysis"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analytics** <a name="kw-analytics"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **automated** <a name="kw-automated"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **automatically** <a name="kw-automatically"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### B
+
+- **Benefits** <a name="kw-benefits"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Build** <a name="kw-build"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Builder** <a name="kw-builder"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **based** <a name="kw-based"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **best** <a name="kw-best"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **block** <a name="kw-block"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **blocks** <a name="kw-blocks"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **build** <a name="kw-build"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **builder** <a name="kw-builder"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### C
+
+- **Content** <a name="kw-content"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Create** <a name="kw-create"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Cryptocurrency** <a name="kw-cryptocurrency"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Custom** <a name="kw-custom"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **campaign** <a name="kw-campaign"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **campaigns** <a name="kw-campaigns"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **can** <a name="kw-can"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cart** <a name="kw-cart"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **client** <a name="kw-client"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **code** <a name="kw-code"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **coding** <a name="kw-coding"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **commerce** <a name="kw-commerce"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **composition** <a name="kw-composition"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **configuring** <a name="kw-configuring"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **connected** <a name="kw-connected"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **connects** <a name="kw-connects"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **consistency** <a name="kw-consistency"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **content** <a name="kw-content"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **create** <a name="kw-create"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **creates** <a name="kw-creates"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cryptocurrency** <a name="kw-cryptocurrency"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cursorrules** <a name="kw-cursorrules"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **custom** <a name="kw-custom"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **customizable** <a name="kw-customizable"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **customization** <a name="kw-customization"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### D
+
+- **Dashboard** <a name="kw-dashboard"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Design** <a name="kw-design"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Develop** <a name="kw-develop"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Dynamic** <a name="kw-dynamic"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dashboard** <a name="kw-dashboard"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **data** <a name="kw-data"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **databases** <a name="kw-databases"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developers** <a name="kw-developers"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developing** <a name="kw-developing"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **directly** <a name="kw-directly"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **display** <a name="kw-display"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **displaying** <a name="kw-displaying"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **displays** <a name="kw-displays"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### E
+
+- **easy** <a name="kw-easy"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ecosystem** <a name="kw-ecosystem"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **editor** <a name="kw-editor"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **email** <a name="kw-email"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasizes** <a name="kw-emphasizes"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **employing** <a name="kw-employing"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enables** <a name="kw-enables"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enabling** <a name="kw-enabling"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **endpoint** <a name="kw-endpoint"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **endpoints** <a name="kw-endpoints"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensuring** <a name="kw-ensuring"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **entries** <a name="kw-entries"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **external** <a name="kw-external"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### F
+
+- **Form** <a name="kw-form"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **fetch** <a name="kw-fetch"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **financial** <a name="kw-financial"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **form** <a name="kw-form"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **forms** <a name="kw-forms"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **functional** <a name="kw-functional"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **functionality** <a name="kw-functionality"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### G
+
+- **GUzzle** <a name="kw-guzzle"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Gutenberg** <a name="kw-gutenberg"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Guzzle** <a name="kw-guzzle"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **graphs** <a name="kw-graphs"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guidelines** <a name="kw-guidelines"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### H
+
+- **HTTP** <a name="kw-http"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Hub** <a name="kw-hub"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **hinting** <a name="kw-hinting"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### I
+
+- **Implement** <a name="kw-implement"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Importer** <a name="kw-importer"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Include** <a name="kw-include"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Integration** <a name="kw-integration"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **importance** <a name="kw-importance"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **imported** <a name="kw-imported"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **imports** <a name="kw-imports"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **improving** <a name="kw-improving"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **includes** <a name="kw-includes"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **inheritance** <a name="kw-inheritance"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **insights** <a name="kw-insights"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integrates** <a name="kw-integrates"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interactions** <a name="kw-interactions"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **introduces** <a name="kw-introduces"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **inventory** <a name="kw-inventory"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### J
+
+- **JavaScript** <a name="kw-javascript"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### L
+
+- **language** <a name="kw-language"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **leveraging** <a name="kw-leveraging"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **listings** <a name="kw-listings"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### M
+
+- **Manager** <a name="kw-manager"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Media** <a name="kw-media"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Multilingual** <a name="kw-multilingual"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **manage** <a name="kw-manage"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **management** <a name="kw-management"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **managing** <a name="kw-managing"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **market** <a name="kw-market"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **media** <a name="kw-media"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **mhsdef** <a name="kw-mhsdef"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **multilingual** <a name="kw-multilingual"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **multiple** <a name="kw-multiple"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### N
+
+- **Newsletter** <a name="kw-newsletter"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **new** <a name="kw-new"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **newsletter** <a name="kw-newsletter"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### O
+
+- **Offer** <a name="kw-offer"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Optimization** <a name="kw-optimization"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview** <a name="kw-overview"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview of .cursorrules prompt** <a name="kw-overview-of--cursorrules-prompt"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **offers** <a name="kw-offers"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimizing** <a name="kw-optimizing"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **options** <a name="kw-options"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **orders** <a name="kw-orders"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **over** <a name="kw-over"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### P
+
+- **PHP** <a name="kw-php"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Plugin** <a name="kw-plugin"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Poster** <a name="kw-poster"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Provide** <a name="kw-provide"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **paradigms** <a name="kw-paradigms"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **party** <a name="kw-party"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **periodically** <a name="kw-periodically"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **personalized** <a name="kw-personalized"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **platforms** <a name="kw-platforms"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **plugin** <a name="kw-plugin"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **post** <a name="kw-post"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **posts** <a name="kw-posts"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practices** <a name="kw-practices"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **preference** <a name="kw-preference"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **presents** <a name="kw-presents"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prices** <a name="kw-prices"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **product** <a name="kw-product"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **products** <a name="kw-products"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **programming** <a name="kw-programming"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **promotes** <a name="kw-promotes"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provides** <a name="kw-provides"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **pulling** <a name="kw-pulling"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### R
+
+- **REST** <a name="kw-rest"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Real** <a name="kw-real"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **readability** <a name="kw-readability"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **real** <a name="kw-real"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **recommendations** <a name="kw-recommendations"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **requests** <a name="kw-requests"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### S
+
+- **SEO** <a name="kw-seo"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Social** <a name="kw-social"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Store** <a name="kw-store"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Submission** <a name="kw-submission"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Syndication** <a name="kw-syndication"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Synopsis** <a name="kw-synopsis"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **saving** <a name="kw-saving"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **schedules** <a name="kw-schedules"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scores** <a name="kw-scores"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **services** <a name="kw-services"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **settings** <a name="kw-settings"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **shares** <a name="kw-shares"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **shopping** <a name="kw-shopping"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **showing** <a name="kw-showing"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **sites** <a name="kw-sites"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **social** <a name="kw-social"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **sources** <a name="kw-sources"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specified** <a name="kw-specified"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **standards** <a name="kw-standards"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **statistics** <a name="kw-statistics"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **stresses** <a name="kw-stresses"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **submits** <a name="kw-submits"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **subscription** <a name="kw-subscription"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggestions** <a name="kw-suggestions"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **syndication** <a name="kw-syndication"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### T
+
+- **Ticker** <a name="kw-ticker"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Time** <a name="kw-time"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Toolkit** <a name="kw-toolkit"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **TypeScript** <a name="kw-typescript"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **that** <a name="kw-that"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **their** <a name="kw-their"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **third** <a name="kw-third"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **through** <a name="kw-through"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ticker** <a name="kw-ticker"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **time** <a name="kw-time"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **translate** <a name="kw-translate"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **translated** <a name="kw-translated"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **translation** <a name="kw-translation"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **type** <a name="kw-type"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### U
+
+- **Utilize** <a name="kw-utilize"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **updates** <a name="kw-updates"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **used** <a name="kw-used"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **users** <a name="kw-users"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **utilizing** <a name="kw-utilizing"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### V
+
+- **various** <a name="kw-various"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **via** <a name="kw-via"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### W
+
+- **What** <a name="kw-what"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What you can build** <a name="kw-what-you-can-build"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **WordPress** <a name="kw-wordpress"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **WordPress PHP Guzzle Gutenberg .cursorrules prompt file** <a name="kw-wordpress-php-guzzle-gutenberg--cursorrules-prompt-file"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **website** <a name="kw-website"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **within** <a name="kw-within"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Y
+
+- **you** <a name="kw-you"></a>
+  - Found in: `rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-/README.md`
+  - [View in documentation](./README.md_docs.md)

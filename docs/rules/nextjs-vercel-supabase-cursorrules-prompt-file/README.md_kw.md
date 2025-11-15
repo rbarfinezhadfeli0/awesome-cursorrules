@@ -1,0 +1,871 @@
+# Keywords: README.md
+
+**File**: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+**Total Keywords**: 264
+
+## Keyword Index
+
+
+### A
+
+- **Additionally** <a name="kw-additionally"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Advisor** <a name="kw-advisor"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Analysts** <a name="kw-analysts"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Analyzer** <a name="kw-analyzer"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Author** <a name="kw-author"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **access** <a name="kw-access"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **adapting** <a name="kw-adapting"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **advice** <a name="kw-advice"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **aim** <a name="kw-aim"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **aimed** <a name="kw-aimed"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allowing** <a name="kw-allowing"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analysis** <a name="kw-analysis"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analysts** <a name="kw-analysts"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analyzes** <a name="kw-analyzes"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **app** <a name="kw-app"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **application** <a name="kw-application"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **apply** <a name="kw-apply"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **around** <a name="kw-around"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **assistant** <a name="kw-assistant"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **assisting** <a name="kw-assisting"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **automating** <a name="kw-automating"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### B
+
+- **BPMN** <a name="kw-bpmn"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Based** <a name="kw-based"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Benefits** <a name="kw-benefits"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Business** <a name="kw-business"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **based** <a name="kw-based"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **best** <a name="kw-best"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **between** <a name="kw-between"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **board** <a name="kw-board"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **bpmn** <a name="kw-bpmn"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **broader** <a name="kw-broader"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **build** <a name="kw-build"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **building** <a name="kw-building"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **business** <a name="kw-business"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### C
+
+- **Career** <a name="kw-career"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Chatbot** <a name="kw-chatbot"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Collaborative** <a name="kw-collaborative"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Community** <a name="kw-community"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Comprehensive** <a name="kw-comprehensive"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Copilot** <a name="kw-copilot"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **can** <a name="kw-can"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **career** <a name="kw-career"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **challenges** <a name="kw-challenges"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **chatbot** <a name="kw-chatbot"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **collaborate** <a name="kw-collaborate"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **collective** <a name="kw-collective"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **community** <a name="kw-community"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **comprehensive** <a name="kw-comprehensive"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **core** <a name="kw-core"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **create** <a name="kw-create"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **creation** <a name="kw-creation"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **critical** <a name="kw-critical"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **current** <a name="kw-current"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cursorrules** <a name="kw-cursorrules"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### D
+
+- **Data** <a name="kw-data"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Devias** <a name="kw-devias"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Document** <a name="kw-document"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **data** <a name="kw-data"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **deliver** <a name="kw-deliver"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **describes** <a name="kw-describes"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **designed** <a name="kw-designed"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developer** <a name="kw-developer"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developers** <a name="kw-developers"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **development** <a name="kw-development"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **diagram** <a name="kw-diagram"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **diagrams** <a name="kw-diagrams"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **digital** <a name="kw-digital"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **discussions** <a name="kw-discussions"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **document** <a name="kw-document"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **documentation** <a name="kw-documentation"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **documents** <a name="kw-documents"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **driven** <a name="kw-driven"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### E
+
+- **Editing** <a name="kw-editing"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Enhancer** <a name="kw-enhancer"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **easy** <a name="kw-easy"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **editing** <a name="kw-editing"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **edits** <a name="kw-edits"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **effects** <a name="kw-effects"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **efficient** <a name="kw-efficient"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasized** <a name="kw-emphasized"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **employee** <a name="kw-employee"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **encompasses** <a name="kw-encompasses"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **engage** <a name="kw-engage"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **engagement** <a name="kw-engagement"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enhancements** <a name="kw-enhancements"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enhances** <a name="kw-enhances"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensuring** <a name="kw-ensuring"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### F
+
+- **Flowchart** <a name="kw-flowchart"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **feature** <a name="kw-feature"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **features** <a name="kw-features"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **featuring** <a name="kw-featuring"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **feedback** <a name="kw-feedback"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **flowcharts** <a name="kw-flowcharts"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **folder** <a name="kw-folder"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **formats** <a name="kw-formats"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **fostering** <a name="kw-fostering"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **foundation** <a name="kw-foundation"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **friendly** <a name="kw-friendly"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### G
+
+- **Generator** <a name="kw-generator"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **generated** <a name="kw-generated"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **growth** <a name="kw-growth"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guidance** <a name="kw-guidance"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guides** <a name="kw-guides"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### H
+
+- **History** <a name="kw-history"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **handbooks** <a name="kw-handbooks"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **helping** <a name="kw-helping"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **hierarchical** <a name="kw-hierarchical"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **hierarchy** <a name="kw-hierarchy"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **history** <a name="kw-history"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **hub** <a name="kw-hub"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### I
+
+- **Integrated** <a name="kw-integrated"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Interaction** <a name="kw-interaction"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ideal** <a name="kw-ideal"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **identify** <a name="kw-identify"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **improve** <a name="kw-improve"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **improvements** <a name="kw-improvements"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **includes** <a name="kw-includes"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **including** <a name="kw-including"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **industry** <a name="kw-industry"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **input** <a name="kw-input"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **inputting** <a name="kw-inputting"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **insights** <a name="kw-insights"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integration** <a name="kw-integration"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integrity** <a name="kw-integrity"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **intelligent** <a name="kw-intelligent"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interaction** <a name="kw-interaction"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interactive** <a name="kw-interactive"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **into** <a name="kw-into"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **intuitive** <a name="kw-intuitive"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **involves** <a name="kw-involves"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **iterate** <a name="kw-iterate"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **iterative** <a name="kw-iterative"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### J
+
+- **JackFinnegan** <a name="kw-jackfinnegan"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **job** <a name="kw-job"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### K
+
+- **knowledge** <a name="kw-knowledge"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### L
+
+- **Library** <a name="kw-library"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **language** <a name="kw-language"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **layout** <a name="kw-layout"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **leverages** <a name="kw-leverages"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **leveraging** <a name="kw-leveraging"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **like** <a name="kw-like"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **listings** <a name="kw-listings"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### M
+
+- **MVP** <a name="kw-mvp"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Minimum** <a name="kw-minimum"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **maintains** <a name="kw-maintains"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **make** <a name="kw-make"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **management** <a name="kw-management"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **missing** <a name="kw-missing"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modifications** <a name="kw-modifications"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modify** <a name="kw-modify"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### N
+
+- **Networking** <a name="kw-networking"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Next** <a name="kw-next"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Next.js Vercel Supabase .cursorrules prompt file** <a name="kw-next-js-vercel-supabase--cursorrules-prompt-file"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **natural** <a name="kw-natural"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **network** <a name="kw-network"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### O
+
+- **Overview** <a name="kw-overview"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview of .cursorrules prompt** <a name="kw-overview-of--cursorrules-prompt"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **online** <a name="kw-online"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **organize** <a name="kw-organize"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **overall** <a name="kw-overall"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### P
+
+- **Platform** <a name="kw-platform"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Powered** <a name="kw-powered"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Product** <a name="kw-product"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **past** <a name="kw-past"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **patterns** <a name="kw-patterns"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **platform** <a name="kw-platform"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **policy** <a name="kw-policy"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **powered** <a name="kw-powered"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practices** <a name="kw-practices"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **primarily** <a name="kw-primarily"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **privacy** <a name="kw-privacy"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **process** <a name="kw-process"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **processes** <a name="kw-processes"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **processing** <a name="kw-processing"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **proficiency** <a name="kw-proficiency"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **profile** <a name="kw-profile"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **project** <a name="kw-project"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **promoting** <a name="kw-promoting"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provide** <a name="kw-provide"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provides** <a name="kw-provides"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **providing** <a name="kw-providing"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Q
+
+- **Query** <a name="kw-query"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **queries** <a name="kw-queries"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### R
+
+- **React** <a name="kw-react"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Requirement** <a name="kw-requirement"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Resources** <a name="kw-resources"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **real** <a name="kw-real"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **receive** <a name="kw-receive"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **recommended** <a name="kw-recommended"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **representations** <a name="kw-representations"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **requirements** <a name="kw-requirements"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **resource** <a name="kw-resource"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **resources** <a name="kw-resources"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### S
+
+- **Secure** <a name="kw-secure"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Sharing** <a name="kw-sharing"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Supabase** <a name="kw-supabase"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Synopsis** <a name="kw-synopsis"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **sections** <a name="kw-sections"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **secure** <a name="kw-secure"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **service** <a name="kw-service"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **share** <a name="kw-share"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **skill** <a name="kw-skill"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specific** <a name="kw-specific"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specifically** <a name="kw-specifically"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **stack** <a name="kw-stack"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **steps** <a name="kw-steps"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **store** <a name="kw-store"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **structural** <a name="kw-structural"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **structure** <a name="kw-structure"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggest** <a name="kw-suggest"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggestion** <a name="kw-suggestion"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggestions** <a name="kw-suggestions"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **supports** <a name="kw-supports"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **system** <a name="kw-system"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### T
+
+- **Tailored** <a name="kw-tailored"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Tanstack** <a name="kw-tanstack"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **This** <a name="kw-this"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Tool** <a name="kw-tool"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Toolkit** <a name="kw-toolkit"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tailored** <a name="kw-tailored"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tasks** <a name="kw-tasks"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **technical** <a name="kw-technical"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **template** <a name="kw-template"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **templates** <a name="kw-templates"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **that** <a name="kw-that"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **their** <a name="kw-their"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **them** <a name="kw-them"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **this** <a name="kw-this"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **through** <a name="kw-through"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **time** <a name="kw-time"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tool** <a name="kw-tool"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tooling** <a name="kw-tooling"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **toolkit** <a name="kw-toolkit"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tools** <a name="kw-tools"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **transition** <a name="kw-transition"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **trends** <a name="kw-trends"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **turns** <a name="kw-turns"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### U
+
+- **understand** <a name="kw-understand"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **upload** <a name="kw-upload"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **uploaded** <a name="kw-uploaded"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **uploading** <a name="kw-uploading"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **user** <a name="kw-user"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **users** <a name="kw-users"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **utilizes** <a name="kw-utilizes"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### V
+
+- **Vault** <a name="kw-vault"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Vercel** <a name="kw-vercel"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Viable** <a name="kw-viable"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Virtual** <a name="kw-virtual"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Visualization** <a name="kw-visualization"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **various** <a name="kw-various"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **viewing** <a name="kw-viewing"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **virality** <a name="kw-virality"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **vision** <a name="kw-vision"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **visual** <a name="kw-visual"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **visualize** <a name="kw-visualize"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### W
+
+- **What** <a name="kw-what"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What you can build** <a name="kw-what-you-can-build"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **web** <a name="kw-web"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **where** <a name="kw-where"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **written** <a name="kw-written"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Y
+
+- **you** <a name="kw-you"></a>
+  - Found in: `rules/nextjs-vercel-supabase-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)

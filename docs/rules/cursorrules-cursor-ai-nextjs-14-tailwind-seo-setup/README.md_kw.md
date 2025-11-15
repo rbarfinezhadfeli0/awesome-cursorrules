@@ -1,0 +1,772 @@
+# Keywords: README.md
+
+**File**: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+**Total Keywords**: 232
+
+## Keyword Index
+
+
+### .
+
+- **.cursorrules Cursor AI Next.js 14 Tailwind SEO setup .cursorrules prompt file** <a name="kw--cursorrules-cursor-ai-next-js-14-tailwind-seo-setup--cursorrules-prompt-file"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### A
+
+- **API** <a name="kw-api"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ARIA** <a name="kw-aria"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Accessibility** <a name="kw-accessibility"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Additionally** <a name="kw-additionally"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Analyzer** <a name="kw-analyzer"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **App** <a name="kw-app"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Apps** <a name="kw-apps"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Audit** <a name="kw-audit"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Author** <a name="kw-author"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Automated** <a name="kw-automated"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **accessibility** <a name="kw-accessibility"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **accessible** <a name="kw-accessible"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **according** <a name="kw-according"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **across** <a name="kw-across"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **adhere** <a name="kw-adhere"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **adherence** <a name="kw-adherence"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **adhering** <a name="kw-adhering"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allowing** <a name="kw-allowing"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allows** <a name="kw-allows"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analyze** <a name="kw-analyze"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analyzes** <a name="kw-analyzes"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **app** <a name="kw-app"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **application** <a name="kw-application"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **applications** <a name="kw-applications"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **architecture** <a name="kw-architecture"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **are** <a name="kw-are"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **areas** <a name="kw-areas"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **audits** <a name="kw-audits"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **automated** <a name="kw-automated"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### B
+
+- **Based** <a name="kw-based"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Benefits** <a name="kw-benefits"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **back** <a name="kw-back"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **based** <a name="kw-based"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **benefit** <a name="kw-benefit"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **best** <a name="kw-best"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **build** <a name="kw-build"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **building** <a name="kw-building"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### C
+
+- **CSS** <a name="kw-css"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Checker** <a name="kw-checker"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Code** <a name="kw-code"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Component** <a name="kw-component"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Converter** <a name="kw-converter"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Cursor** <a name="kw-cursor"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **caching** <a name="kw-caching"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **can** <a name="kw-can"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **certain** <a name="kw-certain"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **check** <a name="kw-check"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **checker** <a name="kw-checker"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **clarity** <a name="kw-clarity"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **classes** <a name="kw-classes"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **client** <a name="kw-client"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **code** <a name="kw-code"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **codes** <a name="kw-codes"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **compliance** <a name="kw-compliance"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **component** <a name="kw-component"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **componentization** <a name="kw-componentization"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **components** <a name="kw-components"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **configurations** <a name="kw-configurations"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **conventions** <a name="kw-conventions"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **convert** <a name="kw-convert"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cover** <a name="kw-cover"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **create** <a name="kw-create"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **creating** <a name="kw-creating"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **creation** <a name="kw-creation"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **curriculum** <a name="kw-curriculum"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cursorrules** <a name="kw-cursorrules"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### D
+
+- **Dashboard** <a name="kw-dashboard"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Data** <a name="kw-data"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Design** <a name="kw-design"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Developers** <a name="kw-developers"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Dynamic** <a name="kw-dynamic"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dashboard** <a name="kw-dashboard"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **data** <a name="kw-data"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **descriptions** <a name="kw-descriptions"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **design** <a name="kw-design"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **designed** <a name="kw-designed"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **designs** <a name="kw-designs"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **detailed** <a name="kw-detailed"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developers** <a name="kw-developers"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **devices** <a name="kw-devices"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### E
+
+- **Educational** <a name="kw-educational"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **efficient** <a name="kw-efficient"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasize** <a name="kw-emphasize"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasizes** <a name="kw-emphasizes"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **employing** <a name="kw-employing"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **engine** <a name="kw-engine"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enhance** <a name="kw-enhance"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enhancements** <a name="kw-enhancements"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensure** <a name="kw-ensure"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensuring** <a name="kw-ensuring"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **equivalent** <a name="kw-equivalent"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **evaluates** <a name="kw-evaluates"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **existing** <a name="kw-existing"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### F
+
+- **Fetching** <a name="kw-fetching"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **fashion** <a name="kw-fashion"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **features** <a name="kw-features"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **feedback** <a name="kw-feedback"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **fetching** <a name="kw-fetching"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **files** <a name="kw-files"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focusing** <a name="kw-focusing"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **formats** <a name="kw-formats"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **formatting** <a name="kw-formatting"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **full** <a name="kw-full"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### G
+
+- **Generator** <a name="kw-generator"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **generating** <a name="kw-generating"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **generation** <a name="kw-generation"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **get** <a name="kw-get"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **give** <a name="kw-give"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guidelines** <a name="kw-guidelines"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### H
+
+- **HTML** <a name="kw-html"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **helps** <a name="kw-helps"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### I
+
+- **immediately** <a name="kw-immediately"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **improve** <a name="kw-improve"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **improvements** <a name="kw-improvements"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **includes** <a name="kw-includes"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **input** <a name="kw-input"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interactive** <a name="kw-interactive"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interface** <a name="kw-interface"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **into** <a name="kw-into"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **intuitive** <a name="kw-intuitive"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### K
+
+- **kr3t3n** <a name="kw-kr3t3n"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### L
+
+- **layouts** <a name="kw-layouts"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **lessons** <a name="kw-lessons"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **like** <a name="kw-like"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **looking** <a name="kw-looking"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### M
+
+- **maintainability** <a name="kw-maintainability"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **management** <a name="kw-management"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **metadata** <a name="kw-metadata"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modern** <a name="kw-modern"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modular** <a name="kw-modular"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### N
+
+- **Next** <a name="kw-next"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### O
+
+- **Optimizer** <a name="kw-optimizer"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview** <a name="kw-overview"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview of .cursorrules prompt** <a name="kw-overview-of--cursorrules-prompt"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **online** <a name="kw-online"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimization** <a name="kw-optimization"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimizations** <a name="kw-optimizations"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimized** <a name="kw-optimized"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **outlines** <a name="kw-outlines"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### P
+
+- **Platform** <a name="kw-platform"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Playground** <a name="kw-playground"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Powered** <a name="kw-powered"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **parallel** <a name="kw-parallel"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **performance** <a name="kw-performance"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **platform** <a name="kw-platform"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **plugin** <a name="kw-plugin"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **popular** <a name="kw-popular"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practices** <a name="kw-practices"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **previewing** <a name="kw-previewing"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **principles** <a name="kw-principles"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **produce** <a name="kw-produce"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **production** <a name="kw-production"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **projects** <a name="kw-projects"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provide** <a name="kw-provide"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provides** <a name="kw-provides"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **providing** <a name="kw-providing"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### R
+
+- **React** <a name="kw-react"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Real** <a name="kw-real"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Responsive** <a name="kw-responsive"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Router** <a name="kw-router"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ready** <a name="kw-ready"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **real** <a name="kw-real"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **rendering** <a name="kw-rendering"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **response** <a name="kw-response"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **responsive** <a name="kw-responsive"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reusable** <a name="kw-reusable"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **routing** <a name="kw-routing"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **rules** <a name="kw-rules"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### S
+
+- **SEO** <a name="kw-seo"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Service** <a name="kw-service"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Snippet** <a name="kw-snippet"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Synopsis** <a name="kw-synopsis"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **safety** <a name="kw-safety"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scans** <a name="kw-scans"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **search** <a name="kw-search"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **semantic** <a name="kw-semantic"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **server** <a name="kw-server"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **service** <a name="kw-service"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **set** <a name="kw-set"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **settings** <a name="kw-settings"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **setup** <a name="kw-setup"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **side** <a name="kw-side"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **sketches** <a name="kw-sketches"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **snippets** <a name="kw-snippets"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specifies** <a name="kw-specifies"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **standards** <a name="kw-standards"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **state** <a name="kw-state"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **strategies** <a name="kw-strategies"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **streaming** <a name="kw-streaming"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **structured** <a name="kw-structured"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **styles** <a name="kw-styles"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **such** <a name="kw-such"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggesting** <a name="kw-suggesting"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggestions** <a name="kw-suggestions"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggests** <a name="kw-suggests"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **syntax** <a name="kw-syntax"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **system** <a name="kw-system"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### T
+
+- **Tailwind** <a name="kw-tailwind"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **This** <a name="kw-this"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **TypeScript** <a name="kw-typescript"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **takes** <a name="kw-takes"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **techniques** <a name="kw-techniques"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **that** <a name="kw-that"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **their** <a name="kw-their"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **them** <a name="kw-them"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **then** <a name="kw-then"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **through** <a name="kw-through"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **time** <a name="kw-time"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tool** <a name="kw-tool"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **track** <a name="kw-track"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **traditional** <a name="kw-traditional"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tutorials** <a name="kw-tutorials"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **type** <a name="kw-type"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### U
+
+- **upload** <a name="kw-upload"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **usage** <a name="kw-usage"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **use** <a name="kw-use"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **users** <a name="kw-users"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### V
+
+- **Visual** <a name="kw-visual"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **various** <a name="kw-various"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **visual** <a name="kw-visual"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### W
+
+- **Web** <a name="kw-web"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What** <a name="kw-what"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What you can build** <a name="kw-what-you-can-build"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **web** <a name="kw-web"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **where** <a name="kw-where"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **which** <a name="kw-which"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **would** <a name="kw-would"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Y
+
+- **you** <a name="kw-you"></a>
+  - Found in: `rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup/README.md`
+  - [View in documentation](./README.md_docs.md)

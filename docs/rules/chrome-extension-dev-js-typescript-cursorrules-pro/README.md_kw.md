@@ -1,0 +1,1078 @@
+# Keywords: README.md
+
+**File**: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+**Total Keywords**: 334
+
+## Keyword Index
+
+
+### A
+
+- **API** <a name="kw-api"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **APIs** <a name="kw-apis"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Activity** <a name="kw-activity"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Aggregator** <a name="kw-aggregator"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Analysis** <a name="kw-analysis"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Analyzer** <a name="kw-analyzer"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Assistant** <a name="kw-assistant"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Author** <a name="kw-author"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Automated** <a name="kw-automated"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **access** <a name="kw-access"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **across** <a name="kw-across"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **activity** <a name="kw-activity"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **addressed** <a name="kw-addressed"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **adhering** <a name="kw-adhering"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ads** <a name="kw-ads"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **advice** <a name="kw-advice"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **advocating** <a name="kw-advocating"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **aggregates** <a name="kw-aggregates"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **alarms** <a name="kw-alarms"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allow** <a name="kw-allow"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allows** <a name="kw-allows"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **also** <a name="kw-also"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analyze** <a name="kw-analyze"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **anonymizing** <a name="kw-anonymizing"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **any** <a name="kw-any"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **appealing** <a name="kw-appealing"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **architecture** <a name="kw-architecture"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **are** <a name="kw-are"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **assistance** <a name="kw-assistance"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **automatically** <a name="kw-automatically"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **aware** <a name="kw-aware"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### B
+
+- **Benefits** <a name="kw-benefits"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Blocker** <a name="kw-blocker"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Bookmark** <a name="kw-bookmark"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Browser** <a name="kw-browser"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Build** <a name="kw-build"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **background** <a name="kw-background"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **based** <a name="kw-based"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **benefit** <a name="kw-benefit"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **best** <a name="kw-best"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **blocked** <a name="kw-blocked"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **blocking** <a name="kw-blocking"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **blocks** <a name="kw-blocks"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **bookmarks** <a name="kw-bookmarks"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **browser** <a name="kw-browser"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **browsers** <a name="kw-browsers"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **build** <a name="kw-build"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **building** <a name="kw-building"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### C
+
+- **CSS** <a name="kw-css"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Checker** <a name="kw-checker"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Chrome** <a name="kw-chrome"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Chrome Extension Dev JS TypeScript .cursorrules prompt file** <a name="kw-chrome-extension-dev-js-typescript--cursorrules-prompt-file"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Contextual** <a name="kw-contextual"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Create** <a name="kw-create"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Cross** <a name="kw-cross"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Customizable** <a name="kw-customizable"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **can** <a name="kw-can"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **categorized** <a name="kw-categorized"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **centric** <a name="kw-centric"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **changes** <a name="kw-changes"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **checking** <a name="kw-checking"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **chrome** <a name="kw-chrome"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **clean** <a name="kw-clean"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **code** <a name="kw-code"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cohesive** <a name="kw-cohesive"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **compatibility** <a name="kw-compatibility"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **components** <a name="kw-components"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **comprehensive** <a name="kw-comprehensive"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **concerns** <a name="kw-concerns"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **concise** <a name="kw-concise"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **configurable** <a name="kw-configurable"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **considerations** <a name="kw-considerations"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **consistency** <a name="kw-consistency"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **content** <a name="kw-content"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **context** <a name="kw-context"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **conventions** <a name="kw-conventions"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **corrections** <a name="kw-corrections"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **could** <a name="kw-could"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **covers** <a name="kw-covers"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **creating** <a name="kw-creating"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cross** <a name="kw-cross"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cursorrules** <a name="kw-cursorrules"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **customize** <a name="kw-customize"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### D
+
+- **Design** <a name="kw-design"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Dev** <a name="kw-dev"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Develop** <a name="kw-develop"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Developers** <a name="kw-developers"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Download** <a name="kw-download"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dashboards** <a name="kw-dashboards"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **data** <a name="kw-data"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **day** <a name="kw-day"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **debugging** <a name="kw-debugging"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **descriptive** <a name="kw-descriptive"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **detect** <a name="kw-detect"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **detects** <a name="kw-detects"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developers** <a name="kw-developers"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **development** <a name="kw-development"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **different** <a name="kw-different"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **directly** <a name="kw-directly"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **distracting** <a name="kw-distracting"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **documentation** <a name="kw-documentation"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **download** <a name="kw-download"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **drag** <a name="kw-drag"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **driven** <a name="kw-driven"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **drop** <a name="kw-drop"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dynamically** <a name="kw-dynamically"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### E
+
+- **Ensure** <a name="kw-ensure"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Extension** <a name="kw-extension"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Extensions** <a name="kw-extensions"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **efficient** <a name="kw-efficient"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **efficiently** <a name="kw-efficiently"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasized** <a name="kw-emphasized"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **employ** <a name="kw-employ"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **encouraged** <a name="kw-encouraged"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensuring** <a name="kw-ensuring"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **errors** <a name="kw-errors"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **event** <a name="kw-event"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **exercises** <a name="kw-exercises"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **extension** <a name="kw-extension"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **extensions** <a name="kw-extensions"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### F
+
+- **Filler** <a name="kw-filler"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Flexbox** <a name="kw-flexbox"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Focus** <a name="kw-focus"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Form** <a name="kw-form"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **features** <a name="kw-features"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **fill** <a name="kw-fill"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focused** <a name="kw-focused"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **folders** <a name="kw-folders"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **follows** <a name="kw-follows"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **format** <a name="kw-format"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **forms** <a name="kw-forms"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **friendly** <a name="kw-friendly"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **functional** <a name="kw-functional"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### G
+
+- **Grammar** <a name="kw-grammar"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Grid** <a name="kw-grid"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **generate** <a name="kw-generate"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **grammar** <a name="kw-grammar"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guidelines** <a name="kw-guidelines"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### H
+
+- **HTML** <a name="kw-html"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **help** <a name="kw-help"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **helps** <a name="kw-helps"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **hide** <a name="kw-hide"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **highlights** <a name="kw-highlights"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **how** <a name="kw-how"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### I
+
+- **Image** <a name="kw-image"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Implement** <a name="kw-implement"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Interactive** <a name="kw-interactive"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **images** <a name="kw-images"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **implement** <a name="kw-implement"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **importance** <a name="kw-importance"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **include** <a name="kw-include"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **included** <a name="kw-included"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **including** <a name="kw-including"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **information** <a name="kw-information"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **input** <a name="kw-input"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **inputs** <a name="kw-inputs"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **insights** <a name="kw-insights"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integrates** <a name="kw-integrates"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interactive** <a name="kw-interactive"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interface** <a name="kw-interface"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **intervals** <a name="kw-intervals"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **into** <a name="kw-into"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **intuitive** <a name="kw-intuitive"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### J
+
+- **JavaScript** <a name="kw-javascript"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### L
+
+- **Language** <a name="kw-language"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Learning** <a name="kw-learning"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Leverage** <a name="kw-leverage"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **List** <a name="kw-list"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **language** <a name="kw-language"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **latest** <a name="kw-latest"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **layout** <a name="kw-layout"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **learning** <a name="kw-learning"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **lessons** <a name="kw-lessons"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **leverage** <a name="kw-leverage"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **like** <a name="kw-like"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **list** <a name="kw-list"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **logs** <a name="kw-logs"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### M
+
+- **Manager** <a name="kw-manager"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Mode** <a name="kw-mode"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **maintain** <a name="kw-maintain"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **manage** <a name="kw-manage"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **management** <a name="kw-management"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **manifest** <a name="kw-manifest"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **mechanism** <a name="kw-mechanism"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **message** <a name="kw-message"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **metadata** <a name="kw-metadata"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modern** <a name="kw-modern"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### N
+
+- **News** <a name="kw-news"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Notifications** <a name="kw-notifications"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **naming** <a name="kw-naming"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **news** <a name="kw-news"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **notifications** <a name="kw-notifications"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### O
+
+- **Organizer** <a name="kw-organizer"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview** <a name="kw-overview"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview of .cursorrules prompt** <a name="kw-overview-of--cursorrules-prompt"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **offers** <a name="kw-offers"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **online** <a name="kw-online"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **open** <a name="kw-open"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **opened** <a name="kw-opened"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimal** <a name="kw-optimal"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimization** <a name="kw-optimization"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optional** <a name="kw-optional"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **options** <a name="kw-options"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **organization** <a name="kw-organization"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **organize** <a name="kw-organize"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **outlines** <a name="kw-outlines"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### P
+
+- **Password** <a name="kw-password"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Performance** <a name="kw-performance"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Privacy** <a name="kw-privacy"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Productivity** <a name="kw-productivity"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **page** <a name="kw-page"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **passing** <a name="kw-passing"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **passwords** <a name="kw-passwords"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **penkzhou** <a name="kw-penkzhou"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **performance** <a name="kw-performance"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **permissions** <a name="kw-permissions"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **persistent** <a name="kw-persistent"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **policies** <a name="kw-policies"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **policy** <a name="kw-policy"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **popup** <a name="kw-popup"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practices** <a name="kw-practices"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **preferences** <a name="kw-preferences"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **present** <a name="kw-present"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **privacy** <a name="kw-privacy"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **processing** <a name="kw-processing"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **programming** <a name="kw-programming"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provide** <a name="kw-provide"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provides** <a name="kw-provides"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **providing** <a name="kw-providing"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Q
+
+- **queues** <a name="kw-queues"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **quizzes** <a name="kw-quizzes"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### R
+
+- **Radix** <a name="kw-radix"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **real** <a name="kw-real"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reliable** <a name="kw-reliable"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reminders** <a name="kw-reminders"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **render** <a name="kw-render"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **report** <a name="kw-report"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **responsive** <a name="kw-responsive"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **results** <a name="kw-results"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **robust** <a name="kw-robust"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### S
+
+- **SEO** <a name="kw-seo"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Secure** <a name="kw-secure"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Security** <a name="kw-security"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Shadcn** <a name="kw-shadcn"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Spell** <a name="kw-spell"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Synchronizer** <a name="kw-synchronizer"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Synopsis** <a name="kw-synopsis"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **System** <a name="kw-system"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **safety** <a name="kw-safety"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **saved** <a name="kw-saved"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **script** <a name="kw-script"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **secure** <a name="kw-secure"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **security** <a name="kw-security"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **selected** <a name="kw-selected"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **sending** <a name="kw-sending"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **separation** <a name="kw-separation"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **set** <a name="kw-set"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **shadcn** <a name="kw-shadcn"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **sidebar** <a name="kw-sidebar"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **simple** <a name="kw-simple"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **sites** <a name="kw-sites"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **sources** <a name="kw-sources"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specified** <a name="kw-specified"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **spelling** <a name="kw-spelling"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **spend** <a name="kw-spend"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **state** <a name="kw-state"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **stay** <a name="kw-stay"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **storage** <a name="kw-storage"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **stored** <a name="kw-stored"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **strategies** <a name="kw-strategies"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **stresses** <a name="kw-stresses"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **strict** <a name="kw-strict"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **structure** <a name="kw-structure"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **structured** <a name="kw-structured"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **style** <a name="kw-style"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **styled** <a name="kw-styled"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **styling** <a name="kw-styling"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggest** <a name="kw-suggest"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **syncing** <a name="kw-syncing"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **system** <a name="kw-system"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### T
+
+- **Tab** <a name="kw-tab"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Tagging** <a name="kw-tagging"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Tailwind** <a name="kw-tailwind"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **This** <a name="kw-this"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Todo** <a name="kw-todo"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Tool** <a name="kw-tool"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Tracker** <a name="kw-tracker"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Translation** <a name="kw-translation"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **TypeScript** <a name="kw-typescript"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tabs** <a name="kw-tabs"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tagging** <a name="kw-tagging"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **testing** <a name="kw-testing"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **text** <a name="kw-text"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **that** <a name="kw-that"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **their** <a name="kw-their"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **them** <a name="kw-them"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **they** <a name="kw-they"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **through** <a name="kw-through"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **time** <a name="kw-time"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tips** <a name="kw-tips"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **todo** <a name="kw-todo"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tool** <a name="kw-tool"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tooltip** <a name="kw-tooltip"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tracked** <a name="kw-tracked"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tracks** <a name="kw-tracks"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **translations** <a name="kw-translations"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **type** <a name="kw-type"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### U
+
+- **Use** <a name="kw-use"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **User** <a name="kw-user"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Utilize** <a name="kw-utilize"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **usage** <a name="kw-usage"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **use** <a name="kw-use"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **user** <a name="kw-user"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **users** <a name="kw-users"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **utilize** <a name="kw-utilize"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **utilizing** <a name="kw-utilizing"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### V
+
+- **validation** <a name="kw-validation"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **version** <a name="kw-version"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **visually** <a name="kw-visually"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### W
+
+- **Web** <a name="kw-web"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **WebExtensions** <a name="kw-webextensions"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Website** <a name="kw-website"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What** <a name="kw-what"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What you can build** <a name="kw-what-you-can-build"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **web** <a name="kw-web"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **webpage** <a name="kw-webpage"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **websites** <a name="kw-websites"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **well** <a name="kw-well"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **where** <a name="kw-where"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **will** <a name="kw-will"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Y
+
+- **you** <a name="kw-you"></a>
+  - Found in: `rules/chrome-extension-dev-js-typescript-cursorrules-pro/README.md`
+  - [View in documentation](./README.md_docs.md)

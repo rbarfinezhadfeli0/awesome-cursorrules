@@ -1,0 +1,841 @@
+# Keywords: README.md
+
+**File**: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+**Total Keywords**: 255
+
+## Keyword Index
+
+
+### A
+
+- **Analyzer** <a name="kw-analyzer"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Angular** <a name="kw-angular"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Angular Novo Elements .cursorrules prompt file** <a name="kw-angular-novo-elements--cursorrules-prompt-file"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Aren** <a name="kw-aren"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Assistant** <a name="kw-assistant"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Astonishment** <a name="kw-astonishment"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Author** <a name="kw-author"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Automated** <a name="kw-automated"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **adherence** <a name="kw-adherence"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **adheres** <a name="kw-adheres"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **advises** <a name="kw-advises"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **against** <a name="kw-against"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **aims** <a name="kw-aims"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **all** <a name="kw-all"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **also** <a name="kw-also"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analyze** <a name="kw-analyze"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analyzes** <a name="kw-analyzes"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **applied** <a name="kw-applied"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **are** <a name="kw-are"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **areas** <a name="kw-areas"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **assistant** <a name="kw-assistant"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **automatically** <a name="kw-automatically"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **avoid** <a name="kw-avoid"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### B
+
+- **Benefits** <a name="kw-benefits"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Boy** <a name="kw-boy"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Build** <a name="kw-build"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **based** <a name="kw-based"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **before** <a name="kw-before"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **behavior** <a name="kw-behavior"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **best** <a name="kw-best"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **build** <a name="kw-build"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### C
+
+- **Checker** <a name="kw-checker"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Code** <a name="kw-code"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Component** <a name="kw-component"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Construct** <a name="kw-construct"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Create** <a name="kw-create"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Curly** <a name="kw-curly"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **can** <a name="kw-can"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cases** <a name="kw-cases"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **changes** <a name="kw-changes"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **check** <a name="kw-check"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **checks** <a name="kw-checks"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **clarifying** <a name="kw-clarifying"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cleanliness** <a name="kw-cleanliness"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **clear** <a name="kw-clear"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **clutter** <a name="kw-clutter"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **code** <a name="kw-code"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **codebase** <a name="kw-codebase"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **coding** <a name="kw-coding"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **compatibility** <a name="kw-compatibility"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **complexity** <a name="kw-complexity"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **components** <a name="kw-components"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **comprehensive** <a name="kw-comprehensive"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **concept** <a name="kw-concept"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **concise** <a name="kw-concise"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **consistent** <a name="kw-consistent"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **conventions** <a name="kw-conventions"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cover** <a name="kw-cover"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **create** <a name="kw-create"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **creates** <a name="kw-creates"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **creating** <a name="kw-creating"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **critical** <a name="kw-critical"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cursorrules** <a name="kw-cursorrules"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### D
+
+- **DRY** <a name="kw-dry"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Dan** <a name="kw-dan"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Dashboard** <a name="kw-dashboard"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Debugging** <a name="kw-debugging"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Design** <a name="kw-design"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Detector** <a name="kw-detector"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Develop** <a name="kw-develop"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Documentation** <a name="kw-documentation"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Don** <a name="kw-don"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Donathan** <a name="kw-donathan"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dashboard** <a name="kw-dashboard"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **date** <a name="kw-date"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **debugging** <a name="kw-debugging"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **delivering** <a name="kw-delivering"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **detailed** <a name="kw-detailed"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **detect** <a name="kw-detect"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developers** <a name="kw-developers"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **diffs** <a name="kw-diffs"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **directory** <a name="kw-directory"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **documentation** <a name="kw-documentation"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **during** <a name="kw-during"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### E
+
+- **Elements** <a name="kw-elements"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **easier** <a name="kw-easier"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **easy** <a name="kw-easy"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **edge** <a name="kw-edge"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **efficiencies** <a name="kw-efficiencies"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **efficient** <a name="kw-efficient"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **efficiently** <a name="kw-efficiently"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasizes** <a name="kw-emphasizes"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensure** <a name="kw-ensure"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensuring** <a name="kw-ensuring"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **evaluate** <a name="kw-evaluate"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **evil** <a name="kw-evil"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **existing** <a name="kw-existing"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **expected** <a name="kw-expected"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### F
+
+- **feedback** <a name="kw-feedback"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **fixes** <a name="kw-fixes"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focus** <a name="kw-focus"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focusing** <a name="kw-focusing"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **follow** <a name="kw-follow"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **formatting** <a name="kw-formatting"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **free** <a name="kw-free"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **functionality** <a name="kw-functionality"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### G
+
+- **Generator** <a name="kw-generator"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Gonna** <a name="kw-gonna"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **generates** <a name="kw-generates"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **generating** <a name="kw-generating"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **generator** <a name="kw-generator"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guide** <a name="kw-guide"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guidelines** <a name="kw-guidelines"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### H
+
+- **helps** <a name="kw-helps"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **highlighted** <a name="kw-highlighted"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **highlighting** <a name="kw-highlighting"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### I
+
+- **Implement** <a name="kw-implement"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **identify** <a name="kw-identify"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **improve** <a name="kw-improve"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **improvement** <a name="kw-improvement"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **improvements** <a name="kw-improvements"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **includes** <a name="kw-includes"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **insights** <a name="kw-insights"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integrating** <a name="kw-integrating"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integration** <a name="kw-integration"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **intelligent** <a name="kw-intelligent"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **into** <a name="kw-into"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **issues** <a name="kw-issues"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### K
+
+- **KISS** <a name="kw-kiss"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Keep** <a name="kw-keep"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Key** <a name="kw-key"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### L
+
+- **Law** <a name="kw-law"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Least** <a name="kw-least"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **libraries** <a name="kw-libraries"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **like** <a name="kw-like"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **line** <a name="kw-line"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **logs** <a name="kw-logs"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### M
+
+- **Maintenance** <a name="kw-maintenance"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **maintain** <a name="kw-maintain"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **maintainability** <a name="kw-maintainability"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **maintainable** <a name="kw-maintainable"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **maintaining** <a name="kw-maintaining"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **maintenance** <a name="kw-maintenance"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **making** <a name="kw-making"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **meet** <a name="kw-meet"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **merging** <a name="kw-merging"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **metrics** <a name="kw-metrics"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **minimal** <a name="kw-minimal"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modern** <a name="kw-modern"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### N
+
+- **Need** <a name="kw-need"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Novo** <a name="kw-novo"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **naming** <a name="kw-naming"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **new** <a name="kw-new"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### O
+
+- **Optimization** <a name="kw-optimization"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Optimizer** <a name="kw-optimizer"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview** <a name="kw-overview"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview of .cursorrules prompt** <a name="kw-overview-of--cursorrules-prompt"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **offer** <a name="kw-offer"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **opportunities** <a name="kw-opportunities"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimal** <a name="kw-optimal"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimization** <a name="kw-optimization"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimizations** <a name="kw-optimizations"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **organized** <a name="kw-organized"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **outlined** <a name="kw-outlined"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **outlines** <a name="kw-outlines"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### P
+
+- **Premature** <a name="kw-premature"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Principle** <a name="kw-principle"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Project** <a name="kw-project"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **platform** <a name="kw-platform"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **potential** <a name="kw-potential"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **powered** <a name="kw-powered"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practices** <a name="kw-practices"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **premature** <a name="kw-premature"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **preserving** <a name="kw-preserving"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **principles** <a name="kw-principles"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **production** <a name="kw-production"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **project** <a name="kw-project"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **projects** <a name="kw-projects"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provided** <a name="kw-provided"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provides** <a name="kw-provides"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **providing** <a name="kw-providing"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Q
+
+- **Quality** <a name="kw-quality"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **quality** <a name="kw-quality"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### R
+
+- **Real** <a name="kw-real"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Refactoring** <a name="kw-refactoring"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Repeat** <a name="kw-repeat"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Review** <a name="kw-review"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Rule** <a name="kw-rule"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **range** <a name="kw-range"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ready** <a name="kw-ready"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **real** <a name="kw-real"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **refactoring** <a name="kw-refactoring"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **remains** <a name="kw-remains"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **requirements** <a name="kw-requirements"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **resolve** <a name="kw-resolve"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **root** <a name="kw-root"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **rules** <a name="kw-rules"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### S
+
+- **Scout** <a name="kw-scout"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Simple** <a name="kw-simple"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Structure** <a name="kw-structure"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Stupid** <a name="kw-stupid"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Synopsis** <a name="kw-synopsis"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **System** <a name="kw-system"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **service** <a name="kw-service"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **set** <a name="kw-set"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **should** <a name="kw-should"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **simplification** <a name="kw-simplification"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **smells** <a name="kw-smells"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **solutions** <a name="kw-solutions"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specific** <a name="kw-specific"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specified** <a name="kw-specified"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **standalone** <a name="kw-standalone"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **standards** <a name="kw-standards"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **structure** <a name="kw-structure"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **structures** <a name="kw-structures"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **style** <a name="kw-style"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **such** <a name="kw-such"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggest** <a name="kw-suggest"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggestions** <a name="kw-suggestions"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggests** <a name="kw-suggests"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### T
+
+- **Test** <a name="kw-test"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **This** <a name="kw-this"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Time** <a name="kw-time"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Tool** <a name="kw-tool"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tested** <a name="kw-tested"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **testing** <a name="kw-testing"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tests** <a name="kw-tests"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **that** <a name="kw-that"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **their** <a name="kw-their"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **thorough** <a name="kw-thorough"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **thoroughly** <a name="kw-thoroughly"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **time** <a name="kw-time"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tool** <a name="kw-tool"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tracking** <a name="kw-tracking"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### U
+
+- **Unit** <a name="kw-unit"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **understand** <a name="kw-understand"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **unit** <a name="kw-unit"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **unnecessary** <a name="kw-unnecessary"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **use** <a name="kw-use"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **useful** <a name="kw-useful"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### V
+
+- **verifying** <a name="kw-verifying"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### W
+
+- **What** <a name="kw-what"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What you can build** <a name="kw-what-you-can-build"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **when** <a name="kw-when"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **where** <a name="kw-where"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **wide** <a name="kw-wide"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **working** <a name="kw-working"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **writing** <a name="kw-writing"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Y
+
+- **YAGNI** <a name="kw-yagni"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **You** <a name="kw-you"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Yourself** <a name="kw-yourself"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **you** <a name="kw-you"></a>
+  - Found in: `rules/angular-novo-elements-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)

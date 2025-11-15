@@ -1,0 +1,742 @@
+# Keywords: README.md
+
+**File**: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+**Total Keywords**: 223
+
+## Keyword Index
+
+
+### A
+
+- **Agile** <a name="kw-agile"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Assistant** <a name="kw-assistant"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Author** <a name="kw-author"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Ayers** <a name="kw-ayers"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **adhering** <a name="kw-adhering"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **advises** <a name="kw-advises"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **agile** <a name="kw-agile"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **aiming** <a name="kw-aiming"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **akin** <a name="kw-akin"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analytics** <a name="kw-analytics"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **apologies** <a name="kw-apologies"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **application** <a name="kw-application"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **applications** <a name="kw-applications"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **are** <a name="kw-are"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **automatically** <a name="kw-automatically"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### B
+
+- **Benefits** <a name="kw-benefits"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **based** <a name="kw-based"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **benefit** <a name="kw-benefit"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **best** <a name="kw-best"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **break** <a name="kw-break"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **breaking** <a name="kw-breaking"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **build** <a name="kw-build"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **building** <a name="kw-building"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### C
+
+- **Code** <a name="kw-code"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Comment** <a name="kw-comment"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Comments** <a name="kw-comments"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Comparator** <a name="kw-comparator"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Converter** <a name="kw-converter"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **can** <a name="kw-can"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **challenges** <a name="kw-challenges"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **clarify** <a name="kw-clarify"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **code** <a name="kw-code"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **codebase** <a name="kw-codebase"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **codebases** <a name="kw-codebases"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **coding** <a name="kw-coding"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **collaborate** <a name="kw-collaborate"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **commented** <a name="kw-commented"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **comments** <a name="kw-comments"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **compares** <a name="kw-compares"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **components** <a name="kw-components"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **concise** <a name="kw-concise"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **conversion** <a name="kw-conversion"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **correcting** <a name="kw-correcting"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **correction** <a name="kw-correction"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **create** <a name="kw-create"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cursorrules** <a name="kw-cursorrules"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### D
+
+- **DRY** <a name="kw-dry"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Danny** <a name="kw-danny"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Developers** <a name="kw-developers"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Documentation** <a name="kw-documentation"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **describe** <a name="kw-describe"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developers** <a name="kw-developers"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **development** <a name="kw-development"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **different** <a name="kw-different"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **documentation** <a name="kw-documentation"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **down** <a name="kw-down"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **during** <a name="kw-during"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### E
+
+- **ES Module Node.js Guidelines .cursorrules prompt file** <a name="kw-es-module-node-js-guidelines--cursorrules-prompt-file"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Explains** <a name="kw-explains"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **editor** <a name="kw-editor"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **educational** <a name="kw-educational"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **effect** <a name="kw-effect"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **effectively** <a name="kw-effectively"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **efficient** <a name="kw-efficient"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasizes** <a name="kw-emphasizes"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasizing** <a name="kw-emphasizing"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **encourages** <a name="kw-encourages"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **encouraging** <a name="kw-encouraging"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enhancements** <a name="kw-enhancements"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensuring** <a name="kw-ensuring"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **error** <a name="kw-error"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **errors** <a name="kw-errors"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **especially** <a name="kw-especially"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **evaluates** <a name="kw-evaluates"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **execute** <a name="kw-execute"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **extension** <a name="kw-extension"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### F
+
+- **Focuses** <a name="kw-focuses"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **features** <a name="kw-features"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### G
+
+- **Generator** <a name="kw-generator"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **GitHub** <a name="kw-github"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Guidelines** <a name="kw-guidelines"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **generates** <a name="kw-generates"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guidelines** <a name="kw-guidelines"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### H
+
+- **History** <a name="kw-history"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **help** <a name="kw-help"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **helps** <a name="kw-helps"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **highlights** <a name="kw-highlights"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### I
+
+- **Interactive** <a name="kw-interactive"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **identifies** <a name="kw-identifies"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **improvements** <a name="kw-improvements"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **including** <a name="kw-including"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **insights** <a name="kw-insights"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integrates** <a name="kw-integrates"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interactive** <a name="kw-interactive"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **into** <a name="kw-into"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### J
+
+- **JavaScript** <a name="kw-javascript"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### L
+
+- **Learning** <a name="kw-learning"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **latest** <a name="kw-latest"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **legacy** <a name="kw-legacy"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **levels** <a name="kw-levels"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **libraries** <a name="kw-libraries"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### M
+
+- **Management** <a name="kw-management"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Modular** <a name="kw-modular"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Module** <a name="kw-module"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **manage** <a name="kw-manage"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **management** <a name="kw-management"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **meaningful** <a name="kw-meaningful"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **methodologies** <a name="kw-methodologies"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modern** <a name="kw-modern"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modular** <a name="kw-modular"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modularity** <a name="kw-modularity"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **module** <a name="kw-module"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modules** <a name="kw-modules"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### N
+
+- **Node** <a name="kw-node"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **necessary** <a name="kw-necessary"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **non** <a name="kw-non"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **not** <a name="kw-not"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### O
+
+- **Offers** <a name="kw-offers"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Optimizer** <a name="kw-optimizer"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview** <a name="kw-overview"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview of .cursorrules prompt** <a name="kw-overview-of--cursorrules-prompt"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **obvious** <a name="kw-obvious"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **offering** <a name="kw-offering"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **operations** <a name="kw-operations"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimize** <a name="kw-optimize"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **oriented** <a name="kw-oriented"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **outlines** <a name="kw-outlines"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **over** <a name="kw-over"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### P
+
+- **Performance** <a name="kw-performance"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Platform** <a name="kw-platform"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Plugin** <a name="kw-plugin"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Powered** <a name="kw-powered"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Prioritization** <a name="kw-prioritization"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Project** <a name="kw-project"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Provides** <a name="kw-provides"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **performance** <a name="kw-performance"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **plan** <a name="kw-plan"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **platform** <a name="kw-platform"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **plugin** <a name="kw-plugin"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **popular** <a name="kw-popular"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **potential** <a name="kw-potential"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practice** <a name="kw-practice"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practices** <a name="kw-practices"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **priorities** <a name="kw-priorities"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prioritize** <a name="kw-prioritize"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prioritized** <a name="kw-prioritized"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **process** <a name="kw-process"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **progress** <a name="kw-progress"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **project** <a name="kw-project"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **projects** <a name="kw-projects"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **promotes** <a name="kw-promotes"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provide** <a name="kw-provide"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **purpose** <a name="kw-purpose"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### R
+
+- **Refactoring** <a name="kw-refactoring"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Repository** <a name="kw-repository"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **rather** <a name="kw-rather"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **redundant** <a name="kw-redundant"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **refactor** <a name="kw-refactor"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **refactored** <a name="kw-refactored"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **refactoring** <a name="kw-refactoring"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **refactorings** <a name="kw-refactorings"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **response** <a name="kw-response"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### S
+
+- **Security** <a name="kw-security"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Suggestion** <a name="kw-suggestion"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Suite** <a name="kw-suite"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Synopsis** <a name="kw-synopsis"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **sections** <a name="kw-sections"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **secure** <a name="kw-secure"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **security** <a name="kw-security"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **selected** <a name="kw-selected"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **service** <a name="kw-service"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **share** <a name="kw-share"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **should** <a name="kw-should"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **software** <a name="kw-software"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specifies** <a name="kw-specifies"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **steps** <a name="kw-steps"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **structures** <a name="kw-structures"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggesting** <a name="kw-suggesting"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggestions** <a name="kw-suggestions"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggests** <a name="kw-suggests"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **syntax** <a name="kw-syntax"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### T
+
+- **TODO** <a name="kw-todo"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Task** <a name="kw-task"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Testing** <a name="kw-testing"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Tool** <a name="kw-tool"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **task** <a name="kw-task"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tasks** <a name="kw-tasks"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **teach** <a name="kw-teach"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **teams** <a name="kw-teams"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **than** <a name="kw-than"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **that** <a name="kw-that"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **them** <a name="kw-them"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **they** <a name="kw-they"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **time** <a name="kw-time"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tool** <a name="kw-tool"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **track** <a name="kw-track"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tutorials** <a name="kw-tutorials"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **type** <a name="kw-type"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### U
+
+- **uncommon** <a name="kw-uncommon"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **usage** <a name="kw-usage"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **used** <a name="kw-used"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **user** <a name="kw-user"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **users** <a name="kw-users"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### V
+
+- **Version** <a name="kw-version"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **validation** <a name="kw-validation"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **verbose** <a name="kw-verbose"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **verbosity** <a name="kw-verbosity"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **versions** <a name="kw-versions"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **vulnerabilities** <a name="kw-vulnerabilities"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### W
+
+- **What** <a name="kw-what"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What you can build** <a name="kw-what-you-can-build"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **web** <a name="kw-web"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **well** <a name="kw-well"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **when** <a name="kw-when"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **where** <a name="kw-where"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **without** <a name="kw-without"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **workflow** <a name="kw-workflow"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **workflows** <a name="kw-workflows"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **would** <a name="kw-would"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Y
+
+- **you** <a name="kw-you"></a>
+  - Found in: `rules/es-module-nodejs-guidelines-cursorrules-prompt-fil/README.md`
+  - [View in documentation](./README.md_docs.md)

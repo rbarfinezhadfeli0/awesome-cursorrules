@@ -1,0 +1,1099 @@
+# Keywords: rails-basics.mdx
+
+**File**: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+**Total Keywords**: 340
+
+## Keyword Index
+
+
+### A
+
+- **Action** <a name="kw-action"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Active** <a name="kw-active"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Always** <a name="kw-always"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Asset** <a name="kw-asset"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Assets** <a name="kw-assets"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Authentication** <a name="kw-authentication"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Authorization** <a name="kw-authorization"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **acceleration** <a name="kw-acceleration"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **after** <a name="kw-after"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **alerts** <a name="kw-alerts"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **all** <a name="kw-all"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **alwaysApply** <a name="kw-alwaysapply"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **any** <a name="kw-any"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **app** <a name="kw-app"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **application** <a name="kw-application"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **appropriately** <a name="kw-appropriately"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **are** <a name="kw-are"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **asset** <a name="kw-asset"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **assets** <a name="kw-assets"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **attributes** <a name="kw-attributes"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **audits** <a name="kw-audits"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **authentication** <a name="kw-authentication"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **authorization** <a name="kw-authorization"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+
+### B
+
+- **Backend** <a name="kw-backend"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Background** <a name="kw-background"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Best** <a name="kw-best"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Built** <a name="kw-built"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **background** <a name="kw-background"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **backup** <a name="kw-backup"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **based** <a name="kw-based"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **before** <a name="kw-before"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **bin** <a name="kw-bin"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **blue** <a name="kw-blue"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **business** <a name="kw-business"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **but** <a name="kw-but"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+
+### C
+
+- **CSS** <a name="kw-css"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Cable** <a name="kw-cable"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Cache** <a name="kw-cache"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Caching** <a name="kw-caching"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Capybara** <a name="kw-capybara"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Check** <a name="kw-check"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Code** <a name="kw-code"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Configure** <a name="kw-configure"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Consider** <a name="kw-consider"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Container** <a name="kw-container"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Controller** <a name="kw-controller"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Controllers** <a name="kw-controllers"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Core** <a name="kw-core"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **cache** <a name="kw-cache"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **caching** <a name="kw-caching"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **can** <a name="kw-can"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **cases** <a name="kw-cases"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **change** <a name="kw-change"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **checks** <a name="kw-checks"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **classes** <a name="kw-classes"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **code** <a name="kw-code"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **command** <a name="kw-command"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **communication** <a name="kw-communication"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **complement** <a name="kw-complement"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **complete** <a name="kw-complete"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **complex** <a name="kw-complex"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **components** <a name="kw-components"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **comprehensive** <a name="kw-comprehensive"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **compression** <a name="kw-compression"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **concerns** <a name="kw-concerns"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **config** <a name="kw-config"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **connection** <a name="kw-connection"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **considering** <a name="kw-considering"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **content** <a name="kw-content"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **controller** <a name="kw-controller"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **controllers** <a name="kw-controllers"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **conventions** <a name="kw-conventions"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **creating** <a name="kw-creating"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **critical** <a name="kw-critical"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **cursorrules** <a name="kw-cursorrules"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+
+### D
+
+- **DRY** <a name="kw-dry"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Database** <a name="kw-database"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Deployment** <a name="kw-deployment"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Development** <a name="kw-development"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Directory** <a name="kw-directory"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Docker** <a name="kw-docker"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **data** <a name="kw-data"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **database** <a name="kw-database"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **default** <a name="kw-default"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **dependencies** <a name="kw-dependencies"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **deployment** <a name="kw-deployment"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **deployments** <a name="kw-deployments"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **description** <a name="kw-description"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **detailed** <a name="kw-detailed"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **dev** <a name="kw-dev"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **development** <a name="kw-development"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **dont** <a name="kw-dont"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+
+### E
+
+- **Emphasize** <a name="kw-emphasize"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **edge** <a name="kw-edge"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **entrypoints** <a name="kw-entrypoints"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **environments** <a name="kw-environments"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **erb** <a name="kw-erb"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **error** <a name="kw-error"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **errors** <a name="kw-errors"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **especially** <a name="kw-especially"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **every** <a name="kw-every"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **expect** <a name="kw-expect"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **extra** <a name="kw-extra"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+
+### F
+
+- **Features** <a name="kw-features"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Follow** <a name="kw-follow"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Frames** <a name="kw-frames"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Frontend** <a name="kw-frontend"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **factories** <a name="kw-factories"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **features** <a name="kw-features"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **files** <a name="kw-files"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **fixtures** <a name="kw-fixtures"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **focused** <a name="kw-focused"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **functionality** <a name="kw-functionality"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+
+### G
+
+- **Gemfile** <a name="kw-gemfile"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Generator** <a name="kw-generator"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Guidelines** <a name="kw-guidelines"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **generate** <a name="kw-generate"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **generated** <a name="kw-generated"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **generator** <a name="kw-generator"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **globs** <a name="kw-globs"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **green** <a name="kw-green"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **guidelines** <a name="kw-guidelines"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+
+### H
+
+- **HTTP** <a name="kw-http"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **HTTPS** <a name="kw-https"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Hotwire** <a name="kw-hotwire"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **handled** <a name="kw-handled"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **handling** <a name="kw-handling"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **happy** <a name="kw-happy"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **have** <a name="kw-have"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **health** <a name="kw-health"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **healthcheck** <a name="kw-healthcheck"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **helpers** <a name="kw-helpers"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **here** <a name="kw-here"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **hooks** <a name="kw-hooks"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+
+### I
+
+- **IMPORTANT** <a name="kw-important"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Implement** <a name="kw-implement"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Infrastructure** <a name="kw-infrastructure"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **importmap** <a name="kw-importmap"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **indexing** <a name="kw-indexing"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **input** <a name="kw-input"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **instead** <a name="kw-instead"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **integration** <a name="kw-integration"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **interactivity** <a name="kw-interactivity"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **issues** <a name="kw-issues"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+
+### J
+
+- **JavaScript** <a name="kw-javascript"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Jest** <a name="kw-jest"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Jobs** <a name="kw-jobs"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **javascript** <a name="kw-javascript"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **job** <a name="kw-job"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **jobs** <a name="kw-jobs"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+
+### K
+
+- **Kamal** <a name="kw-kamal"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Keep** <a name="kw-keep"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+
+### L
+
+- **Leverage** <a name="kw-leverage"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Load** <a name="kw-load"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Logging** <a name="kw-logging"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **level** <a name="kw-level"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **levels** <a name="kw-levels"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **limiting** <a name="kw-limiting"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **line** <a name="kw-line"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **local** <a name="kw-local"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **log** <a name="kw-log"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **logic** <a name="kw-logic"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **logs** <a name="kw-logs"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+
+### M
+
+- **Mailer** <a name="kw-mailer"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Management** <a name="kw-management"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Minitest** <a name="kw-minitest"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Modern** <a name="kw-modern"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Monitor** <a name="kw-monitor"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Monitoring** <a name="kw-monitoring"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **mailers** <a name="kw-mailers"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **main** <a name="kw-main"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **maintenance** <a name="kw-maintenance"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **managed** <a name="kw-managed"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **management** <a name="kw-management"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **manually** <a name="kw-manually"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **markdown** <a name="kw-markdown"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **marking** <a name="kw-marking"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **metrics** <a name="kw-metrics"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **migrate** <a name="kw-migrate"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **model** <a name="kw-model"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **models** <a name="kw-models"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **modern** <a name="kw-modern"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **monitoring** <a name="kw-monitoring"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **more** <a name="kw-more"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **most** <a name="kw-most"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+
+### N
+
+- **needed** <a name="kw-needed"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **new** <a name="kw-new"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **not** <a name="kw-not"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **npm** <a name="kw-npm"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+
+### O
+
+- **OWASP** <a name="kw-owasp"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Optimize** <a name="kw-optimize"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Options** <a name="kw-options"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Organization** <a name="kw-organization"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **objects** <a name="kw-objects"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **optimization** <a name="kw-optimization"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **optimize** <a name="kw-optimize"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **optional** <a name="kw-optional"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **orchestration** <a name="kw-orchestration"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+
+### P
+
+- **Patterns** <a name="kw-patterns"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Performance** <a name="kw-performance"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Pipeline** <a name="kw-pipeline"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Place** <a name="kw-place"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **PostgreSQL** <a name="kw-postgresql"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Practices** <a name="kw-practices"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Prefer** <a name="kw-prefer"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Principle** <a name="kw-principle"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Procfile** <a name="kw-procfile"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Propshaft** <a name="kw-propshaft"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Puma** <a name="kw-puma"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Pundit** <a name="kw-pundit"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **packages** <a name="kw-packages"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **page** <a name="kw-page"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **parallel** <a name="kw-parallel"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **parameter** <a name="kw-parameter"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **parameters** <a name="kw-parameters"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **params** <a name="kw-params"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **partial** <a name="kw-partial"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **paths** <a name="kw-paths"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **patterns** <a name="kw-patterns"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **performance** <a name="kw-performance"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **pipeline** <a name="kw-pipeline"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **policies** <a name="kw-policies"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **policy** <a name="kw-policy"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **pooling** <a name="kw-pooling"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **practices** <a name="kw-practices"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **processing** <a name="kw-processing"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **production** <a name="kw-production"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **profiling** <a name="kw-profiling"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **project** <a name="kw-project"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **projects** <a name="kw-projects"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **proper** <a name="kw-proper"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **provides** <a name="kw-provides"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+
+### Q
+
+- **Queue** <a name="kw-queue"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **queries** <a name="kw-queries"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **query** <a name="kw-query"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+
+### R
+
+- **RESTful** <a name="kw-restful"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Rails** <a name="kw-rails"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Rakefile** <a name="kw-rakefile"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Real** <a name="kw-real"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Record** <a name="kw-record"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Regular** <a name="kw-regular"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Reminders** <a name="kw-reminders"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Responsibility** <a name="kw-responsibility"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Review** <a name="kw-review"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Ruby** <a name="kw-ruby"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **rails** <a name="kw-rails"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **rake** <a name="kw-rake"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **rate** <a name="kw-rate"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **rates** <a name="kw-rates"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **readable** <a name="kw-readable"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **real** <a name="kw-real"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **related** <a name="kw-related"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **requests** <a name="kw-requests"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **required** <a name="kw-required"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **rotation** <a name="kw-rotation"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **ruby** <a name="kw-ruby"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **rule** <a name="kw-rule"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **rules** <a name="kw-rules"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+
+### S
+
+- **Sanitize** <a name="kw-sanitize"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Security** <a name="kw-security"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Sendfile** <a name="kw-sendfile"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Server** <a name="kw-server"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Service** <a name="kw-service"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Sessions** <a name="kw-sessions"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Set** <a name="kw-set"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Silence** <a name="kw-silence"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Single** <a name="kw-single"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Solid** <a name="kw-solid"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Specific** <a name="kw-specific"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Stack** <a name="kw-stack"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Standards** <a name="kw-standards"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Stimulus** <a name="kw-stimulus"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Streams** <a name="kw-streams"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Structure** <a name="kw-structure"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Styling** <a name="kw-styling"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **safer** <a name="kw-safer"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **scratch** <a name="kw-scratch"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **secure** <a name="kw-secure"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **security** <a name="kw-security"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **server** <a name="kw-server"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **service** <a name="kw-service"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **services** <a name="kw-services"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **sessions** <a name="kw-sessions"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **settings** <a name="kw-settings"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **shared** <a name="kw-shared"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **significant** <a name="kw-significant"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **silencing** <a name="kw-silencing"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **similar** <a name="kw-similar"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **simple** <a name="kw-simple"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **skinny** <a name="kw-skinny"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **skip** <a name="kw-skip"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **solid** <a name="kw-solid"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **specific** <a name="kw-specific"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **standard** <a name="kw-standard"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **start** <a name="kw-start"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **store** <a name="kw-store"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **strategies** <a name="kw-strategies"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **strong** <a name="kw-strong"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **system** <a name="kw-system"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+
+### T
+
+- **Tailwind** <a name="kw-tailwind"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Tech** <a name="kw-tech"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Test** <a name="kw-test"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Testing** <a name="kw-testing"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **These** <a name="kw-these"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Thruster** <a name="kw-thruster"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Track** <a name="kw-track"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Turbo** <a name="kw-turbo"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **tail** <a name="kw-tail"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **tasks** <a name="kw-tasks"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **templates** <a name="kw-templates"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **test** <a name="kw-test"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **testing** <a name="kw-testing"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **tests** <a name="kw-tests"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **this** <a name="kw-this"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **time** <a name="kw-time"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **true** <a name="kw-true"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+
+### U
+
+- **Use** <a name="kw-use"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Utilize** <a name="kw-utilize"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **updated** <a name="kw-updated"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **updates** <a name="kw-updates"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **use** <a name="kw-use"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **used** <a name="kw-used"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **user** <a name="kw-user"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **uses** <a name="kw-uses"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **utilities** <a name="kw-utilities"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+
+### V
+
+- **View** <a name="kw-view"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Vite** <a name="kw-vite"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Vitest** <a name="kw-vitest"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **via** <a name="kw-via"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **views** <a name="kw-views"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **vite** <a name="kw-vite"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+
+### W
+
+- **Write** <a name="kw-write"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **when** <a name="kw-when"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **write** <a name="kw-write"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **writing** <a name="kw-writing"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+
+### Y
+
+- **You** <a name="kw-you"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **Your** <a name="kw-your"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)
+- **yml** <a name="kw-yml"></a>
+  - Found in: `rules/rails-cursorrules-prompt-file/rails-basics.mdx`
+  - [View in documentation](./rails-basics.mdx_docs.md)

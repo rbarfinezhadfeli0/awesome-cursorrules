@@ -1,0 +1,883 @@
+# Keywords: README.md
+
+**File**: `rules/python-containerization-cursorrules-prompt-file/README.md`
+**Total Keywords**: 268
+
+## Keyword Index
+
+
+### A
+
+- **API** <a name="kw-api"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Actions** <a name="kw-actions"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Algorithm** <a name="kw-algorithm"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Author** <a name="kw-author"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **adhere** <a name="kw-adhere"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **adhering** <a name="kw-adhering"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **advanced** <a name="kw-advanced"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **aggregates** <a name="kw-aggregates"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **algorithms** <a name="kw-algorithms"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **along** <a name="kw-along"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **also** <a name="kw-also"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analyzing** <a name="kw-analyzing"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **app** <a name="kw-app"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **applications** <a name="kw-applications"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **architectural** <a name="kw-architectural"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **are** <a name="kw-are"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **asyncio** <a name="kw-asyncio"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **automated** <a name="kw-automated"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **automates** <a name="kw-automates"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **automatically** <a name="kw-automatically"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### B
+
+- **Benefits** <a name="kw-benefits"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Builder** <a name="kw-builder"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **based** <a name="kw-based"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **benefit** <a name="kw-benefit"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **best** <a name="kw-best"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **both** <a name="kw-both"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **bottlenecks** <a name="kw-bottlenecks"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **bound** <a name="kw-bound"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **build** <a name="kw-build"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **building** <a name="kw-building"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **built** <a name="kw-built"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **but** <a name="kw-but"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### C
+
+- **CPU** <a name="kw-cpu"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Chakshu** <a name="kw-chakshu"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Code** <a name="kw-code"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Compose** <a name="kw-compose"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Comprehensive** <a name="kw-comprehensive"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Concurrency** <a name="kw-concurrency"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Containerization** <a name="kw-containerization"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Containerized** <a name="kw-containerized"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cProfile** <a name="kw-cprofile"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **can** <a name="kw-can"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **checks** <a name="kw-checks"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **clean** <a name="kw-clean"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **code** <a name="kw-code"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **coding** <a name="kw-coding"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **community** <a name="kw-community"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **compliance** <a name="kw-compliance"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **comprehensions** <a name="kw-comprehensions"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **comprehensive** <a name="kw-comprehensive"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **concurrency** <a name="kw-concurrency"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **configuration** <a name="kw-configuration"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **configured** <a name="kw-configured"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **containerization** <a name="kw-containerization"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **conventions** <a name="kw-conventions"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **could** <a name="kw-could"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **covered** <a name="kw-covered"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **creating** <a name="kw-creating"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cursorrules** <a name="kw-cursorrules"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### D
+
+- **Dashboard** <a name="kw-dashboard"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Database** <a name="kw-database"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Deployment** <a name="kw-deployment"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Developers** <a name="kw-developers"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Docker** <a name="kw-docker"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Documentation** <a name="kw-documentation"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dashboard** <a name="kw-dashboard"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **data** <a name="kw-data"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **database** <a name="kw-database"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **databases** <a name="kw-databases"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **deployable** <a name="kw-deployable"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **deployment** <a name="kw-deployment"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **deployments** <a name="kw-deployments"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **designed** <a name="kw-designed"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **details** <a name="kw-details"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developers** <a name="kw-developers"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **development** <a name="kw-development"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **discover** <a name="kw-discover"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **docstrings** <a name="kw-docstrings"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **documentation** <a name="kw-documentation"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **documented** <a name="kw-documented"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **driven** <a name="kw-driven"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### E
+
+- **effectively** <a name="kw-effectively"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **efficiency** <a name="kw-efficiency"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **efficient** <a name="kw-efficient"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasizes** <a name="kw-emphasizes"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enhancing** <a name="kw-enhancing"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensure** <a name="kw-ensure"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensuring** <a name="kw-ensuring"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **etc** <a name="kw-etc"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **examples** <a name="kw-examples"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **execution** <a name="kw-execution"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **experiment** <a name="kw-experiment"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **expertise** <a name="kw-expertise"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### F
+
+- **feedback** <a name="kw-feedback"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **flawlessly** <a name="kw-flawlessly"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **framework** <a name="kw-framework"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **functional** <a name="kw-functional"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### G
+
+- **Gautam** <a name="kw-gautam"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Generator** <a name="kw-generator"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **GitHub** <a name="kw-github"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **generate** <a name="kw-generate"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **gives** <a name="kw-gives"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guide** <a name="kw-guide"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guidelines** <a name="kw-guidelines"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guides** <a name="kw-guides"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### H
+
+- **help** <a name="kw-help"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **helping** <a name="kw-helping"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **helps** <a name="kw-helps"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **high** <a name="kw-high"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **hints** <a name="kw-hints"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### I
+
+- **IDEs** <a name="kw-ides"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Interactive** <a name="kw-interactive"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **identify** <a name="kw-identify"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **image** <a name="kw-image"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **implement** <a name="kw-implement"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **implementation** <a name="kw-implementation"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **implementing** <a name="kw-implementing"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **importance** <a name="kw-importance"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **improve** <a name="kw-improve"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **including** <a name="kw-including"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integrate** <a name="kw-integrate"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integrated** <a name="kw-integrated"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integrates** <a name="kw-integrates"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integration** <a name="kw-integration"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interactive** <a name="kw-interactive"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **into** <a name="kw-into"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **intuitive** <a name="kw-intuitive"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### J
+
+- **join** <a name="kw-join"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### K
+
+- **key** <a name="kw-key"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### L
+
+- **Linter** <a name="kw-linter"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **learn** <a name="kw-learn"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **leverages** <a name="kw-leverages"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **leveraging** <a name="kw-leveraging"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **library** <a name="kw-library"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **lifecycle** <a name="kw-lifecycle"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **lightweight** <a name="kw-lightweight"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **like** <a name="kw-like"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **linter** <a name="kw-linter"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **linting** <a name="kw-linting"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **list** <a name="kw-list"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### M
+
+- **MVCC** <a name="kw-mvcc"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **manipulate** <a name="kw-manipulate"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **minimal** <a name="kw-minimal"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modular** <a name="kw-modular"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **multiprocessing** <a name="kw-multiprocessing"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### N
+
+- **Network** <a name="kw-network"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **naming** <a name="kw-naming"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **needed** <a name="kw-needed"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **not** <a name="kw-not"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### O
+
+- **Optimizer** <a name="kw-optimizer"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview** <a name="kw-overview"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview of .cursorrules prompt** <a name="kw-overview-of--cursorrules-prompt"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **offers** <a name="kw-offers"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **only** <a name="kw-only"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **operation** <a name="kw-operation"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **operations** <a name="kw-operations"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimal** <a name="kw-optimal"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimization** <a name="kw-optimization"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimize** <a name="kw-optimize"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimizes** <a name="kw-optimizes"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **order** <a name="kw-order"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **other** <a name="kw-other"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **outlines** <a name="kw-outlines"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **overviews** <a name="kw-overviews"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### P
+
+- **PEP** <a name="kw-pep"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Parallelism** <a name="kw-parallelism"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Performance** <a name="kw-performance"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Pipeline** <a name="kw-pipeline"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Playground** <a name="kw-playground"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Profiling** <a name="kw-profiling"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Projects** <a name="kw-projects"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Python** <a name="kw-python"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Python Containerization .cursorrules prompt file** <a name="kw-python-containerization--cursorrules-prompt-file"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Pythonic** <a name="kw-pythonic"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **parallelism** <a name="kw-parallelism"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **patterns** <a name="kw-patterns"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **performance** <a name="kw-performance"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **pipelines** <a name="kw-pipelines"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **plans** <a name="kw-plans"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **platform** <a name="kw-platform"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **play** <a name="kw-play"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **plug** <a name="kw-plug"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **plugin** <a name="kw-plugin"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **potentially** <a name="kw-potentially"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practices** <a name="kw-practices"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **pre** <a name="kw-pre"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **presents** <a name="kw-presents"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **processes** <a name="kw-processes"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **profiling** <a name="kw-profiling"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **programming** <a name="kw-programming"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **projects** <a name="kw-projects"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **property** <a name="kw-property"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provide** <a name="kw-provide"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provides** <a name="kw-provides"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Q
+
+- **Query** <a name="kw-query"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **query** <a name="kw-query"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### R
+
+- **real** <a name="kw-real"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reducing** <a name="kw-reducing"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **related** <a name="kw-related"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reliability** <a name="kw-reliability"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **resource** <a name="kw-resource"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reusable** <a name="kw-reusable"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### S
+
+- **SQL** <a name="kw-sql"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Service** <a name="kw-service"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Sharing** <a name="kw-sharing"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Smart** <a name="kw-smart"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Snippet** <a name="kw-snippet"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Style** <a name="kw-style"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Suite** <a name="kw-suite"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Synopsis** <a name="kw-synopsis"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scenarios** <a name="kw-scenarios"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **seeking** <a name="kw-seeking"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **serves** <a name="kw-serves"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **service** <a name="kw-service"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **setting** <a name="kw-setting"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **setup** <a name="kw-setup"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **share** <a name="kw-share"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **snippets** <a name="kw-snippets"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specialized** <a name="kw-specialized"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specifically** <a name="kw-specifically"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **standards** <a name="kw-standards"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **strategies** <a name="kw-strategies"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **structure** <a name="kw-structure"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **structures** <a name="kw-structures"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **students** <a name="kw-students"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **such** <a name="kw-such"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggestions** <a name="kw-suggestions"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggests** <a name="kw-suggests"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **system** <a name="kw-system"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### T
+
+- **Testing** <a name="kw-testing"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Tool** <a name="kw-tool"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tailored** <a name="kw-tailored"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tasks** <a name="kw-tasks"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **techniques** <a name="kw-techniques"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **technologies** <a name="kw-technologies"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **testing** <a name="kw-testing"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tests** <a name="kw-tests"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **that** <a name="kw-that"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **their** <a name="kw-their"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **this** <a name="kw-this"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **time** <a name="kw-time"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tool** <a name="kw-tool"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tools** <a name="kw-tools"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **trees** <a name="kw-trees"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **type** <a name="kw-type"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### U
+
+- **Unit** <a name="kw-unit"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Users** <a name="kw-users"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **understand** <a name="kw-understand"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **unit** <a name="kw-unit"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **usage** <a name="kw-usage"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **use** <a name="kw-use"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **user** <a name="kw-user"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **uses** <a name="kw-uses"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### V
+
+- **various** <a name="kw-various"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **visualize** <a name="kw-visualize"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### W
+
+- **WAL** <a name="kw-wal"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What** <a name="kw-what"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What you can build** <a name="kw-what-you-can-build"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Workflow** <a name="kw-workflow"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ways** <a name="kw-ways"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **web** <a name="kw-web"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **well** <a name="kw-well"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **will** <a name="kw-will"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **writing** <a name="kw-writing"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Y
+
+- **you** <a name="kw-you"></a>
+  - Found in: `rules/python-containerization-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)

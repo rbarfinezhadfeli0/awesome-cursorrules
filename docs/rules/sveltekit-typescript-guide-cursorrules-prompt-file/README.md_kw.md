@@ -1,0 +1,1015 @@
+# Keywords: README.md
+
+**File**: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+**Total Keywords**: 312
+
+## Keyword Index
+
+
+### A
+
+- **API** <a name="kw-api"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Additionally** <a name="kw-additionally"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **App** <a name="kw-app"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Application** <a name="kw-application"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Authentication** <a name="kw-authentication"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Author** <a name="kw-author"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **accessibility** <a name="kw-accessibility"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **accounts** <a name="kw-accounts"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **across** <a name="kw-across"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **added** <a name="kw-added"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allow** <a name="kw-allow"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allowing** <a name="kw-allowing"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allows** <a name="kw-allows"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **also** <a name="kw-also"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analytics** <a name="kw-analytics"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **any** <a name="kw-any"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **app** <a name="kw-app"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **application** <a name="kw-application"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **applications** <a name="kw-applications"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **appropriate** <a name="kw-appropriate"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **apps** <a name="kw-apps"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **are** <a name="kw-are"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **articles** <a name="kw-articles"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **attendee** <a name="kw-attendee"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **authentication** <a name="kw-authentication"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **authors** <a name="kw-authors"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### B
+
+- **Benefits** <a name="kw-benefits"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Blogging** <a name="kw-blogging"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Blogs** <a name="kw-blogs"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Brandon** <a name="kw-brandon"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Build** <a name="kw-build"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Builder** <a name="kw-builder"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **backend** <a name="kw-backend"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **based** <a name="kw-based"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **best** <a name="kw-best"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **blog** <a name="kw-blog"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **bloggers** <a name="kw-bloggers"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **blogging** <a name="kw-blogging"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **bootstrap** <a name="kw-bootstrap"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **build** <a name="kw-build"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **builder** <a name="kw-builder"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **building** <a name="kw-building"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **built** <a name="kw-built"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### C
+
+- **CMS** <a name="kw-cms"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **CSS** <a name="kw-css"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Chat** <a name="kw-chat"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Component** <a name="kw-component"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Content** <a name="kw-content"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Create** <a name="kw-create"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Creator** <a name="kw-creator"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **can** <a name="kw-can"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **capabilities** <a name="kw-capabilities"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **chat** <a name="kw-chat"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **code** <a name="kw-code"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **coding** <a name="kw-coding"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **collaboration** <a name="kw-collaboration"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **collaborative** <a name="kw-collaborative"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **collection** <a name="kw-collection"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **color** <a name="kw-color"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **commerce** <a name="kw-commerce"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **complex** <a name="kw-complex"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **component** <a name="kw-component"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **components** <a name="kw-components"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **comprehensive** <a name="kw-comprehensive"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **concise** <a name="kw-concise"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **configurations** <a name="kw-configurations"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **configure** <a name="kw-configure"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **content** <a name="kw-content"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **conventions** <a name="kw-conventions"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **converting** <a name="kw-converting"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **create** <a name="kw-create"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **creating** <a name="kw-creating"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **creation** <a name="kw-creation"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cross** <a name="kw-cross"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cursorrules** <a name="kw-cursorrules"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **customizable** <a name="kw-customizable"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **customizations** <a name="kw-customizations"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### D
+
+- **Dashboard** <a name="kw-dashboard"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Data** <a name="kw-data"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Develop** <a name="kw-develop"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Developers** <a name="kw-developers"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Drizzle** <a name="kw-drizzle"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Dynamic** <a name="kw-dynamic"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dashboard** <a name="kw-dashboard"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **data** <a name="kw-data"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **database** <a name="kw-database"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **declarative** <a name="kw-declarative"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **decreased** <a name="kw-decreased"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **delivery** <a name="kw-delivery"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **depth** <a name="kw-depth"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **designed** <a name="kw-designed"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **desktop** <a name="kw-desktop"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developers** <a name="kw-developers"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **development** <a name="kw-development"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **displays** <a name="kw-displays"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **documentation** <a name="kw-documentation"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dynamic** <a name="kw-dynamic"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dynamically** <a name="kw-dynamically"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### E
+
+- **Edley** <a name="kw-edley"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Event** <a name="kw-event"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **edit** <a name="kw-edit"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **efficient** <a name="kw-efficient"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasizes** <a name="kw-emphasizes"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enable** <a name="kw-enable"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enables** <a name="kw-enables"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensure** <a name="kw-ensure"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **error** <a name="kw-error"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **event** <a name="kw-event"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **examples** <a name="kw-examples"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **expertise** <a name="kw-expertise"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### F
+
+- **Form** <a name="kw-form"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Framework** <a name="kw-framework"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **fast** <a name="kw-fast"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **feature** <a name="kw-feature"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **features** <a name="kw-features"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **fetching** <a name="kw-fetching"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **flows** <a name="kw-flows"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focus** <a name="kw-focus"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focused** <a name="kw-focused"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focusing** <a name="kw-focusing"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **form** <a name="kw-form"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **forms** <a name="kw-forms"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **framework** <a name="kw-framework"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **frontend** <a name="kw-frontend"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **functional** <a name="kw-functional"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **functionalities** <a name="kw-functionalities"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **functions** <a name="kw-functions"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### G
+
+- **GUI** <a name="kw-gui"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Generator** <a name="kw-generator"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Guide** <a name="kw-guide"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **generation** <a name="kw-generation"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **generator** <a name="kw-generator"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guidance** <a name="kw-guidance"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guide** <a name="kw-guide"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guidelines** <a name="kw-guidelines"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### H
+
+- **handling** <a name="kw-handling"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **head** <a name="kw-head"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **help** <a name="kw-help"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **high** <a name="kw-high"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### I
+
+- **Implement** <a name="kw-implement"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Interactive** <a name="kw-interactive"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **implement** <a name="kw-implement"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **include** <a name="kw-include"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **includes** <a name="kw-includes"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **including** <a name="kw-including"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integrate** <a name="kw-integrate"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integration** <a name="kw-integration"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interface** <a name="kw-interface"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **internationalization** <a name="kw-internationalization"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **into** <a name="kw-into"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **inventory** <a name="kw-inventory"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### J
+
+- **JavaScript** <a name="kw-javascript"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### K
+
+- **Kit** <a name="kw-kit"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **kit** <a name="kw-kit"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### L
+
+- **Library** <a name="kw-library"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **language** <a name="kw-language"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **languages** <a name="kw-languages"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **leaving** <a name="kw-leaving"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **leverage** <a name="kw-leverage"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **leveraging** <a name="kw-leveraging"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **library** <a name="kw-library"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **lightweight** <a name="kw-lightweight"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **like** <a name="kw-like"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **links** <a name="kw-links"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **live** <a name="kw-live"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **load** <a name="kw-load"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **loading** <a name="kw-loading"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### M
+
+- **Management** <a name="kw-management"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Multi** <a name="kw-multi"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **management** <a name="kw-management"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **managing** <a name="kw-managing"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **measures** <a name="kw-measures"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **mechanisms** <a name="kw-mechanisms"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **meta** <a name="kw-meta"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **minimal** <a name="kw-minimal"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **mobile** <a name="kw-mobile"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modern** <a name="kw-modern"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **multiple** <a name="kw-multiple"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### N
+
+- **naming** <a name="kw-naming"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### O
+
+- **OAuth** <a name="kw-oauth"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Online** <a name="kw-online"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Optimized** <a name="kw-optimized"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview** <a name="kw-overview"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview of .cursorrules prompt** <a name="kw-overview-of--cursorrules-prompt"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **offering** <a name="kw-offering"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **online** <a name="kw-online"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **only** <a name="kw-only"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimization** <a name="kw-optimization"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimizations** <a name="kw-optimizations"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimized** <a name="kw-optimized"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimizing** <a name="kw-optimizing"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **organization** <a name="kw-organization"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **outlines** <a name="kw-outlines"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### P
+
+- **PKCE** <a name="kw-pkce"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Paraglide** <a name="kw-paraglide"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Personal** <a name="kw-personal"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Platform** <a name="kw-platform"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Portfolio** <a name="kw-portfolio"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Project** <a name="kw-project"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **page** <a name="kw-page"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **pages** <a name="kw-pages"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **performance** <a name="kw-performance"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **platform** <a name="kw-platform"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **portfolios** <a name="kw-portfolios"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **posts** <a name="kw-posts"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practice** <a name="kw-practice"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practices** <a name="kw-practices"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **product** <a name="kw-product"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **programming** <a name="kw-programming"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **project** <a name="kw-project"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **projects** <a name="kw-projects"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provided** <a name="kw-provided"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provides** <a name="kw-provides"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **providing** <a name="kw-providing"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **publish** <a name="kw-publish"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Q
+
+- **quickly** <a name="kw-quickly"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### R
+
+- **Real** <a name="kw-real"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Responsive** <a name="kw-responsive"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **real** <a name="kw-real"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reference** <a name="kw-reference"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **registration** <a name="kw-registration"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **relevant** <a name="kw-relevant"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **rendering** <a name="kw-rendering"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reports** <a name="kw-reports"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **responsive** <a name="kw-responsive"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reusable** <a name="kw-reusable"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **routing** <a name="kw-routing"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### S
+
+- **SEO** <a name="kw-seo"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **SSG** <a name="kw-ssg"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **SSR** <a name="kw-ssr"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Shadcn** <a name="kw-shadcn"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Starter** <a name="kw-starter"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Supabase** <a name="kw-supabase"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Svelte** <a name="kw-svelte"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **SvelteKit** <a name="kw-sveltekit"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **SvelteKit TypeScript Guide .cursorrules prompt file** <a name="kw-sveltekit-typescript-guide--cursorrules-prompt-file"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Synopsis** <a name="kw-synopsis"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **System** <a name="kw-system"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **safety** <a name="kw-safety"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scalable** <a name="kw-scalable"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scheduling** <a name="kw-scheduling"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **seamless** <a name="kw-seamless"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **sections** <a name="kw-sections"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **security** <a name="kw-security"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **server** <a name="kw-server"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **setup** <a name="kw-setup"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **side** <a name="kw-side"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **simple** <a name="kw-simple"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **site** <a name="kw-site"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **solution** <a name="kw-solution"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **starting** <a name="kw-starting"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **state** <a name="kw-state"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **static** <a name="kw-static"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **storage** <a name="kw-storage"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **storing** <a name="kw-storing"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **stresses** <a name="kw-stresses"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **structure** <a name="kw-structure"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **styling** <a name="kw-styling"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **submitted** <a name="kw-submitted"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **such** <a name="kw-such"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **support** <a name="kw-support"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **supports** <a name="kw-supports"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **system** <a name="kw-system"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### T
+
+- **Tailwind** <a name="kw-tailwind"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Task** <a name="kw-task"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Template** <a name="kw-template"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **This** <a name="kw-this"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **TypeScript** <a name="kw-typescript"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tags** <a name="kw-tags"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **task** <a name="kw-task"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **teams** <a name="kw-teams"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **technical** <a name="kw-technical"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **template** <a name="kw-template"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **templates** <a name="kw-templates"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **that** <a name="kw-that"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **their** <a name="kw-their"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **this** <a name="kw-this"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **through** <a name="kw-through"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **time** <a name="kw-time"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **times** <a name="kw-times"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tool** <a name="kw-tool"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **toolkit** <a name="kw-toolkit"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **traffic** <a name="kw-traffic"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **transitions** <a name="kw-transitions"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **type** <a name="kw-type"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### U
+
+- **User** <a name="kw-user"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **understanding** <a name="kw-understanding"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **updates** <a name="kw-updates"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **use** <a name="kw-use"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **user** <a name="kw-user"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **users** <a name="kw-users"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **utilize** <a name="kw-utilize"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **utilizes** <a name="kw-utilizes"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **utilizing** <a name="kw-utilizing"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### V
+
+- **validation** <a name="kw-validation"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **via** <a name="kw-via"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### W
+
+- **Web** <a name="kw-web"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Website** <a name="kw-website"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What** <a name="kw-what"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What you can build** <a name="kw-what-you-can-build"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **web** <a name="kw-web"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **website** <a name="kw-website"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **when** <a name="kw-when"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **which** <a name="kw-which"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **without** <a name="kw-without"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **workflows** <a name="kw-workflows"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **would** <a name="kw-would"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **writing** <a name="kw-writing"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Y
+
+- **you** <a name="kw-you"></a>
+  - Found in: `rules/sveltekit-typescript-guide-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)

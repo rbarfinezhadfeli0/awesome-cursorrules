@@ -1,0 +1,751 @@
+# Keywords: README.md
+
+**File**: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+**Total Keywords**: 228
+
+## Keyword Index
+
+
+### A
+
+- **API** <a name="kw-api"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **APIs** <a name="kw-apis"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Analyzer** <a name="kw-analyzer"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Async** <a name="kw-async"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Author** <a name="kw-author"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **accessed** <a name="kw-accessed"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **accurate** <a name="kw-accurate"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **advanced** <a name="kw-advanced"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **along** <a name="kw-along"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analyzes** <a name="kw-analyzes"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **annotations** <a name="kw-annotations"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **applications** <a name="kw-applications"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **are** <a name="kw-are"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **async** <a name="kw-async"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **asynchronous** <a name="kw-asynchronous"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **asyncpg** <a name="kw-asyncpg"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### B
+
+- **Barbieri** <a name="kw-barbieri"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Benefits** <a name="kw-benefits"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Best** <a name="kw-best"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Build** <a name="kw-build"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Builder** <a name="kw-builder"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **based** <a name="kw-based"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **benefit** <a name="kw-benefit"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **best** <a name="kw-best"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **blocking** <a name="kw-blocking"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **bottlenecks** <a name="kw-bottlenecks"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **build** <a name="kw-build"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **building** <a name="kw-building"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### C
+
+- **Caching** <a name="kw-caching"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Caio** <a name="kw-caio"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Create** <a name="kw-create"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cacheable** <a name="kw-cacheable"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **caching** <a name="kw-caching"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **can** <a name="kw-can"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **capabilities** <a name="kw-capabilities"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **clear** <a name="kw-clear"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cloud** <a name="kw-cloud"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **complex** <a name="kw-complex"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **components** <a name="kw-components"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **concise** <a name="kw-concise"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **consistency** <a name="kw-consistency"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **consistent** <a name="kw-consistent"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **content** <a name="kw-content"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **could** <a name="kw-could"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **covers** <a name="kw-covers"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **creating** <a name="kw-creating"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cursorrules** <a name="kw-cursorrules"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **custom** <a name="kw-custom"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### D
+
+- **Data** <a name="kw-data"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Database** <a name="kw-database"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Declarative** <a name="kw-declarative"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Design** <a name="kw-design"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Develop** <a name="kw-develop"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Developers** <a name="kw-developers"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Development** <a name="kw-development"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **data** <a name="kw-data"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **database** <a name="kw-database"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **datasets** <a name="kw-datasets"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **declarative** <a name="kw-declarative"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **definitions** <a name="kw-definitions"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **demand** <a name="kw-demand"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dependency** <a name="kw-dependency"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **design** <a name="kw-design"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **development** <a name="kw-development"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### E
+
+- **Error** <a name="kw-error"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Extensions** <a name="kw-extensions"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **efficiently** <a name="kw-efficiently"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasizes** <a name="kw-emphasizes"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasizing** <a name="kw-emphasizing"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **employing** <a name="kw-employing"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **encouraged** <a name="kw-encouraged"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enhance** <a name="kw-enhance"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enhances** <a name="kw-enhances"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **error** <a name="kw-error"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **events** <a name="kw-events"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **examples** <a name="kw-examples"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **extensions** <a name="kw-extensions"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### F
+
+- **FastAPI** <a name="kw-fastapi"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Framework** <a name="kw-framework"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **facilitates** <a name="kw-facilitates"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **factories** <a name="kw-factories"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **features** <a name="kw-features"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **fetching** <a name="kw-fetching"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **flows** <a name="kw-flows"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focus** <a name="kw-focus"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focused** <a name="kw-focused"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focusing** <a name="kw-focusing"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **framework** <a name="kw-framework"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **frequently** <a name="kw-frequently"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **functional** <a name="kw-functional"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### G
+
+- **guidelines** <a name="kw-guidelines"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### H
+
+- **HTTP** <a name="kw-http"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Handling** <a name="kw-handling"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **handling** <a name="kw-handling"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **hints** <a name="kw-hints"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### I
+
+- **Implement** <a name="kw-implement"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Interaction** <a name="kw-interaction"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **improved** <a name="kw-improved"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **improving** <a name="kw-improving"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **include** <a name="kw-include"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **injection** <a name="kw-injection"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **input** <a name="kw-input"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integration** <a name="kw-integration"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interactions** <a name="kw-interactions"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### L
+
+- **Lazy** <a name="kw-lazy"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Library** <a name="kw-library"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Loading** <a name="kw-loading"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **large** <a name="kw-large"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **latency** <a name="kw-latency"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **lazy** <a name="kw-lazy"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **leveraging** <a name="kw-leveraging"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **libraries** <a name="kw-libraries"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **library** <a name="kw-library"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **lightweight** <a name="kw-lightweight"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **like** <a name="kw-like"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **loading** <a name="kw-loading"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **logging** <a name="kw-logging"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### M
+
+- **Middleware** <a name="kw-middleware"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **maintainability** <a name="kw-maintainability"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **maintainable** <a name="kw-maintainable"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **manage** <a name="kw-manage"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **managing** <a name="kw-managing"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **mechanisms** <a name="kw-mechanisms"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **memory** <a name="kw-memory"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **messages** <a name="kw-messages"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **metrics** <a name="kw-metrics"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **middleware** <a name="kw-middleware"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **models** <a name="kw-models"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modern** <a name="kw-modern"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modular** <a name="kw-modular"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modularization** <a name="kw-modularization"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modules** <a name="kw-modules"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **monitoring** <a name="kw-monitoring"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### O
+
+- **ORM** <a name="kw-orm"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Offer** <a name="kw-offer"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview** <a name="kw-overview"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview of .cursorrules prompt** <a name="kw-overview-of--cursorrules-prompt"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **offer** <a name="kw-offer"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **operations** <a name="kw-operations"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimization** <a name="kw-optimization"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimized** <a name="kw-optimized"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimizing** <a name="kw-optimizing"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **outlines** <a name="kw-outlines"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### P
+
+- **Performance** <a name="kw-performance"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Platform** <a name="kw-platform"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Practices** <a name="kw-practices"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Processing** <a name="kw-processing"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Provide** <a name="kw-provide"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Pydantic** <a name="kw-pydantic"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Python** <a name="kw-python"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Python FastAPI Best Practices .cursorrules prompt file** <a name="kw-python-fastapi-best-practices--cursorrules-prompt-file"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **paginated** <a name="kw-paginated"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **performance** <a name="kw-performance"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **performant** <a name="kw-performant"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **platform** <a name="kw-platform"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **plugins** <a name="kw-plugins"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practices** <a name="kw-practices"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **principles** <a name="kw-principles"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prioritizes** <a name="kw-prioritizes"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **processes** <a name="kw-processes"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **processing** <a name="kw-processing"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **programming** <a name="kw-programming"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **providing** <a name="kw-providing"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### R
+
+- **Redis** <a name="kw-redis"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Route** <a name="kw-route"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **readability** <a name="kw-readability"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **recommendations** <a name="kw-recommendations"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **recommends** <a name="kw-recommends"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reducing** <a name="kw-reducing"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **response** <a name="kw-response"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **responses** <a name="kw-responses"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **route** <a name="kw-route"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **routes** <a name="kw-routes"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### S
+
+- **SQLAlchemy** <a name="kw-sqlalchemy"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Scalable** <a name="kw-scalable"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Service** <a name="kw-service"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Synopsis** <a name="kw-synopsis"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **System** <a name="kw-system"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **safety** <a name="kw-safety"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scalable** <a name="kw-scalable"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **schemas** <a name="kw-schemas"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **service** <a name="kw-service"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **services** <a name="kw-services"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **set** <a name="kw-set"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **setting** <a name="kw-setting"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **should** <a name="kw-should"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **shutdown** <a name="kw-shutdown"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **simplifies** <a name="kw-simplifies"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **solutions** <a name="kw-solutions"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specific** <a name="kw-specific"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **standardizes** <a name="kw-standardizes"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **startup** <a name="kw-startup"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **static** <a name="kw-static"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **stores** <a name="kw-stores"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **strategies** <a name="kw-strategies"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **streamline** <a name="kw-streamline"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **structures** <a name="kw-structures"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **syntax** <a name="kw-syntax"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **system** <a name="kw-system"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### T
+
+- **These** <a name="kw-these"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **This** <a name="kw-this"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Toolkit** <a name="kw-toolkit"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tailored** <a name="kw-tailored"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tasks** <a name="kw-tasks"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **techniques** <a name="kw-techniques"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **templates** <a name="kw-templates"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **that** <a name="kw-that"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **this** <a name="kw-this"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **throughput** <a name="kw-throughput"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **time** <a name="kw-time"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tool** <a name="kw-tool"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **toolkit** <a name="kw-toolkit"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tools** <a name="kw-tools"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **type** <a name="kw-type"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **types** <a name="kw-types"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### U
+
+- **use** <a name="kw-use"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **utilities** <a name="kw-utilities"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **utilizing** <a name="kw-utilizing"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### V
+
+- **Validation** <a name="kw-validation"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **validation** <a name="kw-validation"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### W
+
+- **What** <a name="kw-what"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What you can build** <a name="kw-what-you-can-build"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **will** <a name="kw-will"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **would** <a name="kw-would"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Y
+
+- **you** <a name="kw-you"></a>
+  - Found in: `rules/python-fastapi-best-practices-cursorrules-prompt-f/README.md`
+  - [View in documentation](./README.md_docs.md)

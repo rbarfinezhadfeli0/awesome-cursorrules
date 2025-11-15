@@ -1,0 +1,799 @@
+# Keywords: README.md
+
+**File**: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+**Total Keywords**: 242
+
+## Keyword Index
+
+
+### A
+
+- **API** <a name="kw-api"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Additionally** <a name="kw-additionally"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **App** <a name="kw-app"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Assistant** <a name="kw-assistant"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Author** <a name="kw-author"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **accuracy** <a name="kw-accuracy"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **accurate** <a name="kw-accurate"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **across** <a name="kw-across"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **additional** <a name="kw-additional"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **adherence** <a name="kw-adherence"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **advanced** <a name="kw-advanced"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **aims** <a name="kw-aims"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **app** <a name="kw-app"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **application** <a name="kw-application"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **applications** <a name="kw-applications"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **architecture** <a name="kw-architecture"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **assistant** <a name="kw-assistant"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **assists** <a name="kw-assists"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **automates** <a name="kw-automates"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### B
+
+- **Based** <a name="kw-based"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Benefits** <a name="kw-benefits"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Best** <a name="kw-best"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **best** <a name="kw-best"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **between** <a name="kw-between"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **browsing** <a name="kw-browsing"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **build** <a name="kw-build"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **built** <a name="kw-built"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### C
+
+- **Cloud** <a name="kw-cloud"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Collaboration** <a name="kw-collaboration"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **can** <a name="kw-can"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **clear** <a name="kw-clear"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cloud** <a name="kw-cloud"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **code** <a name="kw-code"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **collaboration** <a name="kw-collaboration"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **collaborative** <a name="kw-collaborative"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **command** <a name="kw-command"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **common** <a name="kw-common"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **complex** <a name="kw-complex"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **components** <a name="kw-components"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **comprehensive** <a name="kw-comprehensive"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **concepts** <a name="kw-concepts"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **concise** <a name="kw-concise"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **configurations** <a name="kw-configurations"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **consistent** <a name="kw-consistent"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **containerization** <a name="kw-containerization"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **content** <a name="kw-content"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **context** <a name="kw-context"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **control** <a name="kw-control"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **corrections** <a name="kw-corrections"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **coverage** <a name="kw-coverage"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **create** <a name="kw-create"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **creating** <a name="kw-creating"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **creation** <a name="kw-creation"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **curated** <a name="kw-curated"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cursorrules** <a name="kw-cursorrules"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### D
+
+- **Dashboard** <a name="kw-dashboard"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Developers** <a name="kw-developers"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Documentation** <a name="kw-documentation"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **date** <a name="kw-date"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **deploying** <a name="kw-deploying"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **designed** <a name="kw-designed"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **detailed** <a name="kw-detailed"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **develop** <a name="kw-develop"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developers** <a name="kw-developers"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **diagramming** <a name="kw-diagramming"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **digital** <a name="kw-digital"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **discoverability** <a name="kw-discoverability"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **documentation** <a name="kw-documentation"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **documenting** <a name="kw-documenting"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **draft** <a name="kw-draft"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### E
+
+- **Enhancement** <a name="kw-enhancement"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **editing** <a name="kw-editing"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **educational** <a name="kw-educational"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **efficient** <a name="kw-efficient"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasizes** <a name="kw-emphasizes"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enforcement** <a name="kw-enforcement"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **engines** <a name="kw-engines"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enhance** <a name="kw-enhance"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enhanced** <a name="kw-enhanced"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensure** <a name="kw-ensure"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensuring** <a name="kw-ensuring"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **examples** <a name="kw-examples"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **experience** <a name="kw-experience"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **expert** <a name="kw-expert"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **experts** <a name="kw-experts"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **explanations** <a name="kw-explanations"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### F
+
+- **Features** <a name="kw-features"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **facilitates** <a name="kw-facilitates"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **features** <a name="kw-features"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **fills** <a name="kw-fills"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focusing** <a name="kw-focusing"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **formatting** <a name="kw-formatting"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **friendly** <a name="kw-friendly"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **functionality** <a name="kw-functionality"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### G
+
+- **Generator** <a name="kw-generator"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Git** <a name="kw-git"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Guide** <a name="kw-guide"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **gaps** <a name="kw-gaps"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **generate** <a name="kw-generate"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guide** <a name="kw-guide"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guidelines** <a name="kw-guidelines"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guides** <a name="kw-guides"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### H
+
+- **Hub** <a name="kw-hub"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **handling** <a name="kw-handling"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **hands** <a name="kw-hands"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **help** <a name="kw-help"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **helps** <a name="kw-helps"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **highlights** <a name="kw-highlights"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### I
+
+- **Interactive** <a name="kw-interactive"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **implementation** <a name="kw-implementation"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **importance** <a name="kw-importance"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **improve** <a name="kw-improve"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **improving** <a name="kw-improving"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **include** <a name="kw-include"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **input** <a name="kw-input"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **instructions** <a name="kw-instructions"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integrates** <a name="kw-integrates"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integration** <a name="kw-integration"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interactive** <a name="kw-interactive"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### K
+
+- **Kubernetes** <a name="kw-kubernetes"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Kubernetes MkDocs Documentation .cursorrules prompt file** <a name="kw-kubernetes-mkdocs-documentation--cursorrules-prompt-file"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### L
+
+- **latest** <a name="kw-latest"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **learning** <a name="kw-learning"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **like** <a name="kw-like"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **line** <a name="kw-line"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **logical** <a name="kw-logical"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### M
+
+- **Markdown** <a name="kw-markdown"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Metadata** <a name="kw-metadata"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **MkDocs** <a name="kw-mkdocs"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **maintain** <a name="kw-maintain"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **maintaining** <a name="kw-maintaining"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **managing** <a name="kw-managing"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **material** <a name="kw-material"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **metadata** <a name="kw-metadata"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **microservices** <a name="kw-microservices"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modules** <a name="kw-modules"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### N
+
+- **Native** <a name="kw-native"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **native** <a name="kw-native"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **navigation** <a name="kw-navigation"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **notes** <a name="kw-notes"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### O
+
+- **Optimized** <a name="kw-optimized"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview** <a name="kw-overview"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview of .cursorrules prompt** <a name="kw-overview-of--cursorrules-prompt"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **offering** <a name="kw-offering"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **offers** <a name="kw-offers"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **online** <a name="kw-online"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimization** <a name="kw-optimization"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimizes** <a name="kw-optimizes"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **outlines** <a name="kw-outlines"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### P
+
+- **Platform** <a name="kw-platform"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Powered** <a name="kw-powered"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Practices** <a name="kw-practices"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **page** <a name="kw-page"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **platform** <a name="kw-platform"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **plugin** <a name="kw-plugin"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practical** <a name="kw-practical"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practices** <a name="kw-practices"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **process** <a name="kw-process"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **producing** <a name="kw-producing"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **professionals** <a name="kw-professionals"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **projects** <a name="kw-projects"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provides** <a name="kw-provides"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **providing** <a name="kw-providing"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### R
+
+- **Repository** <a name="kw-repository"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **real** <a name="kw-real"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reference** <a name="kw-reference"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **references** <a name="kw-references"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **related** <a name="kw-related"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **release** <a name="kw-release"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **repository** <a name="kw-repository"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **requires** <a name="kw-requires"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **review** <a name="kw-review"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reviews** <a name="kw-reviews"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### S
+
+- **SEO** <a name="kw-seo"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Service** <a name="kw-service"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Style** <a name="kw-style"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Synopsis** <a name="kw-synopsis"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **samzong** <a name="kw-samzong"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scenarios** <a name="kw-scenarios"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **search** <a name="kw-search"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **service** <a name="kw-service"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **services** <a name="kw-services"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **sites** <a name="kw-sites"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **snippets** <a name="kw-snippets"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **solutions** <a name="kw-solutions"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specific** <a name="kw-specific"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specifically** <a name="kw-specifically"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specifies** <a name="kw-specifies"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **stable** <a name="kw-stable"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **standards** <a name="kw-standards"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **step** <a name="kw-step"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **streamlined** <a name="kw-streamlined"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **structure** <a name="kw-structure"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **structured** <a name="kw-structured"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **structuring** <a name="kw-structuring"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **style** <a name="kw-style"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggests** <a name="kw-suggests"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **supplies** <a name="kw-supplies"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **systems** <a name="kw-systems"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### T
+
+- **Technical** <a name="kw-technical"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **These** <a name="kw-these"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **This** <a name="kw-this"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Tool** <a name="kw-tool"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Tutorial** <a name="kw-tutorial"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tags** <a name="kw-tags"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tailored** <a name="kw-tailored"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **task** <a name="kw-task"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **technical** <a name="kw-technical"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **technically** <a name="kw-technically"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **technologies** <a name="kw-technologies"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **terminology** <a name="kw-terminology"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **that** <a name="kw-that"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **this** <a name="kw-this"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **thorough** <a name="kw-thorough"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **time** <a name="kw-time"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **titles** <a name="kw-titles"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tool** <a name="kw-tool"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **topics** <a name="kw-topics"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **troubleshooting** <a name="kw-troubleshooting"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tutorials** <a name="kw-tutorials"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### U
+
+- **Users** <a name="kw-users"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Using** <a name="kw-using"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **update** <a name="kw-update"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **updates** <a name="kw-updates"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **usability** <a name="kw-usability"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **usage** <a name="kw-usage"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **use** <a name="kw-use"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **user** <a name="kw-user"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### V
+
+- **version** <a name="kw-version"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **versions** <a name="kw-versions"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### W
+
+- **What** <a name="kw-what"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What you can build** <a name="kw-what-you-can-build"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Writer** <a name="kw-writer"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **website** <a name="kw-website"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **will** <a name="kw-will"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **would** <a name="kw-would"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **writers** <a name="kw-writers"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **writing** <a name="kw-writing"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Y
+
+- **you** <a name="kw-you"></a>
+  - Found in: `rules/kubernetes-mkdocs-documentation-cursorrules-prompt/README.md`
+  - [View in documentation](./README.md_docs.md)

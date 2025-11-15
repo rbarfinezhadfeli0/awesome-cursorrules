@@ -1,0 +1,796 @@
+# Keywords: README.md
+
+**File**: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+**Total Keywords**: 240
+
+## Keyword Index
+
+
+### A
+
+- **ASCII** <a name="kw-ascii"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ASCII Simulation Game .cursorrules prompt file** <a name="kw-ascii-simulation-game--cursorrules-prompt-file"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Analyzer** <a name="kw-analyzer"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Author** <a name="kw-author"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **active** <a name="kw-active"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **aiding** <a name="kw-aiding"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allocation** <a name="kw-allocation"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allow** <a name="kw-allow"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allowing** <a name="kw-allowing"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analyze** <a name="kw-analyze"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ancient** <a name="kw-ancient"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **app** <a name="kw-app"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **application** <a name="kw-application"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **are** <a name="kw-are"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **areas** <a name="kw-areas"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **armies** <a name="kw-armies"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **army** <a name="kw-army"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **art** <a name="kw-art"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **aspect** <a name="kw-aspect"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **autonomous** <a name="kw-autonomous"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **availability** <a name="kw-availability"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### B
+
+- **Balance** <a name="kw-balance"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Battle** <a name="kw-battle"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Benefits** <a name="kw-benefits"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Build** <a name="kw-build"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **balanced** <a name="kw-balanced"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **based** <a name="kw-based"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **battle** <a name="kw-battle"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **battles** <a name="kw-battles"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **benefit** <a name="kw-benefit"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **best** <a name="kw-best"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **between** <a name="kw-between"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **build** <a name="kw-build"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### C
+
+- **CRT** <a name="kw-crt"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Chain** <a name="kw-chain"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Charts** <a name="kw-charts"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Conway** <a name="kw-conway"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Create** <a name="kw-create"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **can** <a name="kw-can"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **capabilities** <a name="kw-capabilities"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **chain** <a name="kw-chain"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **charts** <a name="kw-charts"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **civilizations** <a name="kw-civilizations"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **claimed** <a name="kw-claimed"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **code** <a name="kw-code"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **collects** <a name="kw-collects"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **colored** <a name="kw-colored"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **compete** <a name="kw-compete"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **complex** <a name="kw-complex"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **comprehensive** <a name="kw-comprehensive"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **concepts** <a name="kw-concepts"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **context** <a name="kw-context"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **control** <a name="kw-control"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **create** <a name="kw-create"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **creating** <a name="kw-creating"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **current** <a name="kw-current"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cursorrules** <a name="kw-cursorrules"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### D
+
+- **Design** <a name="kw-design"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Detailed** <a name="kw-detailed"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Develop** <a name="kw-develop"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Dynamics** <a name="kw-dynamics"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **decision** <a name="kw-decision"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **decisions** <a name="kw-decisions"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **deployment** <a name="kw-deployment"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **describes** <a name="kw-describes"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **detail** <a name="kw-detail"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **detailed** <a name="kw-detailed"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developers** <a name="kw-developers"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **development** <a name="kw-development"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dice** <a name="kw-dice"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **display** <a name="kw-display"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **displays** <a name="kw-displays"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **distribution** <a name="kw-distribution"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dynamics** <a name="kw-dynamics"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### E
+
+- **Economic** <a name="kw-economic"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Evaluator** <a name="kw-evaluator"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Expansion** <a name="kw-expansion"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Explorer** <a name="kw-explorer"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **each** <a name="kw-each"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **educational** <a name="kw-educational"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **effects** <a name="kw-effects"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasized** <a name="kw-emphasized"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasizing** <a name="kw-emphasizing"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **every** <a name="kw-every"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **examples** <a name="kw-examples"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **expand** <a name="kw-expand"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **expanding** <a name="kw-expanding"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **expansion** <a name="kw-expansion"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### F
+
+- **Framework** <a name="kw-framework"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **features** <a name="kw-features"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focusing** <a name="kw-focusing"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **framework** <a name="kw-framework"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### G
+
+- **Game** <a name="kw-game"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Growth** <a name="kw-growth"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **game** <a name="kw-game"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **gameplay** <a name="kw-gameplay"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **games** <a name="kw-games"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **generated** <a name="kw-generated"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **generation** <a name="kw-generation"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **gold** <a name="kw-gold"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **graphics** <a name="kw-graphics"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **graphs** <a name="kw-graphs"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **grid** <a name="kw-grid"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **grids** <a name="kw-grids"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **growth** <a name="kw-growth"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guidance** <a name="kw-guidance"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### H
+
+- **Historical** <a name="kw-historical"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **haldave159** <a name="kw-haldave159"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **helping** <a name="kw-helping"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **historical** <a name="kw-historical"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **history** <a name="kw-history"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **how** <a name="kw-how"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### I
+
+- **Implement** <a name="kw-implement"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **impacts** <a name="kw-impacts"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **importance** <a name="kw-importance"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **include** <a name="kw-include"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **insight** <a name="kw-insight"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **insights** <a name="kw-insights"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **inspired** <a name="kw-inspired"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interactions** <a name="kw-interactions"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interactive** <a name="kw-interactive"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **into** <a name="kw-into"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### K
+
+- **Key** <a name="kw-key"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### L
+
+- **Life** <a name="kw-life"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **lands** <a name="kw-lands"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **level** <a name="kw-level"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **like** <a name="kw-like"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **logging** <a name="kw-logging"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **logistics** <a name="kw-logistics"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **logs** <a name="kw-logs"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### M
+
+- **Map** <a name="kw-map"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **make** <a name="kw-make"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **making** <a name="kw-making"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **management** <a name="kw-management"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **map** <a name="kw-map"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **mechanics** <a name="kw-mechanics"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **mimic** <a name="kw-mimic"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **mirrors** <a name="kw-mirrors"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **monitor** <a name="kw-monitor"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **mountains** <a name="kw-mountains"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### N
+
+- **Nation** <a name="kw-nation"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Nations** <a name="kw-nations"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **nation** <a name="kw-nation"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **nations** <a name="kw-nations"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **neutral** <a name="kw-neutral"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### O
+
+- **Observer** <a name="kw-observer"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Offer** <a name="kw-offer"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview** <a name="kw-overview"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview of .cursorrules prompt** <a name="kw-overview-of--cursorrules-prompt"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **observe** <a name="kw-observe"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **observer** <a name="kw-observer"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **offering** <a name="kw-offering"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **offers** <a name="kw-offers"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **overview** <a name="kw-overview"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **owner** <a name="kw-owner"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### P
+
+- **Produce** <a name="kw-produce"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **parameters** <a name="kw-parameters"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **participant** <a name="kw-participant"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **peace** <a name="kw-peace"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **platform** <a name="kw-platform"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **player** <a name="kw-player"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practices** <a name="kw-practices"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **procedurally** <a name="kw-procedurally"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **processes** <a name="kw-processes"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **providing** <a name="kw-providing"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **purposes** <a name="kw-purposes"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### R
+
+- **Resource** <a name="kw-resource"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **random** <a name="kw-random"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **rarity** <a name="kw-rarity"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **rather** <a name="kw-rather"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **rendered** <a name="kw-rendered"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **resource** <a name="kw-resource"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **resources** <a name="kw-resources"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **rivers** <a name="kw-rivers"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **roads** <a name="kw-roads"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **roll** <a name="kw-roll"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### S
+
+- **Simulation** <a name="kw-simulation"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Simulator** <a name="kw-simulator"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Strategic** <a name="kw-strategic"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Strategy** <a name="kw-strategy"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Style** <a name="kw-style"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Supply** <a name="kw-supply"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Synopsis** <a name="kw-synopsis"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **see** <a name="kw-see"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **set** <a name="kw-set"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **similar** <a name="kw-similar"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **simulates** <a name="kw-simulates"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **simulation** <a name="kw-simulation"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **simulations** <a name="kw-simulations"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specific** <a name="kw-specific"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **square** <a name="kw-square"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **strategic** <a name="kw-strategic"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **strategies** <a name="kw-strategies"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **strategy** <a name="kw-strategy"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **study** <a name="kw-study"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **style** <a name="kw-style"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **sub** <a name="kw-sub"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **supply** <a name="kw-supply"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### T
+
+- **This** <a name="kw-this"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **teaching** <a name="kw-teaching"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **terrains** <a name="kw-terrains"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **territories** <a name="kw-territories"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **territory** <a name="kw-territory"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **than** <a name="kw-than"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **that** <a name="kw-that"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **their** <a name="kw-their"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **them** <a name="kw-them"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **then** <a name="kw-then"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **through** <a name="kw-through"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **throughout** <a name="kw-throughout"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **thus** <a name="kw-thus"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **times** <a name="kw-times"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tool** <a name="kw-tool"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **track** <a name="kw-track"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **trackable** <a name="kw-trackable"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **trade** <a name="kw-trade"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **trading** <a name="kw-trading"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **transportation** <a name="kw-transportation"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **turn** <a name="kw-turn"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### U
+
+- **Users** <a name="kw-users"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **understand** <a name="kw-understand"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **users** <a name="kw-users"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **uses** <a name="kw-uses"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### V
+
+- **Visualizer** <a name="kw-visualizer"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **valuation** <a name="kw-valuation"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **various** <a name="kw-various"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **visualizes** <a name="kw-visualizes"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### W
+
+- **What** <a name="kw-what"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What you can build** <a name="kw-what-you-can-build"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **war** <a name="kw-war"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **warfare** <a name="kw-warfare"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **watch** <a name="kw-watch"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **web** <a name="kw-web"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **where** <a name="kw-where"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **would** <a name="kw-would"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Y
+
+- **you** <a name="kw-you"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Z
+
+- **zoom** <a name="kw-zoom"></a>
+  - Found in: `rules/ascii-simulation-game-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)

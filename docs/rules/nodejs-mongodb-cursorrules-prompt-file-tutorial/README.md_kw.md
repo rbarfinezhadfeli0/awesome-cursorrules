@@ -1,0 +1,865 @@
+# Keywords: README.md
+
+**File**: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+**Total Keywords**: 263
+
+## Keyword Index
+
+
+### A
+
+- **API** <a name="kw-api"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Admin** <a name="kw-admin"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Analytics** <a name="kw-analytics"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Applications** <a name="kw-applications"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Archive** <a name="kw-archive"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Author** <a name="kw-author"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **accurately** <a name="kw-accurately"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **achievements** <a name="kw-achievements"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **actual** <a name="kw-actual"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **adherence** <a name="kw-adherence"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **adhering** <a name="kw-adhering"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **admin** <a name="kw-admin"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **administrators** <a name="kw-administrators"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **advises** <a name="kw-advises"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **after** <a name="kw-after"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **aids** <a name="kw-aids"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allows** <a name="kw-allows"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allxdamnxday** <a name="kw-allxdamnxday"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analyze** <a name="kw-analyze"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analyzes** <a name="kw-analyzes"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **application** <a name="kw-application"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **approach** <a name="kw-approach"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **approval** <a name="kw-approval"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **approve** <a name="kw-approve"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **approved** <a name="kw-approved"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **archive** <a name="kw-archive"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **are** <a name="kw-are"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **assessment** <a name="kw-assessment"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **authentication** <a name="kw-authentication"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **automate** <a name="kw-automate"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### B
+
+- **Based** <a name="kw-based"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Benefits** <a name="kw-benefits"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Bet** <a name="kw-bet"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Betting** <a name="kw-betting"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Build** <a name="kw-build"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **backend** <a name="kw-backend"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **based** <a name="kw-based"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **before** <a name="kw-before"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **benefit** <a name="kw-benefit"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **best** <a name="kw-best"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **betting** <a name="kw-betting"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **board** <a name="kw-board"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **build** <a name="kw-build"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **building** <a name="kw-building"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **business** <a name="kw-business"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### C
+
+- **Community** <a name="kw-community"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Comprehensive** <a name="kw-comprehensive"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Create** <a name="kw-create"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **can** <a name="kw-can"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **code** <a name="kw-code"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **coding** <a name="kw-coding"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **community** <a name="kw-community"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **comprehensive** <a name="kw-comprehensive"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **comprehensively** <a name="kw-comprehensively"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **confidentially** <a name="kw-confidentially"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **control** <a name="kw-control"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **creating** <a name="kw-creating"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **creation** <a name="kw-creation"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cursorrules** <a name="kw-cursorrules"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### D
+
+- **Dashboard** <a name="kw-dashboard"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Develop** <a name="kw-develop"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Developers** <a name="kw-developers"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Development** <a name="kw-development"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Docker** <a name="kw-docker"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **data** <a name="kw-data"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **decision** <a name="kw-decision"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **deployment** <a name="kw-deployment"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **detailed** <a name="kw-detailed"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developers** <a name="kw-developers"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developing** <a name="kw-developing"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **development** <a name="kw-development"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **discuss** <a name="kw-discuss"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **discussion** <a name="kw-discussion"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **driven** <a name="kw-driven"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### E
+
+- **Ensures** <a name="kw-ensures"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Entry** <a name="kw-entry"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Experience** <a name="kw-experience"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **easily** <a name="kw-easily"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **efficient** <a name="kw-efficient"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **efficiently** <a name="kw-efficiently"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasizes** <a name="kw-emphasizes"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **encapsulated** <a name="kw-encapsulated"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **endpoints** <a name="kw-endpoints"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **engage** <a name="kw-engage"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **engagement** <a name="kw-engagement"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **engaging** <a name="kw-engaging"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enhancing** <a name="kw-enhancing"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enjoy** <a name="kw-enjoy"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensuring** <a name="kw-ensuring"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **entries** <a name="kw-entries"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **entry** <a name="kw-entry"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **environment** <a name="kw-environment"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **error** <a name="kw-error"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **especially** <a name="kw-especially"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **experience** <a name="kw-experience"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### F
+
+- **Forum** <a name="kw-forum"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **fair** <a name="kw-fair"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **feature** <a name="kw-feature"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **features** <a name="kw-features"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **featuring** <a name="kw-featuring"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **flow** <a name="kw-flow"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **flows** <a name="kw-flows"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **following** <a name="kw-following"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **fostering** <a name="kw-fostering"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **future** <a name="kw-future"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### G
+
+- **Gamified** <a name="kw-gamified"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Gateway** <a name="kw-gateway"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Git** <a name="kw-git"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **game** <a name="kw-game"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **games** <a name="kw-games"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **gamified** <a name="kw-gamified"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **get** <a name="kw-get"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guidelines** <a name="kw-guidelines"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### H
+
+- **History** <a name="kw-history"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **handles** <a name="kw-handles"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **handling** <a name="kw-handling"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **helping** <a name="kw-helping"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **historical** <a name="kw-historical"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### I
+
+- **Implement** <a name="kw-implement"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Insights** <a name="kw-insights"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Interactive** <a name="kw-interactive"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **implementation** <a name="kw-implementation"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **implementing** <a name="kw-implementing"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **improve** <a name="kw-improve"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **including** <a name="kw-including"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **industry** <a name="kw-industry"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **input** <a name="kw-input"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **insights** <a name="kw-insights"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integrated** <a name="kw-integrated"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interactively** <a name="kw-interactively"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interface** <a name="kw-interface"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interfaces** <a name="kw-interfaces"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **intuitive** <a name="kw-intuitive"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### J
+
+- **join** <a name="kw-join"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### K
+
+- **Key** <a name="kw-key"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### L
+
+- **Launch** <a name="kw-launch"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **leverage** <a name="kw-leverage"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **limiting** <a name="kw-limiting"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **live** <a name="kw-live"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **logic** <a name="kw-logic"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### M
+
+- **Management** <a name="kw-management"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **MongoDB** <a name="kw-mongodb"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **making** <a name="kw-making"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **manage** <a name="kw-manage"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **management** <a name="kw-management"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **managing** <a name="kw-managing"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **methods** <a name="kw-methods"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **monitor** <a name="kw-monitor"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **more** <a name="kw-more"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### N
+
+- **Node** <a name="kw-node"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Node.js MongoDB .cursorrules prompt file tutorial** <a name="kw-node-js-mongodb--cursorrules-prompt-file-tutorial"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **navigation** <a name="kw-navigation"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### O
+
+- **Offer** <a name="kw-offer"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Online** <a name="kw-online"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Optional** <a name="kw-optional"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview** <a name="kw-overview"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview of .cursorrules prompt** <a name="kw-overview-of--cursorrules-prompt"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **offer** <a name="kw-offer"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **outline** <a name="kw-outline"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **outlines** <a name="kw-outlines"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### P
+
+- **Participants** <a name="kw-participants"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Payment** <a name="kw-payment"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Platform** <a name="kw-platform"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Pool** <a name="kw-pool"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Provide** <a name="kw-provide"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Pseudocode** <a name="kw-pseudocode"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **panel** <a name="kw-panel"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **participants** <a name="kw-participants"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **past** <a name="kw-past"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **payment** <a name="kw-payment"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **payments** <a name="kw-payments"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **performance** <a name="kw-performance"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **performances** <a name="kw-performances"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **personal** <a name="kw-personal"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **pick** <a name="kw-pick"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **picks** <a name="kw-picks"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **platform** <a name="kw-platform"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **play** <a name="kw-play"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **pool** <a name="kw-pool"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **pools** <a name="kw-pools"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practices** <a name="kw-practices"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **precision** <a name="kw-precision"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **process** <a name="kw-process"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **processes** <a name="kw-processes"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provides** <a name="kw-provides"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **providing** <a name="kw-providing"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **pseudocode** <a name="kw-pseudocode"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **purposes** <a name="kw-purposes"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### R
+
+- **RESTful** <a name="kw-restful"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **React** <a name="kw-react"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Real** <a name="kw-real"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **real** <a name="kw-real"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reject** <a name="kw-reject"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **request** <a name="kw-request"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **requests** <a name="kw-requests"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **requirements** <a name="kw-requirements"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **results** <a name="kw-results"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **robust** <a name="kw-robust"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **rules** <a name="kw-rules"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### S
+
+- **Scoring** <a name="kw-scoring"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Secure** <a name="kw-secure"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Sports** <a name="kw-sports"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Synopsis** <a name="kw-synopsis"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **System** <a name="kw-system"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **same** <a name="kw-same"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scores** <a name="kw-scores"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scoring** <a name="kw-scoring"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **secure** <a name="kw-secure"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **see** <a name="kw-see"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **share** <a name="kw-share"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **shared** <a name="kw-shared"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specified** <a name="kw-specified"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **sports** <a name="kw-sports"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **standings** <a name="kw-standings"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **starting** <a name="kw-starting"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **state** <a name="kw-state"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **statistics** <a name="kw-statistics"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **status** <a name="kw-status"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **statuses** <a name="kw-statuses"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **strategies** <a name="kw-strategies"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **strategize** <a name="kw-strategize"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **strict** <a name="kw-strict"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **structured** <a name="kw-structured"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **submission** <a name="kw-submission"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **submit** <a name="kw-submit"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **such** <a name="kw-such"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggested** <a name="kw-suggested"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **system** <a name="kw-system"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **systems** <a name="kw-systems"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### T
+
+- **Toolkit** <a name="kw-toolkit"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Tracking** <a name="kw-tracking"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **technologies** <a name="kw-technologies"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **that** <a name="kw-that"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **their** <a name="kw-their"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **this** <a name="kw-this"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **time** <a name="kw-time"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tool** <a name="kw-tool"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **toolkit** <a name="kw-toolkit"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **track** <a name="kw-track"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tracking** <a name="kw-tracking"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **transfer** <a name="kw-transfer"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **transitions** <a name="kw-transitions"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **transparency** <a name="kw-transparency"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tutorial** <a name="kw-tutorial"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### U
+
+- **User** <a name="kw-user"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **updates** <a name="kw-updates"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **upon** <a name="kw-upon"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **user** <a name="kw-user"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **users** <a name="kw-users"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### V
+
+- **validated** <a name="kw-validated"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **validation** <a name="kw-validation"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **view** <a name="kw-view"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **viewing** <a name="kw-viewing"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### W
+
+- **What** <a name="kw-what"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What you can build** <a name="kw-what-you-can-build"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **web** <a name="kw-web"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **where** <a name="kw-where"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **within** <a name="kw-within"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **would** <a name="kw-would"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Y
+
+- **you** <a name="kw-you"></a>
+  - Found in: `rules/nodejs-mongodb-cursorrules-prompt-file-tutorial/README.md`
+  - [View in documentation](./README.md_docs.md)

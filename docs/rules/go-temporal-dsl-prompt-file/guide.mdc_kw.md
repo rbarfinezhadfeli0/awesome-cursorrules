@@ -1,0 +1,895 @@
+# Keywords: guide.mdc
+
+**File**: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+**Total Keywords**: 274
+
+## Keyword Index
+
+
+### A
+
+- **Activities** <a name="kw-activities"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **Activity** <a name="kw-activity"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **ActivityInvocation** <a name="kw-activityinvocation"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **Agentic** <a name="kw-agentic"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **Agents** <a name="kw-agents"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **Always** <a name="kw-always"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **Are** <a name="kw-are"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **Arguments** <a name="kw-arguments"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **actions** <a name="kw-actions"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **activities** <a name="kw-activities"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **activity** <a name="kw-activity"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **actual** <a name="kw-actual"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **agent** <a name="kw-agent"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **alwaysApply** <a name="kw-alwaysapply"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **are** <a name="kw-are"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **ask** <a name="kw-ask"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **assist** <a name="kw-assist"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **automated** <a name="kw-automated"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+
+### B
+
+- **Based** <a name="kw-based"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **Break** <a name="kw-break"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **Building** <a name="kw-building"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **based** <a name="kw-based"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **basic** <a name="kw-basic"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **before** <a name="kw-before"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **behavior** <a name="kw-behavior"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **between** <a name="kw-between"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **bindings** <a name="kw-bindings"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **block** <a name="kw-block"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **blocks** <a name="kw-blocks"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **building** <a name="kw-building"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **business** <a name="kw-business"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+
+### C
+
+- **Coding** <a name="kw-coding"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **Comment** <a name="kw-comment"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **Concepts** <a name="kw-concepts"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **Concrete** <a name="kw-concrete"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **Construct** <a name="kw-construct"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **Consult** <a name="kw-consult"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **Contains** <a name="kw-contains"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **Core** <a name="kw-core"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **Create** <a name="kw-create"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **can** <a name="kw-can"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **carefully** <a name="kw-carefully"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **chapter** <a name="kw-chapter"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **checks** <a name="kw-checks"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **clarify** <a name="kw-clarify"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **clean** <a name="kw-clean"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **code** <a name="kw-code"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **collaboration** <a name="kw-collaboration"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **complex** <a name="kw-complex"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **confirm** <a name="kw-confirm"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **context** <a name="kw-context"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **conventions** <a name="kw-conventions"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **core** <a name="kw-core"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **correct** <a name="kw-correct"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **correctness** <a name="kw-correctness"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **creating** <a name="kw-creating"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **crucial** <a name="kw-crucial"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **custom** <a name="kw-custom"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+
+### D
+
+- **DSL** <a name="kw-dsl"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **Data** <a name="kw-data"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **Define** <a name="kw-define"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **Defines** <a name="kw-defines"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **Design** <a name="kw-design"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **Determine** <a name="kw-determine"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **Does** <a name="kw-does"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **data** <a name="kw-data"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **declaratively** <a name="kw-declaratively"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **define** <a name="kw-define"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **defined** <a name="kw-defined"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **definition** <a name="kw-definition"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **definitions** <a name="kw-definitions"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **derived** <a name="kw-derived"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **description** <a name="kw-description"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **design** <a name="kw-design"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **designed** <a name="kw-designed"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **determines** <a name="kw-determines"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **done** <a name="kw-done"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **down** <a name="kw-down"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **dsl** <a name="kw-dsl"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **during** <a name="kw-during"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+
+### E
+
+- **Ensure** <a name="kw-ensure"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **each** <a name="kw-each"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **effectively** <a name="kw-effectively"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **entire** <a name="kw-entire"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **etc** <a name="kw-etc"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **exact** <a name="kw-exact"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **example** <a name="kw-example"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **examples** <a name="kw-examples"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **execution** <a name="kw-execution"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **existing** <a name="kw-existing"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **expected** <a name="kw-expected"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+
+### F
+
+- **Files** <a name="kw-files"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **Flow** <a name="kw-flow"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **false** <a name="kw-false"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **feedback** <a name="kw-feedback"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **files** <a name="kw-files"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **flow** <a name="kw-flow"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **following** <a name="kw-following"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **frequently** <a name="kw-frequently"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **function** <a name="kw-function"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **functionality** <a name="kw-functionality"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **functions** <a name="kw-functions"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+
+### G
+
+- **Generate** <a name="kw-generate"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **generated** <a name="kw-generated"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **generates** <a name="kw-generates"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **globs** <a name="kw-globs"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **goals** <a name="kw-goals"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **guide** <a name="kw-guide"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **guidelines** <a name="kw-guidelines"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+
+### H
+
+- **High** <a name="kw-high"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **Human** <a name="kw-human"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **Humans** <a name="kw-humans"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **handling** <a name="kw-handling"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **have** <a name="kw-have"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **helps** <a name="kw-helps"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **high** <a name="kw-high"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **how** <a name="kw-how"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **human** <a name="kw-human"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **humans** <a name="kw-humans"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+
+### I
+
+- **Idea** <a name="kw-idea"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **Identify** <a name="kw-identify"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **Implement** <a name="kw-implement"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **Implementation** <a name="kw-implementation"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **identified** <a name="kw-identified"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **implement** <a name="kw-implement"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **implementation** <a name="kw-implementation"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **implementing** <a name="kw-implementing"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **implements** <a name="kw-implements"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **important** <a name="kw-important"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **index** <a name="kw-index"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **initial** <a name="kw-initial"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **input** <a name="kw-input"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **inputs** <a name="kw-inputs"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **intended** <a name="kw-intended"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **into** <a name="kw-into"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **invoke** <a name="kw-invoke"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **involved** <a name="kw-involved"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **itself** <a name="kw-itself"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+
+### K
+
+- **Keep** <a name="kw-keep"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **Key** <a name="kw-key"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+
+### L
+
+- **Level** <a name="kw-level"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **Low** <a name="kw-low"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **level** <a name="kw-level"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **list** <a name="kw-list"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **logging** <a name="kw-logging"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **logic** <a name="kw-logic"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **looking** <a name="kw-looking"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+
+### M
+
+- **Medium** <a name="kw-medium"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **Modify** <a name="kw-modify"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **main** <a name="kw-main"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **map** <a name="kw-map"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **match** <a name="kw-match"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **mdc** <a name="kw-mdc"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **mentally** <a name="kw-mentally"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **methods** <a name="kw-methods"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **modifying** <a name="kw-modifying"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **most** <a name="kw-most"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+
+### N
+
+- **Name** <a name="kw-name"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **name** <a name="kw-name"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **names** <a name="kw-names"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **naming** <a name="kw-naming"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **necessary** <a name="kw-necessary"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **need** <a name="kw-need"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **needed** <a name="kw-needed"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **needs** <a name="kw-needs"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **nested** <a name="kw-nested"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **new** <a name="kw-new"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+
+### O
+
+- **Outline** <a name="kw-outline"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **order** <a name="kw-order"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **out** <a name="kw-out"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **outline** <a name="kw-outline"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **output** <a name="kw-output"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **overall** <a name="kw-overall"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **overview** <a name="kw-overview"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+
+### P
+
+- **Parallel** <a name="kw-parallel"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **Plan** <a name="kw-plan"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **parallel** <a name="kw-parallel"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **pass** <a name="kw-pass"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **passing** <a name="kw-passing"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **perform** <a name="kw-perform"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **possible** <a name="kw-possible"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **precisely** <a name="kw-precisely"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **present** <a name="kw-present"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **previous** <a name="kw-previous"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **process** <a name="kw-process"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **project** <a name="kw-project"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **propose** <a name="kw-propose"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **proposed** <a name="kw-proposed"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+
+### R
+
+- **Recap** <a name="kw-recap"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **Refer** <a name="kw-refer"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **Refine** <a name="kw-refine"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **Requirements** <a name="kw-requirements"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **Result** <a name="kw-result"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **Review** <a name="kw-review"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **Root** <a name="kw-root"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **Rules** <a name="kw-rules"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **read** <a name="kw-read"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **readable** <a name="kw-readable"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **referencing** <a name="kw-referencing"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **refine** <a name="kw-refine"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **relevant** <a name="kw-relevant"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **required** <a name="kw-required"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **requirements** <a name="kw-requirements"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **result** <a name="kw-result"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **review** <a name="kw-review"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **rule** <a name="kw-rule"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **ruleset** <a name="kw-ruleset"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **run** <a name="kw-run"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+
+### S
+
+- **Sequence** <a name="kw-sequence"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **Should** <a name="kw-should"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **SimpleDSLWorkflow** <a name="kw-simpledslworkflow"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **Statement** <a name="kw-statement"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **Step** <a name="kw-step"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **Steps** <a name="kw-steps"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **separate** <a name="kw-separate"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **sequence** <a name="kw-sequence"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **sequential** <a name="kw-sequential"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **should** <a name="kw-should"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **signatures** <a name="kw-signatures"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **simple** <a name="kw-simple"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **simplest** <a name="kw-simplest"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **single** <a name="kw-single"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **sketch** <a name="kw-sketch"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **source** <a name="kw-source"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **specify** <a name="kw-specify"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **start** <a name="kw-start"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **step** <a name="kw-step"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **steps** <a name="kw-steps"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **stored** <a name="kw-stored"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **strictly** <a name="kw-strictly"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **string** <a name="kw-string"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **strings** <a name="kw-strings"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **struct** <a name="kw-struct"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **structs** <a name="kw-structs"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **structure** <a name="kw-structure"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **subsequent** <a name="kw-subsequent"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **suggests** <a name="kw-suggests"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **syntax** <a name="kw-syntax"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+
+### T
+
+- **Temporal** <a name="kw-temporal"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **This** <a name="kw-this"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **task** <a name="kw-task"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **tasks** <a name="kw-tasks"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **that** <a name="kw-that"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **their** <a name="kw-their"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **them** <a name="kw-them"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **then** <a name="kw-then"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **there** <a name="kw-there"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **these** <a name="kw-these"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **this** <a name="kw-this"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **through** <a name="kw-through"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **time** <a name="kw-time"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+
+### U
+
+- **Understand** <a name="kw-understand"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **usage** <a name="kw-usage"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **used** <a name="kw-used"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+
+### V
+
+- **VERY** <a name="kw-very"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **Variables** <a name="kw-variables"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **Visualize** <a name="kw-visualize"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **values** <a name="kw-values"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **variable** <a name="kw-variable"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+
+### W
+
+- **What** <a name="kw-what"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **Workflow** <a name="kw-workflow"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **warning** <a name="kw-warning"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **were** <a name="kw-were"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **what** <a name="kw-what"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **where** <a name="kw-where"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **which** <a name="kw-which"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **will** <a name="kw-will"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **within** <a name="kw-within"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **work** <a name="kw-work"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **workflow** <a name="kw-workflow"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+- **workflows** <a name="kw-workflows"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)
+
+### Y
+
+- **you** <a name="kw-you"></a>
+  - Found in: `rules/go-temporal-dsl-prompt-file/guide.mdc`
+  - [View in documentation](./guide.mdc_docs.md)

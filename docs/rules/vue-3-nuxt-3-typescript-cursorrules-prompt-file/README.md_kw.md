@@ -1,0 +1,730 @@
+# Keywords: README.md
+
+**File**: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+**Total Keywords**: 220
+
+## Keyword Index
+
+
+### A
+
+- **API** <a name="kw-api"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Apps** <a name="kw-apps"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Author** <a name="kw-author"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **adding** <a name="kw-adding"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **adheres** <a name="kw-adheres"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **adhering** <a name="kw-adhering"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **advocates** <a name="kw-advocates"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **aims** <a name="kw-aims"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **also** <a name="kw-also"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analyze** <a name="kw-analyze"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **application** <a name="kw-application"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **applications** <a name="kw-applications"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **approach** <a name="kw-approach"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **are** <a name="kw-are"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **avoiding** <a name="kw-avoiding"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### B
+
+- **Benefits** <a name="kw-benefits"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Best** <a name="kw-best"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Build** <a name="kw-build"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **based** <a name="kw-based"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **best** <a name="kw-best"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **bottlenecks** <a name="kw-bottlenecks"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **build** <a name="kw-build"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **bundle** <a name="kw-bundle"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### C
+
+- **CSS** <a name="kw-css"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Component** <a name="kw-component"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Composition** <a name="kw-composition"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Create** <a name="kw-create"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **can** <a name="kw-can"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **capabilities** <a name="kw-capabilities"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cases** <a name="kw-cases"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **chunking** <a name="kw-chunking"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **clarity** <a name="kw-clarity"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **clear** <a name="kw-clear"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **code** <a name="kw-code"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **codetie** <a name="kw-codetie"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **collection** <a name="kw-collection"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **common** <a name="kw-common"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **complete** <a name="kw-complete"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **component** <a name="kw-component"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **components** <a name="kw-components"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **configurations** <a name="kw-configurations"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **conventions** <a name="kw-conventions"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **conversions** <a name="kw-conversions"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **covering** <a name="kw-covering"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **create** <a name="kw-create"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **critical** <a name="kw-critical"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cursorrules** <a name="kw-cursorrules"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **customizable** <a name="kw-customizable"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### D
+
+- **Dashboard** <a name="kw-dashboard"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Design** <a name="kw-design"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Develop** <a name="kw-develop"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Developers** <a name="kw-developers"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Dynamic** <a name="kw-dynamic"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dashboard** <a name="kw-dashboard"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **data** <a name="kw-data"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **design** <a name="kw-design"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **detailing** <a name="kw-detailing"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developers** <a name="kw-developers"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developing** <a name="kw-developing"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **development** <a name="kw-development"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dynamic** <a name="kw-dynamic"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### E
+
+- **Enhancement** <a name="kw-enhancement"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **educational** <a name="kw-educational"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasizes** <a name="kw-emphasizes"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enhance** <a name="kw-enhance"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensuring** <a name="kw-ensuring"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enums** <a name="kw-enums"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **examples** <a name="kw-examples"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **exercises** <a name="kw-exercises"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### F
+
+- **favoring** <a name="kw-favoring"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **first** <a name="kw-first"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focus** <a name="kw-focus"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focused** <a name="kw-focused"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focusing** <a name="kw-focusing"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **format** <a name="kw-format"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **functional** <a name="kw-functional"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **functions** <a name="kw-functions"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### G
+
+- **Guide** <a name="kw-guide"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **grade** <a name="kw-grade"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guide** <a name="kw-guide"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guidelines** <a name="kw-guidelines"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### H
+
+- **handling** <a name="kw-handling"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **helping** <a name="kw-helping"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **helps** <a name="kw-helps"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### I
+
+- **Image** <a name="kw-image"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **identify** <a name="kw-identify"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **image** <a name="kw-image"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **implement** <a name="kw-implement"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **implementing** <a name="kw-implementing"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **imports** <a name="kw-imports"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **improved** <a name="kw-improved"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **improving** <a name="kw-improving"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **including** <a name="kw-including"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **instructions** <a name="kw-instructions"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interactive** <a name="kw-interactive"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interfaces** <a name="kw-interfaces"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### L
+
+- **Learning** <a name="kw-learning"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Library** <a name="kw-library"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Loading** <a name="kw-loading"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **lazy** <a name="kw-lazy"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **leverage** <a name="kw-leverage"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **leveraging** <a name="kw-leveraging"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **library** <a name="kw-library"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **like** <a name="kw-like"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **loading** <a name="kw-loading"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### M
+
+- **Monitoring** <a name="kw-monitoring"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **maintainable** <a name="kw-maintainable"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **metrics** <a name="kw-metrics"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **mobile** <a name="kw-mobile"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **modern** <a name="kw-modern"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **more** <a name="kw-more"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### N
+
+- **Node** <a name="kw-node"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Nuxt** <a name="kw-nuxt"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **naming** <a name="kw-naming"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **non** <a name="kw-non"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### O
+
+- **Offer** <a name="kw-offer"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Optimization** <a name="kw-optimization"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview** <a name="kw-overview"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview of .cursorrules prompt** <a name="kw-overview-of--cursorrules-prompt"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **offering** <a name="kw-offering"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **online** <a name="kw-online"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimal** <a name="kw-optimal"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimization** <a name="kw-optimization"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimizations** <a name="kw-optimizations"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimize** <a name="kw-optimize"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimized** <a name="kw-optimized"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimizing** <a name="kw-optimizing"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **organizing** <a name="kw-organizing"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **outlines** <a name="kw-outlines"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **over** <a name="kw-over"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### P
+
+- **Performance** <a name="kw-performance"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Platform** <a name="kw-platform"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Plugins** <a name="kw-plugins"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Practices** <a name="kw-practices"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Pro** <a name="kw-pro"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Projects** <a name="kw-projects"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Provide** <a name="kw-provide"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **patterns** <a name="kw-patterns"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **performance** <a name="kw-performance"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **performant** <a name="kw-performant"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **platform** <a name="kw-platform"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **plugins** <a name="kw-plugins"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practice** <a name="kw-practice"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practices** <a name="kw-practices"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **preset** <a name="kw-preset"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **process** <a name="kw-process"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **processes** <a name="kw-processes"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **professional** <a name="kw-professional"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **programming** <a name="kw-programming"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **project** <a name="kw-project"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **projects** <a name="kw-projects"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provides** <a name="kw-provides"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **providing** <a name="kw-providing"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### R
+
+- **Router** <a name="kw-router"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reactivity** <a name="kw-reactivity"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ready** <a name="kw-ready"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **real** <a name="kw-real"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reducing** <a name="kw-reducing"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **responsive** <a name="kw-responsive"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### S
+
+- **Service** <a name="kw-service"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Simulator** <a name="kw-simulator"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Synopsis** <a name="kw-synopsis"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scalable** <a name="kw-scalable"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **script** <a name="kw-script"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scripts** <a name="kw-scripts"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **seamlessly** <a name="kw-seamlessly"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **series** <a name="kw-series"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **service** <a name="kw-service"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **setup** <a name="kw-setup"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **showing** <a name="kw-showing"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **simulates** <a name="kw-simulates"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **sizes** <a name="kw-sizes"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specific** <a name="kw-specific"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specifically** <a name="kw-specifically"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **splitting** <a name="kw-splitting"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **strategies** <a name="kw-strategies"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **structure** <a name="kw-structure"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **style** <a name="kw-style"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **such** <a name="kw-such"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggesting** <a name="kw-suggesting"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggestions** <a name="kw-suggestions"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggests** <a name="kw-suggests"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **systematically** <a name="kw-systematically"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### T
+
+- **Tailwind** <a name="kw-tailwind"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Templates** <a name="kw-templates"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Tool** <a name="kw-tool"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **TypeScript** <a name="kw-typescript"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tailored** <a name="kw-tailored"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **teaching** <a name="kw-teaching"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **techniques** <a name="kw-techniques"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **technologies** <a name="kw-technologies"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **templates** <a name="kw-templates"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **that** <a name="kw-that"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **their** <a name="kw-their"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **themes** <a name="kw-themes"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **this** <a name="kw-this"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **time** <a name="kw-time"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **times** <a name="kw-times"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tool** <a name="kw-tool"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tools** <a name="kw-tools"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tracks** <a name="kw-tracks"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **types** <a name="kw-types"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### U
+
+- **use** <a name="kw-use"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **utilities** <a name="kw-utilities"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **utilizing** <a name="kw-utilizing"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### V
+
+- **Vite** <a name="kw-vite"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Vue** <a name="kw-vue"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Vue 3 Nuxt 3 TypeScript .cursorrules prompt file** <a name="kw-vue-3-nuxt-3-typescript--cursorrules-prompt-file"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **VueUse** <a name="kw-vueuse"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **visualizes** <a name="kw-visualizes"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### W
+
+- **WebP** <a name="kw-webp"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What** <a name="kw-what"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What you can build** <a name="kw-what-you-can-build"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **web** <a name="kw-web"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **work** <a name="kw-work"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **writing** <a name="kw-writing"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Y
+
+- **you** <a name="kw-you"></a>
+  - Found in: `rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)

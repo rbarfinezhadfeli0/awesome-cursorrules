@@ -1,0 +1,76 @@
+# Keywords: material-ui-configuration.mdc
+
+**File**: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/material-ui-configuration.mdc`
+**Total Keywords**: 15
+
+## Keyword Index
+
+
+### C
+
+- **code** <a name="kw-code"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/material-ui-configuration.mdc`
+  - [View in documentation](./material-ui-configuration.mdc_docs.md)
+- **considered** <a name="kw-considered"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/material-ui-configuration.mdc`
+  - [View in documentation](./material-ui-configuration.mdc_docs.md)
+
+### D
+
+- **dependencies** <a name="kw-dependencies"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/material-ui-configuration.mdc`
+  - [View in documentation](./material-ui-configuration.mdc_docs.md)
+- **description** <a name="kw-description"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/material-ui-configuration.mdc`
+  - [View in documentation](./material-ui-configuration.mdc_docs.md)
+- **during** <a name="kw-during"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/material-ui-configuration.mdc`
+  - [View in documentation](./material-ui-configuration.mdc_docs.md)
+
+### G
+
+- **generation** <a name="kw-generation"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/material-ui-configuration.mdc`
+  - [View in documentation](./material-ui-configuration.mdc_docs.md)
+- **globs** <a name="kw-globs"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/material-ui-configuration.mdc`
+  - [View in documentation](./material-ui-configuration.mdc_docs.md)
+
+### M
+
+- **Material** <a name="kw-material"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/material-ui-configuration.mdc`
+  - [View in documentation](./material-ui-configuration.mdc_docs.md)
+- **modification** <a name="kw-modification"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/material-ui-configuration.mdc`
+  - [View in documentation](./material-ui-configuration.mdc_docs.md)
+- **mui** <a name="kw-mui"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/material-ui-configuration.mdc`
+  - [View in documentation](./material-ui-configuration.mdc_docs.md)
+
+### P
+
+- **project** <a name="kw-project"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/material-ui-configuration.mdc`
+  - [View in documentation](./material-ui-configuration.mdc_docs.md)
+
+### S
+
+- **Specifies** <a name="kw-specifies"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/material-ui-configuration.mdc`
+  - [View in documentation](./material-ui-configuration.mdc_docs.md)
+- **should** <a name="kw-should"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/material-ui-configuration.mdc`
+  - [View in documentation](./material-ui-configuration.mdc_docs.md)
+
+### T
+
+- **that** <a name="kw-that"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/material-ui-configuration.mdc`
+  - [View in documentation](./material-ui-configuration.mdc_docs.md)
+
+### U
+
+- **uses** <a name="kw-uses"></a>
+  - Found in: `rules/nextjs-material-ui-tailwind-css-cursorrules-prompt/material-ui-configuration.mdc`
+  - [View in documentation](./material-ui-configuration.mdc_docs.md)

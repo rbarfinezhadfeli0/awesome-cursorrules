@@ -1,0 +1,763 @@
+# Keywords: README.md
+
+**File**: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+**Total Keywords**: 229
+
+## Keyword Index
+
+
+### A
+
+- **API** <a name="kw-api"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Author** <a name="kw-author"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **adding** <a name="kw-adding"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **adherence** <a name="kw-adherence"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **adhering** <a name="kw-adhering"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **advises** <a name="kw-advises"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **aiming** <a name="kw-aiming"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allows** <a name="kw-allows"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **also** <a name="kw-also"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **analyze** <a name="kw-analyze"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **app** <a name="kw-app"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **application** <a name="kw-application"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **applications** <a name="kw-applications"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **approach** <a name="kw-approach"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **automatically** <a name="kw-automatically"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **avoiding** <a name="kw-avoiding"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### B
+
+- **Benefits** <a name="kw-benefits"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Build** <a name="kw-build"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Builder** <a name="kw-builder"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **based** <a name="kw-based"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **best** <a name="kw-best"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **browser** <a name="kw-browser"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **build** <a name="kw-build"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **built** <a name="kw-built"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **bundle** <a name="kw-bundle"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### C
+
+- **CLI** <a name="kw-cli"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **CLS** <a name="kw-cls"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **CSS** <a name="kw-css"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Checker** <a name="kw-checker"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Code** <a name="kw-code"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Component** <a name="kw-component"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Composition** <a name="kw-composition"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **can** <a name="kw-can"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **chunking** <a name="kw-chunking"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **clarity** <a name="kw-clarity"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **class** <a name="kw-class"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **classes** <a name="kw-classes"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **code** <a name="kw-code"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **components** <a name="kw-components"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **comprehensive** <a name="kw-comprehensive"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **concise** <a name="kw-concise"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **contains** <a name="kw-contains"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **content** <a name="kw-content"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **conventions** <a name="kw-conventions"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **converting** <a name="kw-converting"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **converts** <a name="kw-converts"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **create** <a name="kw-create"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cursorrules** <a name="kw-cursorrules"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### D
+
+- **DRY** <a name="kw-dry"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **DaisyUI** <a name="kw-daisyui"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Design** <a name="kw-design"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **data** <a name="kw-data"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **descriptive** <a name="kw-descriptive"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **design** <a name="kw-design"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **details** <a name="kw-details"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developer** <a name="kw-developer"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developers** <a name="kw-developers"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **development** <a name="kw-development"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **directories** <a name="kw-directories"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **during** <a name="kw-during"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dynamic** <a name="kw-dynamic"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### E
+
+- **Educator** <a name="kw-educator"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Exporter** <a name="kw-exporter"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **each** <a name="kw-each"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **educational** <a name="kw-educational"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasizes** <a name="kw-emphasizes"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasizing** <a name="kw-emphasizing"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **end** <a name="kw-end"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensure** <a name="kw-ensure"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensuring** <a name="kw-ensuring"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **examples** <a name="kw-examples"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **export** <a name="kw-export"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **exports** <a name="kw-exports"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **extendability** <a name="kw-extendability"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **extension** <a name="kw-extension"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### F
+
+- **FID** <a name="kw-fid"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **File** <a name="kw-file"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **files** <a name="kw-files"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **first** <a name="kw-first"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focusing** <a name="kw-focusing"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **format** <a name="kw-format"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **front** <a name="kw-front"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **functional** <a name="kw-functional"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **functions** <a name="kw-functions"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### G
+
+- **generate** <a name="kw-generate"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guidelines** <a name="kw-guidelines"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### H
+
+- **helps** <a name="kw-helps"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **high** <a name="kw-high"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### I
+
+- **Image** <a name="kw-image"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Includes** <a name="kw-includes"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ideal** <a name="kw-ideal"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **image** <a name="kw-image"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **images** <a name="kw-images"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **implementing** <a name="kw-implementing"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **implements** <a name="kw-implements"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **improve** <a name="kw-improve"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **improvements** <a name="kw-improvements"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **include** <a name="kw-include"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **includes** <a name="kw-includes"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **insights** <a name="kw-insights"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integrated** <a name="kw-integrated"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integration** <a name="kw-integration"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interfaces** <a name="kw-interfaces"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **into** <a name="kw-into"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### K
+
+- **key** <a name="kw-key"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### L
+
+- **LCP** <a name="kw-lcp"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Library** <a name="kw-library"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **lazy** <a name="kw-lazy"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **leverages** <a name="kw-leverages"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **library** <a name="kw-library"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **like** <a name="kw-like"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **load** <a name="kw-load"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **loading** <a name="kw-loading"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### M
+
+- **maintainability** <a name="kw-maintainability"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **maintainable** <a name="kw-maintainable"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **metrics** <a name="kw-metrics"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **mobile** <a name="kw-mobile"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### N
+
+- **Node** <a name="kw-node"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **named** <a name="kw-named"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **names** <a name="kw-names"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **naming** <a name="kw-naming"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### O
+
+- **Optimization** <a name="kw-optimization"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Optimizer** <a name="kw-optimizer"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Organizer** <a name="kw-organizer"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview** <a name="kw-overview"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview of .cursorrules prompt** <a name="kw-overview-of--cursorrules-prompt"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **offering** <a name="kw-offering"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **online** <a name="kw-online"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **only** <a name="kw-only"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimization** <a name="kw-optimization"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimize** <a name="kw-optimize"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimized** <a name="kw-optimized"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimizes** <a name="kw-optimizes"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **options** <a name="kw-options"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **organizes** <a name="kw-organizes"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **outlines** <a name="kw-outlines"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### P
+
+- **Performance** <a name="kw-performance"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Projects** <a name="kw-projects"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **page** <a name="kw-page"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **patterns** <a name="kw-patterns"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **performance** <a name="kw-performance"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **performant** <a name="kw-performant"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **platform** <a name="kw-platform"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **plugin** <a name="kw-plugin"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practices** <a name="kw-practices"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **pre** <a name="kw-pre"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prefers** <a name="kw-prefers"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **principles** <a name="kw-principles"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **process** <a name="kw-process"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **processes** <a name="kw-processes"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **programming** <a name="kw-programming"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **project** <a name="kw-project"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **projects** <a name="kw-projects"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **promoting** <a name="kw-promoting"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provides** <a name="kw-provides"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **providing** <a name="kw-providing"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Q
+
+- **quick** <a name="kw-quick"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### R
+
+- **Reactive** <a name="kw-reactive"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Responsive** <a name="kw-responsive"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reactive** <a name="kw-reactive"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **readability** <a name="kw-readability"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **recommendations** <a name="kw-recommendations"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **related** <a name="kw-related"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **renders** <a name="kw-renders"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **responsive** <a name="kw-responsive"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **review** <a name="kw-review"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reviews** <a name="kw-reviews"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### S
+
+- **Structure** <a name="kw-structure"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Suggester** <a name="kw-suggester"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Synopsis** <a name="kw-synopsis"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scalable** <a name="kw-scalable"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **script** <a name="kw-script"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **seamless** <a name="kw-seamless"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **service** <a name="kw-service"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **settings** <a name="kw-settings"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **setup** <a name="kw-setup"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **size** <a name="kw-size"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **sizes** <a name="kw-sizes"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **smaller** <a name="kw-smaller"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **sphiNx** <a name="kw-sphinx"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **splitting** <a name="kw-splitting"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **stack** <a name="kw-stack"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **strategies** <a name="kw-strategies"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **style** <a name="kw-style"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **styling** <a name="kw-styling"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **such** <a name="kw-such"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggesting** <a name="kw-suggesting"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggestions** <a name="kw-suggestions"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suspense** <a name="kw-suspense"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **systematically** <a name="kw-systematically"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### T
+
+- **Tailwind** <a name="kw-tailwind"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **TailwindCSS** <a name="kw-tailwindcss"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **This** <a name="kw-this"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Toolkit** <a name="kw-toolkit"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **TypeScript** <a name="kw-typescript"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **TypeScript Vite Tailwind .cursorrules prompt file** <a name="kw-typescript-vite-tailwind--cursorrules-prompt-file"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tech** <a name="kw-tech"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **technologies** <a name="kw-technologies"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **test** <a name="kw-test"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **that** <a name="kw-that"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **their** <a name="kw-their"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **them** <a name="kw-them"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **these** <a name="kw-these"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **times** <a name="kw-times"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tool** <a name="kw-tool"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tools** <a name="kw-tools"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tutorials** <a name="kw-tutorials"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### U
+
+- **UIs** <a name="kw-uis"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **unnecessary** <a name="kw-unnecessary"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **use** <a name="kw-use"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### V
+
+- **Vitals** <a name="kw-vitals"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Vite** <a name="kw-vite"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Vue** <a name="kw-vue"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **VueUse** <a name="kw-vueuse"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **variable** <a name="kw-variable"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **visually** <a name="kw-visually"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### W
+
+- **Web** <a name="kw-web"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **WebP** <a name="kw-webp"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What** <a name="kw-what"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What you can build** <a name="kw-what-you-can-build"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **web** <a name="kw-web"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **working** <a name="kw-working"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **wrapping** <a name="kw-wrapping"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **writing** <a name="kw-writing"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Y
+
+- **you** <a name="kw-you"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **your** <a name="kw-your"></a>
+  - Found in: `rules/typescript-vite-tailwind-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)

@@ -1,0 +1,435 @@
+# Subfolder Keywords: python-cursorrules-prompt-file-best-practices
+
+**Path**: `rules/python-cursorrules-prompt-file-best-practices`
+**Total Unique Keywords**: 349
+
+## Aggregated Keywords A→Z
+
+
+### A
+
+- **ALWAYS** - Found in 2 file(s)
+- **Actions** - Found in 3 file(s)
+- **Add** - Found in 2 file(s)
+- **Additionally** - Found in 1 file(s)
+- **All** - Found in 2 file(s)
+- **Analyzer** - Found in 1 file(s)
+- **Applies** - Found in 1 file(s)
+- **Approach** - Found in 1 file(s)
+- **Assistant** - Found in 1 file(s)
+- **Author** - Found in 1 file(s)
+- **Automated** - Found in 1 file(s)
+- **achieved** - Found in 1 file(s)
+- **across** - Found in 1 file(s)
+- **add** - Found in 3 file(s)
+- **adding** - Found in 1 file(s)
+- **adherence** - Found in 1 file(s)
+- **adheres** - Found in 1 file(s)
+- **adhering** - Found in 1 file(s)
+- **aiding** - Found in 1 file(s)
+- **aligned** - Found in 1 file(s)
+- **all** - Found in 2 file(s)
+- **analyzes** - Found in 1 file(s)
+- **annotated** - Found in 2 file(s)
+- **annotations** - Found in 3 file(s)
+- **any** - Found in 2 file(s)
+- **application** - Found in 1 file(s)
+- **applications** - Found in 1 file(s)
+- **approach** - Found in 2 file(s)
+- **appropriate** - Found in 1 file(s)
+- **are** - Found in 2 file(s)
+- **assistant** - Found in 1 file(s)
+- **assisted** - Found in 3 file(s)
+- **assurance** - Found in 1 file(s)
+- **astral** - Found in 2 file(s)
+- **automate** - Found in 1 file(s)
+- **automatically** - Found in 1 file(s)
+
+### B
+
+- **Benefits** - Found in 1 file(s)
+- **based** - Found in 1 file(s)
+- **benefit** - Found in 1 file(s)
+- **best** - Found in 1 file(s)
+- **bossjones** - Found in 1 file(s)
+- **browser** - Found in 1 file(s)
+- **build** - Found in 1 file(s)
+- **building** - Found in 1 file(s)
+
+### C
+
+- **CaptureFixture** - Found in 2 file(s)
+- **Clear** - Found in 1 file(s)
+- **Code** - Found in 3 file(s)
+- **Comprehensive** - Found in 1 file(s)
+- **Config** - Found in 1 file(s)
+- **Configuration** - Found in 2 file(s)
+- **Configurator** - Found in 1 file(s)
+- **Continuous** - Found in 1 file(s)
+- **Create** - Found in 1 file(s)
+- **can** - Found in 1 file(s)
+- **capture** - Found in 4 file(s)
+- **cases** - Found in 1 file(s)
+- **checks** - Found in 1 file(s)
+- **clarity** - Found in 3 file(s)
+- **class** - Found in 2 file(s)
+- **classes** - Found in 2 file(s)
+- **clear** - Found in 1 file(s)
+- **code** - Found in 5 file(s)
+- **codebases** - Found in 1 file(s)
+- **coding** - Found in 2 file(s)
+- **com** - Found in 2 file(s)
+- **comments** - Found in 3 file(s)
+- **compatibility** - Found in 1 file(s)
+- **components** - Found in 1 file(s)
+- **comprehensive** - Found in 1 file(s)
+- **config** - Found in 2 file(s)
+- **configuration** - Found in 1 file(s)
+- **configurations** - Found in 2 file(s)
+- **consistency** - Found in 3 file(s)
+- **consistent** - Found in 1 file(s)
+- **contain** - Found in 2 file(s)
+- **context** - Found in 3 file(s)
+- **controllers** - Found in 2 file(s)
+- **convention** - Found in 1 file(s)
+- **conventions** - Found in 2 file(s)
+- **correction** - Found in 1 file(s)
+- **coverage** - Found in 1 file(s)
+- **create** - Found in 3 file(s)
+- **creating** - Found in 1 file(s)
+- **cursorrules** - Found in 1 file(s)
+
+### D
+
+- **Dark** - Found in 1 file(s)
+- **Dashboard** - Found in 1 file(s)
+- **Dependency** - Found in 3 file(s)
+- **Deployment** - Found in 1 file(s)
+- **Detailed** - Found in 1 file(s)
+- **Developers** - Found in 1 file(s)
+- **Documentation** - Found in 1 file(s)
+- **dependencies** - Found in 1 file(s)
+- **dependency** - Found in 1 file(s)
+- **deploy** - Found in 1 file(s)
+- **deployment** - Found in 1 file(s)
+- **description** - Found in 7 file(s)
+- **descriptive** - Found in 3 file(s)
+- **design** - Found in 3 file(s)
+- **detailed** - Found in 1 file(s)
+- **details** - Found in 1 file(s)
+- **developers** - Found in 1 file(s)
+- **developing** - Found in 1 file(s)
+- **development** - Found in 4 file(s)
+- **different** - Found in 1 file(s)
+- **directly** - Found in 1 file(s)
+- **directories** - Found in 3 file(s)
+- **distinct** - Found in 2 file(s)
+- **docs** - Found in 2 file(s)
+- **docstring** - Found in 1 file(s)
+- **docstrings** - Found in 3 file(s)
+- **documentation** - Found in 2 file(s)
+- **does** - Found in 2 file(s)
+
+### E
+
+- **Enforces** - Found in 1 file(s)
+- **Enhancer** - Found in 1 file(s)
+- **Environment** - Found in 1 file(s)
+- **Error** - Found in 1 file(s)
+- **each** - Found in 2 file(s)
+- **easily** - Found in 1 file(s)
+- **edit** - Found in 1 file(s)
+- **effectiveness** - Found in 1 file(s)
+- **emphasizes** - Found in 3 file(s)
+- **enforce** - Found in 1 file(s)
+- **enhancements** - Found in 1 file(s)
+- **ensure** - Found in 1 file(s)
+- **ensuring** - Found in 1 file(s)
+- **environment** - Found in 3 file(s)
+- **environments** - Found in 3 file(s)
+- **error** - Found in 3 file(s)
+- **exist** - Found in 2 file(s)
+- **existing** - Found in 3 file(s)
+- **explanations** - Found in 3 file(s)
+- **explicit** - Found in 1 file(s)
+- **extension** - Found in 1 file(s)
+
+### F
+
+- **FixtureRequest** - Found in 2 file(s)
+- **Follow** - Found in 1 file(s)
+- **feedback** - Found in 1 file(s)
+- **file** - Found in 3 file(s)
+- **files** - Found in 4 file(s)
+- **fixtures** - Found in 2 file(s)
+- **focus** - Found in 1 file(s)
+- **focusing** - Found in 1 file(s)
+- **folders** - Found in 1 file(s)
+- **follow** - Found in 1 file(s)
+- **following** - Found in 3 file(s)
+- **friendly** - Found in 2 file(s)
+- **fully** - Found in 2 file(s)
+- **function** - Found in 2 file(s)
+- **functions** - Found in 3 file(s)
+
+### G
+
+- **Generator** - Found in 1 file(s)
+- **GitHub** - Found in 3 file(s)
+- **GitLab** - Found in 3 file(s)
+- **general** - Found in 1 file(s)
+- **generates** - Found in 1 file(s)
+- **get** - Found in 1 file(s)
+- **github** - Found in 2 file(s)
+- **globs** - Found in 7 file(s)
+- **goob_ai** - Found in 1 file(s)
+- **guide** - Found in 1 file(s)
+- **guidelines** - Found in 2 file(s)
+
+### H
+
+- **Handling** - Found in 1 file(s)
+- **handled** - Found in 1 file(s)
+- **handling** - Found in 3 file(s)
+- **have** - Found in 2 file(s)
+- **helping** - Found in 1 file(s)
+- **helps** - Found in 1 file(s)
+- **hints** - Found in 1 file(s)
+- **https** - Found in 2 file(s)
+
+### I
+
+- **IDE** - Found in 1 file(s)
+- **Implements** - Found in 1 file(s)
+- **Include** - Found in 1 file(s)
+- **Integration** - Found in 1 file(s)
+- **implementation** - Found in 2 file(s)
+- **implemented** - Found in 1 file(s)
+- **importance** - Found in 1 file(s)
+- **improved** - Found in 1 file(s)
+- **improvements** - Found in 1 file(s)
+- **include** - Found in 1 file(s)
+- **includes** - Found in 1 file(s)
+- **including** - Found in 3 file(s)
+- **init** - Found in 1 file(s)
+- **inside** - Found in 1 file(s)
+- **insightful** - Found in 1 file(s)
+- **integrates** - Found in 1 file(s)
+- **interface** - Found in 1 file(s)
+- **into** - Found in 1 file(s)
+
+### J
+
+- **Jones** - Found in 1 file(s)
+
+### K
+
+- **keep** - Found in 2 file(s)
+- **keeping** - Found in 1 file(s)
+
+### L
+
+- **LogCaptureFixture** - Found in 2 file(s)
+- **Logging** - Found in 1 file(s)
+- **logging** - Found in 4 file(s)
+
+### M
+
+- **Make** - Found in 2 file(s)
+- **Malcolm** - Found in 1 file(s)
+- **Management** - Found in 1 file(s)
+- **Manager** - Found in 1 file(s)
+- **MockerFixture** - Found in 2 file(s)
+- **Modular** - Found in 2 file(s)
+- **MonkeyPatch** - Found in 2 file(s)
+- **maintainable** - Found in 1 file(s)
+- **maintenance** - Found in 1 file(s)
+- **make** - Found in 1 file(s)
+- **manage** - Found in 1 file(s)
+- **management** - Found in 4 file(s)
+- **managing** - Found in 1 file(s)
+- **models** - Found in 2 file(s)
+- **modular** - Found in 2 file(s)
+- **modularity** - Found in 1 file(s)
+- **module** - Found in 1 file(s)
+- **modules** - Found in 1 file(s)
+- **monkeypatch** - Found in 2 file(s)
+
+### N
+
+- **NOT** - Found in 1 file(s)
+- **None** - Found in 1 file(s)
+- **naming** - Found in 1 file(s)
+- **necessary** - Found in 2 file(s)
+- **need** - Found in 1 file(s)
+- **needed** - Found in 1 file(s)
+- **not** - Found in 2 file(s)
+
+### O
+
+- **ONLY** - Found in 2 file(s)
+- **Optimize** - Found in 1 file(s)
+- **Overview** - Found in 1 file(s)
+- **Overview of .cursorrules prompt** - Found in 1 file(s)
+- **offers** - Found in 1 file(s)
+- **one** - Found in 2 file(s)
+- **online** - Found in 1 file(s)
+- **optimizing** - Found in 2 file(s)
+- **outlines** - Found in 1 file(s)
+
+### P
+
+- **PEP** - Found in 1 file(s)
+- **Place** - Found in 1 file(s)
+- **Please** - Found in 2 file(s)
+- **Plugin** - Found in 1 file(s)
+- **Project** - Found in 1 file(s)
+- **Promotes** - Found in 1 file(s)
+- **Provide** - Found in 1 file(s)
+- **Provides** - Found in 1 file(s)
+- **Python** - Found in 3 file(s)
+- **Python .cursorrules prompt file best practices** - Found in 1 file(s)
+- **package_name** - Found in 1 file(s)
+- **packages** - Found in 1 file(s)
+- **pep257** - Found in 2 file(s)
+- **pipeline** - Found in 1 file(s)
+- **pipelines** - Found in 1 file(s)
+- **platform** - Found in 1 file(s)
+- **plugin** - Found in 3 file(s)
+- **plugins** - Found in 2 file(s)
+- **practices** - Found in 2 file(s)
+- **preferred** - Found in 1 file(s)
+- **principles** - Found in 3 file(s)
+- **production** - Found in 1 file(s)
+- **project** - Found in 3 file(s)
+- **projects** - Found in 1 file(s)
+- **promotes** - Found in 1 file(s)
+- **prompt** - Found in 1 file(s)
+- **provide** - Found in 2 file(s)
+- **provides** - Found in 1 file(s)
+- **pytest** - Found in 3 file(s)
+- **pytest_mock** - Found in 2 file(s)
+- **python** - Found in 1 file(s)
+
+### Q
+
+- **Quality** - Found in 1 file(s)
+- **quality** - Found in 1 file(s)
+
+### R
+
+- **README** - Found in 2 file(s)
+- **Robust** - Found in 2 file(s)
+- **Ruff** - Found in 3 file(s)
+- **readability** - Found in 1 file(s)
+- **ready** - Found in 1 file(s)
+- **real** - Found in 1 file(s)
+- **recommend** - Found in 1 file(s)
+- **remove** - Found in 1 file(s)
+- **robust** - Found in 2 file(s)
+- **rules** - Found in 1 file(s)
+
+### S
+
+- **Scaffold** - Found in 1 file(s)
+- **Synopsis** - Found in 1 file(s)
+- **scaffold** - Found in 1 file(s)
+- **scalable** - Found in 1 file(s)
+- **secure** - Found in 1 file(s)
+- **separate** - Found in 3 file(s)
+- **separated** - Found in 1 file(s)
+- **service** - Found in 1 file(s)
+- **services** - Found in 2 file(s)
+- **settings** - Found in 1 file(s)
+- **setup** - Found in 1 file(s)
+- **should** - Found in 2 file(s)
+- **snippets** - Found in 3 file(s)
+- **source** - Found in 3 file(s)
+- **specialized** - Found in 1 file(s)
+- **specific** - Found in 1 file(s)
+- **specifies** - Found in 1 file(s)
+- **specify** - Found in 1 file(s)
+- **src** - Found in 2 file(s)
+- **structure** - Found in 3 file(s)
+- **structured** - Found in 1 file(s)
+- **style** - Found in 3 file(s)
+- **such** - Found in 1 file(s)
+- **suggestions** - Found in 1 file(s)
+- **suggests** - Found in 1 file(s)
+- **suites** - Found in 1 file(s)
+- **sure** - Found in 2 file(s)
+
+### T
+
+- **TYPE_CHECKING** - Found in 2 file(s)
+- **Test** - Found in 1 file(s)
+- **Tony** - Found in 1 file(s)
+- **tailored** - Found in 3 file(s)
+- **tailors** - Found in 1 file(s)
+- **test** - Found in 1 file(s)
+- **testing** - Found in 3 file(s)
+- **tests** - Found in 4 file(s)
+- **that** - Found in 3 file(s)
+- **these** - Found in 3 file(s)
+- **thorough** - Found in 1 file(s)
+- **time** - Found in 1 file(s)
+- **tool** - Found in 1 file(s)
+- **touching** - Found in 1 file(s)
+- **track** - Found in 1 file(s)
+- **type** - Found in 1 file(s)
+- **types** - Found in 2 file(s)
+- **typing** - Found in 3 file(s)
+
+### U
+
+- **Update** - Found in 2 file(s)
+- **Users** - Found in 1 file(s)
+- **Uses** - Found in 3 file(s)
+- **under** - Found in 1 file(s)
+- **understandable** - Found in 1 file(s)
+- **unittest** - Found in 2 file(s)
+- **update** - Found in 1 file(s)
+- **use** - Found in 3 file(s)
+- **user** - Found in 1 file(s)
+- **using** - Found in 4 file(s)
+- **utilities** - Found in 2 file(s)
+- **utilizes** - Found in 1 file(s)
+
+### V
+
+- **variables** - Found in 3 file(s)
+- **various** - Found in 1 file(s)
+- **versioning** - Found in 1 file(s)
+- **via** - Found in 3 file(s)
+- **virtual** - Found in 3 file(s)
+- **visualize** - Found in 1 file(s)
+
+### W
+
+- **What** - Found in 1 file(s)
+- **What you can build** - Found in 1 file(s)
+- **When** - Found in 2 file(s)
+- **way** - Found in 1 file(s)
+- **web** - Found in 1 file(s)
+- **well** - Found in 2 file(s)
+- **when** - Found in 1 file(s)
+- **where** - Found in 1 file(s)
+- **without** - Found in 1 file(s)
+- **would** - Found in 1 file(s)
+- **write** - Found in 1 file(s)
+- **writing** - Found in 2 file(s)
+
+### Y
+
+- **You** - Found in 1 file(s)
+- **Your** - Found in 1 file(s)
+- **you** - Found in 3 file(s)
+
+### _
+
+- **__init__** - Found in 1 file(s)
+- **_pytest** - Found in 2 file(s)
+
+---
+
+*Keywords aggregated from all files in this folder.*

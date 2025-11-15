@@ -1,0 +1,1576 @@
+# Keywords: beefreeSDK.mdc
+
+**File**: `rules-new/beefreeSDK.mdc`
+**Total Keywords**: 500
+
+## Keyword Index
+
+
+### A
+
+- **ALWAYS** <a name="kw-always"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **API** <a name="kw-api"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Always** <a name="kw-always"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Auth** <a name="kw-auth"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Authentication** <a name="kw-authentication"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Authorization** <a name="kw-authorization"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Auto** <a name="kw-auto"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Autosave** <a name="kw-autosave"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **absolute** <a name="kw-absolute"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **actually** <a name="kw-actually"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **add** <a name="kw-add"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **again** <a name="kw-again"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **all** <a name="kw-all"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **ampHtml** <a name="kw-amphtml"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **any** <a name="kw-any"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **api** <a name="kw-api"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **apis** <a name="kw-apis"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **app** <a name="kw-app"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **appearance** <a name="kw-appearance"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **application** <a name="kw-application"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **applications** <a name="kw-applications"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **appropriate** <a name="kw-appropriate"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **appropriately** <a name="kw-appropriately"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **are** <a name="kw-are"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **async** <a name="kw-async"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **auth** <a name="kw-auth"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **authResponse** <a name="kw-authresponse"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **authenticate** <a name="kw-authenticate"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **authentication** <a name="kw-authentication"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **auto** <a name="kw-auto"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **automatic** <a name="kw-automatic"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **autosave** <a name="kw-autosave"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **await** <a name="kw-await"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **away** <a name="kw-away"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **axios** <a name="kw-axios"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+
+### B
+
+- **BEE_CLIENT_ID** <a name="kw-bee-client-id"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **BEE_CLIENT_SECRET** <a name="kw-bee-client-secret"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Basic** <a name="kw-basic"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Bearer** <a name="kw-bearer"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Beefree** <a name="kw-beefree"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **BeefreeEditor** <a name="kw-beefreeeditor"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **BeefreeSDK** <a name="kw-beefreesdk"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Best** <a name="kw-best"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Browser** <a name="kw-browser"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Builder** <a name="kw-builder"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **backend** <a name="kw-backend"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **bash** <a name="kw-bash"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **bee** <a name="kw-bee"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **beeConfig** <a name="kw-beeconfig"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **beefree** <a name="kw-beefree"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **beefreeSDK** <a name="kw-beefreesdk"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **beefreeSDKInstance** <a name="kw-beefreesdkinstance"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **before** <a name="kw-before"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **behavior** <a name="kw-behavior"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **best** <a name="kw-best"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **better** <a name="kw-better"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **body** <a name="kw-body"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **border** <a name="kw-border"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **borderRadius** <a name="kw-borderradius"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **bottom** <a name="kw-bottom"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **building** <a name="kw-building"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **business** <a name="kw-business"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+
+### C
+
+- **CSS** <a name="kw-css"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Callback** <a name="kw-callback"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Change** <a name="kw-change"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Changes** <a name="kw-changes"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Code** <a name="kw-code"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Company** <a name="kw-company"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Complete** <a name="kw-complete"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Component** <a name="kw-component"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Configuration** <a name="kw-configuration"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Configure** <a name="kw-configure"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Console** <a name="kw-console"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Container** <a name="kw-container"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Content** <a name="kw-content"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Convert** <a name="kw-convert"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Create** <a name="kw-create"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Custom** <a name="kw-custom"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Customization** <a name="kw-customization"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Customizations** <a name="kw-customizations"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Customize** <a name="kw-customize"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Customized** <a name="kw-customized"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **call** <a name="kw-call"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **callback** <a name="kw-callback"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **catch** <a name="kw-catch"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **change** <a name="kw-change"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **changes** <a name="kw-changes"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **charset** <a name="kw-charset"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **check** <a name="kw-check"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **clarity** <a name="kw-clarity"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **class** <a name="kw-class"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **clean** <a name="kw-clean"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **clear** <a name="kw-clear"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **client** <a name="kw-client"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **client_id** <a name="kw-client-id"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **client_secret** <a name="kw-client-secret"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **closing** <a name="kw-closing"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **code** <a name="kw-code"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **com** <a name="kw-com"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **company** <a name="kw-company"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **complete** <a name="kw-complete"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **comprehnsive** <a name="kw-comprehnsive"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **concept** <a name="kw-concept"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **config** <a name="kw-config"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **configuration** <a name="kw-configuration"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **console** <a name="kw-console"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **const** <a name="kw-const"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **container** <a name="kw-container"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **containerRef** <a name="kw-containerref"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **content** <a name="kw-content"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **conversion** <a name="kw-conversion"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **convert** <a name="kw-convert"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **core** <a name="kw-core"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **cors** <a name="kw-cors"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **crashes** <a name="kw-crashes"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **create** <a name="kw-create"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **credentials** <a name="kw-credentials"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **css** <a name="kw-css"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **currentEmailData** <a name="kw-currentemaildata"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **currentEmailName** <a name="kw-currentemailname"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **custom** <a name="kw-custom"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **customization** <a name="kw-customization"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **customizations** <a name="kw-customizations"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+
+### D
+
+- **DOCTYPE** <a name="kw-doctype"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Date** <a name="kw-date"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Dependencies** <a name="kw-dependencies"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Detection** <a name="kw-detection"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Dev** <a name="kw-dev"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Display** <a name="kw-display"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Documentation** <a name="kw-documentation"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **data** <a name="kw-data"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **ddd** <a name="kw-ddd"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **dedicated** <a name="kw-dedicated"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **default** <a name="kw-default"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **demo** <a name="kw-demo"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **dependencies** <a name="kw-dependencies"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **description** <a name="kw-description"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **device** <a name="kw-device"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **display** <a name="kw-display"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **div** <a name="kw-div"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **docs** <a name="kw-docs"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **document** <a name="kw-document"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **documentation** <a name="kw-documentation"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **dotenv** <a name="kw-dotenv"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+
+### E
+
+- **ENTIRE** <a name="kw-entire"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Email** <a name="kw-email"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Endpoint** <a name="kw-endpoint"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Ensure** <a name="kw-ensure"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Enter** <a name="kw-enter"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Environment** <a name="kw-environment"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Error** <a name="kw-error"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Example** <a name="kw-example"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Examples** <a name="kw-examples"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Experience** <a name="kw-experience"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **editor** <a name="kw-editor"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **element** <a name="kw-element"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **email** <a name="kw-email"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **emailData** <a name="kw-emaildata"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **emailName** <a name="kw-emailname"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **empty** <a name="kw-empty"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **end** <a name="kw-end"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **endpoint** <a name="kw-endpoint"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **ensure** <a name="kw-ensure"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **env** <a name="kw-env"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **error** <a name="kw-error"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **errorMessage** <a name="kw-errormessage"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **errors** <a name="kw-errors"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **essential** <a name="kw-essential"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **etc** <a name="kw-etc"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **example** <a name="kw-example"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **existing** <a name="kw-existing"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **export** <a name="kw-export"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **expose** <a name="kw-expose"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **express** <a name="kw-express"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+
+### F
+
+- **Failed** <a name="kw-failed"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **First** <a name="kw-first"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Functionality** <a name="kw-functionality"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Functions** <a name="kw-functions"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **failed** <a name="kw-failed"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **failures** <a name="kw-failures"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **fetch** <a name="kw-fetch"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **first_name** <a name="kw-first-name"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **fix** <a name="kw-fix"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **following** <a name="kw-following"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **format** <a name="kw-format"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **framework** <a name="kw-framework"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **friendly** <a name="kw-friendly"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **frontend** <a name="kw-frontend"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **full** <a name="kw-full"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **function** <a name="kw-function"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **functionality** <a name="kw-functionality"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **functions** <a name="kw-functions"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+
+### G
+
+- **Guidelines** <a name="kw-guidelines"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **getBeeToken** <a name="kw-getbeetoken"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **getElementById** <a name="kw-getelementbyid"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **getItem** <a name="kw-getitem"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **getbee** <a name="kw-getbee"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **getting** <a name="kw-getting"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **github** <a name="kw-github"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **globs** <a name="kw-globs"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **goes** <a name="kw-goes"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **gracefully** <a name="kw-gracefully"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+
+### H
+
+- **HTML** <a name="kw-html"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **HTMLDivElement** <a name="kw-htmldivelement"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Handle** <a name="kw-handle"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Handling** <a name="kw-handling"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Hello** <a name="kw-hello"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **handle** <a name="kw-handle"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **handling** <a name="kw-handling"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **head** <a name="kw-head"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **headers** <a name="kw-headers"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **height** <a name="kw-height"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **helpful** <a name="kw-helpful"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **here** <a name="kw-here"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **html** <a name="kw-html"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **htmlContent** <a name="kw-htmlcontent"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **htmlFile** <a name="kw-htmlfile"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **http** <a name="kw-http"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **https** <a name="kw-https"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+
+### I
+
+- **Implement** <a name="kw-implement"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Implementation** <a name="kw-implementation"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Imported** <a name="kw-imported"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Importer** <a name="kw-importer"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Initialization** <a name="kw-initialization"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Initialize** <a name="kw-initialize"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Install** <a name="kw-install"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Installation** <a name="kw-installation"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Integration** <a name="kw-integration"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **implement** <a name="kw-implement"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **importHtmlTemplate** <a name="kw-importhtmltemplate"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **imported** <a name="kw-imported"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **importedTemplate** <a name="kw-importedtemplate"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **importer** <a name="kw-importer"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **improve** <a name="kw-improve"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **include** <a name="kw-include"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **including** <a name="kw-including"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **indicators** <a name="kw-indicators"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **initial** <a name="kw-initial"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **initialization** <a name="kw-initialization"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **initialize** <a name="kw-initialize"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **initializeBeefree** <a name="kw-initializebeefree"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **initializeEditor** <a name="kw-initializeeditor"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **initialized** <a name="kw-initialized"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **initializing** <a name="kw-initializing"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **innerHTML** <a name="kw-innerhtml"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **inputs** <a name="kw-inputs"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **install** <a name="kw-install"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **installation** <a name="kw-installation"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **integration** <a name="kw-integration"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **internationalization** <a name="kw-internationalization"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **into** <a name="kw-into"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+
+### J
+
+- **JSON** <a name="kw-json"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **javascript** <a name="kw-javascript"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **json** <a name="kw-json"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **jsonFile** <a name="kw-jsonfile"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **jsx** <a name="kw-jsx"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **just** <a name="kw-just"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+
+### K
+
+- **Keep** <a name="kw-keep"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Key** <a name="kw-key"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+
+### L
+
+- **Language** <a name="kw-language"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Last** <a name="kw-last"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Links** <a name="kw-links"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Load** <a name="kw-load"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Loaded** <a name="kw-loaded"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Loading** <a name="kw-loading"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **label** <a name="kw-label"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **lang** <a name="kw-lang"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **language** <a name="kw-language"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **last_name** <a name="kw-last-name"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **left** <a name="kw-left"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **link** <a name="kw-link"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **links** <a name="kw-links"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **listen** <a name="kw-listen"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **load** <a name="kw-load"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **loading** <a name="kw-loading"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **localStorage** <a name="kw-localstorage"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **localhost** <a name="kw-localhost"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **log** <a name="kw-log"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **logic** <a name="kw-logic"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **loginV2** <a name="kw-loginv2"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **longer** <a name="kw-longer"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **loss** <a name="kw-loss"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+
+### M
+
+- **Merge** <a name="kw-merge"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Message** <a name="kw-message"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **made** <a name="kw-made"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **main** <a name="kw-main"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **maintainability** <a name="kw-maintainability"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **manage** <a name="kw-manage"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **management** <a name="kw-management"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **margin** <a name="kw-margin"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **merge** <a name="kw-merge"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **mergeTags** <a name="kw-mergetags"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **message** <a name="kw-message"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **messages** <a name="kw-messages"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **meta** <a name="kw-meta"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **method** <a name="kw-method"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **monitor** <a name="kw-monitor"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **multiple** <a name="kw-multiple"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+
+### N
+
+- **Name** <a name="kw-name"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Never** <a name="kw-never"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **name** <a name="kw-name"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **native** <a name="kw-native"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **navigating** <a name="kw-navigating"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **needed** <a name="kw-needed"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **new** <a name="kw-new"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **not** <a name="kw-not"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **now** <a name="kw-now"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **npm** <a name="kw-npm"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **null** <a name="kw-null"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **number** <a name="kw-number"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+
+### O
+
+- **Optimization** <a name="kw-optimization"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Optional** <a name="kw-optional"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Organization** <a name="kw-organization"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Other** <a name="kw-other"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **official** <a name="kw-official"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **onAutoSave** <a name="kw-onautosave"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **onChange** <a name="kw-onchange"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **onError** <a name="kw-onerror"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **onSave** <a name="kw-onsave"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **onSend** <a name="kw-onsend"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **only** <a name="kw-only"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **operations** <a name="kw-operations"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **optional** <a name="kw-optional"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **other** <a name="kw-other"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+
+### P
+
+- **PORT** <a name="kw-port"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **POST** <a name="kw-post"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Package** <a name="kw-package"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Parameters** <a name="kw-parameters"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Pass** <a name="kw-pass"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Performance** <a name="kw-performance"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Please** <a name="kw-please"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Practices** <a name="kw-practices"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Process** <a name="kw-process"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Properly** <a name="kw-properly"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Proxy** <a name="kw-proxy"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **package** <a name="kw-package"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **pageHtml** <a name="kw-pagehtml"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **pageJson** <a name="kw-pagejson"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **parameter** <a name="kw-parameter"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **parameters** <a name="kw-parameters"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **parse** <a name="kw-parse"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **passing** <a name="kw-passing"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **performing** <a name="kw-performing"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **persistence** <a name="kw-persistence"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **personalization** <a name="kw-personalization"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **plugin** <a name="kw-plugin"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **position** <a name="kw-position"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **possible** <a name="kw-possible"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **post** <a name="kw-post"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **practices** <a name="kw-practices"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **prevent** <a name="kw-prevent"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **process** <a name="kw-process"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **progress** <a name="kw-progress"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **project** <a name="kw-project"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **proper** <a name="kw-proper"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **protect** <a name="kw-protect"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **proxy** <a name="kw-proxy"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **public** <a name="kw-public"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+
+### R
+
+- **React** <a name="kw-react"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Reference** <a name="kw-reference"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Required** <a name="kw-required"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **radius** <a name="kw-radius"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **react** <a name="kw-react"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **ready** <a name="kw-ready"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **ref** <a name="kw-ref"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **reference** <a name="kw-reference"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **refs** <a name="kw-refs"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **regardless** <a name="kw-regardless"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **req** <a name="kw-req"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **required** <a name="kw-required"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **requires** <a name="kw-requires"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **res** <a name="kw-res"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **resources** <a name="kw-resources"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **response** <a name="kw-response"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **right** <a name="kw-right"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **robust** <a name="kw-robust"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **root** <a name="kw-root"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **rsrc** <a name="kw-rsrc"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **running** <a name="kw-running"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+
+### S
+
+- **SDK** <a name="kw-sdk"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Save** <a name="kw-save"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Saved** <a name="kw-saved"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Security** <a name="kw-security"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Server** <a name="kw-server"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Set** <a name="kw-set"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Setup** <a name="kw-setup"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Show** <a name="kw-show"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Special** <a name="kw-special"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Start** <a name="kw-start"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Started** <a name="kw-started"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Storage** <a name="kw-storage"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Store** <a name="kw-store"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Style** <a name="kw-style"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Styling** <a name="kw-styling"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Subscribe** <a name="kw-subscribe"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **safety** <a name="kw-safety"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **sanitize** <a name="kw-sanitize"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **save** <a name="kw-save"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **saved** <a name="kw-saved"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **saving** <a name="kw-saving"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **scale** <a name="kw-scale"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **schema** <a name="kw-schema"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **script** <a name="kw-script"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **sdk** <a name="kw-sdk"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **secure** <a name="kw-secure"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **security** <a name="kw-security"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **selectedTemplate** <a name="kw-selectedtemplate"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **send** <a name="kw-send"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **sensitive** <a name="kw-sensitive"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **separate** <a name="kw-separate"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **server** <a name="kw-server"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **setItem** <a name="kw-setitem"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **shows** <a name="kw-shows"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **similar** <a name="kw-similar"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **simple** <a name="kw-simple"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **snippet** <a name="kw-snippet"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **solid** <a name="kw-solid"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **something** <a name="kw-something"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **special** <a name="kw-special"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **specialLinks** <a name="kw-speciallinks"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **src** <a name="kw-src"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **stack** <a name="kw-stack"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **start** <a name="kw-start"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **started** <a name="kw-started"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **status** <a name="kw-status"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **string** <a name="kw-string"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **stringify** <a name="kw-stringify"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **strong** <a name="kw-strong"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **style** <a name="kw-style"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **subscribe** <a name="kw-subscribe"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **successfully** <a name="kw-successfully"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+
+### T
+
+- **Tags** <a name="kw-tags"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Template** <a name="kw-template"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Templates** <a name="kw-templates"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Themes** <a name="kw-themes"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Track** <a name="kw-track"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Tracking** <a name="kw-tracking"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Type** <a name="kw-type"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **TypeScript** <a name="kw-typescript"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **tags** <a name="kw-tags"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **tech** <a name="kw-tech"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **technical** <a name="kw-technical"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **template** <a name="kw-template"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **templateData** <a name="kw-templatedata"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **templateVersion** <a name="kw-templateversion"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **templates** <a name="kw-templates"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **testing** <a name="kw-testing"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **text** <a name="kw-text"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **them** <a name="kw-them"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **themes** <a name="kw-themes"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **then** <a name="kw-then"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **they** <a name="kw-they"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **throughout** <a name="kw-throughout"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **throw** <a name="kw-throw"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **title** <a name="kw-title"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **token** <a name="kw-token"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **top** <a name="kw-top"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **track** <a name="kw-track"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **tracking** <a name="kw-tracking"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **tree** <a name="kw-tree"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **try** <a name="kw-try"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **tsx** <a name="kw-tsx"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **type** <a name="kw-type"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **typescript** <a name="kw-typescript"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **typing** <a name="kw-typing"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+
+### U
+
+- **Unsubscribe** <a name="kw-unsubscribe"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **Use** <a name="kw-use"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **User** <a name="kw-user"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **uid** <a name="kw-uid"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **unexpected** <a name="kw-unexpected"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **unknown** <a name="kw-unknown"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **unsubscribe** <a name="kw-unsubscribe"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **url** <a name="kw-url"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **use** <a name="kw-use"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **useEffect** <a name="kw-useeffect"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **useRef** <a name="kw-useref"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **used** <a name="kw-used"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **user** <a name="kw-user"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **users** <a name="kw-users"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **utf** <a name="kw-utf"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+
+### V
+
+- **Validate** <a name="kw-validate"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **View** <a name="kw-view"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **value** <a name="kw-value"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **versions** <a name="kw-versions"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **viewport** <a name="kw-viewport"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **vulnerabilities** <a name="kw-vulnerabilities"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+
+### W
+
+- **World** <a name="kw-world"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **webview** <a name="kw-webview"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **when** <a name="kw-when"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **where** <a name="kw-where"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **width** <a name="kw-width"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **wrong** <a name="kw-wrong"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+
+### Y
+
+- **yarn** <a name="kw-yarn"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **your** <a name="kw-your"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **your_client_id** <a name="kw-your-client-id"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **your_client_id_here** <a name="kw-your-client-id-here"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **your_client_secret** <a name="kw-your-client-secret"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)
+- **your_client_secret_here** <a name="kw-your-client-secret-here"></a>
+  - Found in: `rules-new/beefreeSDK.mdc`
+  - [View in documentation](./beefreeSDK.mdc_docs.md)

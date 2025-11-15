@@ -1,0 +1,817 @@
+# Keywords: README.md
+
+**File**: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+**Total Keywords**: 247
+
+## Keyword Index
+
+
+### A
+
+- **API** <a name="kw-api"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Approval** <a name="kw-approval"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Authentication** <a name="kw-authentication"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Author** <a name="kw-author"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **about** <a name="kw-about"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **access** <a name="kw-access"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **adhering** <a name="kw-adhering"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **admin** <a name="kw-admin"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **administering** <a name="kw-administering"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **admins** <a name="kw-admins"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **after** <a name="kw-after"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **aid** <a name="kw-aid"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **aligns** <a name="kw-aligns"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **all** <a name="kw-all"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allowed** <a name="kw-allowed"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allows** <a name="kw-allows"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allxdamnxday** <a name="kw-allxdamnxday"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **application** <a name="kw-application"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **approval** <a name="kw-approval"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **approve** <a name="kw-approve"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **approved** <a name="kw-approved"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **are** <a name="kw-are"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **authentication** <a name="kw-authentication"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **automates** <a name="kw-automates"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **available** <a name="kw-available"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### B
+
+- **Benefits** <a name="kw-benefits"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **backend** <a name="kw-backend"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **based** <a name="kw-based"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **before** <a name="kw-before"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **being** <a name="kw-being"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **blueprint** <a name="kw-blueprint"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **both** <a name="kw-both"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **browse** <a name="kw-browse"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **browsing** <a name="kw-browsing"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **build** <a name="kw-build"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **business** <a name="kw-business"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### C
+
+- **can** <a name="kw-can"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **code** <a name="kw-code"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **complete** <a name="kw-complete"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **completion** <a name="kw-completion"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **compliance** <a name="kw-compliance"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **comprehensive** <a name="kw-comprehensive"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **conclude** <a name="kw-conclude"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **control** <a name="kw-control"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **could** <a name="kw-could"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **created** <a name="kw-created"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **creating** <a name="kw-creating"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **creation** <a name="kw-creation"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cursorrules** <a name="kw-cursorrules"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cut** <a name="kw-cut"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### D
+
+- **Dashboard** <a name="kw-dashboard"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Deadline** <a name="kw-deadline"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Developers** <a name="kw-developers"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Display** <a name="kw-display"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Docker** <a name="kw-docker"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **dashboard** <a name="kw-dashboard"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **data** <a name="kw-data"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **database** <a name="kw-database"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **deadline** <a name="kw-deadline"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **deployment** <a name="kw-deployment"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **describes** <a name="kw-describes"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **detailed** <a name="kw-detailed"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developers** <a name="kw-developers"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **development** <a name="kw-development"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### E
+
+- **Entry** <a name="kw-entry"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Express** <a name="kw-express"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **each** <a name="kw-each"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **efficient** <a name="kw-efficient"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **elements** <a name="kw-elements"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **eliminate** <a name="kw-eliminate"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasizes** <a name="kw-emphasizes"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **employs** <a name="kw-employs"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enables** <a name="kw-enables"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **endpoints** <a name="kw-endpoints"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enforces** <a name="kw-enforces"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enhancing** <a name="kw-enhancing"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensure** <a name="kw-ensure"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensures** <a name="kw-ensures"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensuring** <a name="kw-ensuring"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **entries** <a name="kw-entries"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **entry** <a name="kw-entry"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **especially** <a name="kw-especially"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### F
+
+- **fair** <a name="kw-fair"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **feature** <a name="kw-feature"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **flow** <a name="kw-flow"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focused** <a name="kw-focused"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **frontend** <a name="kw-frontend"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### G
+
+- **Git** <a name="kw-git"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **game** <a name="kw-game"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **games** <a name="kw-games"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guidance** <a name="kw-guidance"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### H
+
+- **handles** <a name="kw-handles"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **handling** <a name="kw-handling"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **helps** <a name="kw-helps"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### I
+
+- **Integration** <a name="kw-integration"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **implementation** <a name="kw-implementation"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **implementing** <a name="kw-implementing"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **includes** <a name="kw-includes"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integrated** <a name="kw-integrated"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integrates** <a name="kw-integrates"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **involving** <a name="kw-involving"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### J
+
+- **JSON** <a name="kw-json"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **JWT** <a name="kw-jwt"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **journey** <a name="kw-journey"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### L
+
+- **Lastly** <a name="kw-lastly"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Limitation** <a name="kw-limitation"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **leveraging** <a name="kw-leveraging"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **limits** <a name="kw-limits"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **logic** <a name="kw-logic"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **lower** <a name="kw-lower"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### M
+
+- **Management** <a name="kw-management"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Module** <a name="kw-module"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **MongoDB** <a name="kw-mongodb"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Mongoose** <a name="kw-mongoose"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **maintaining** <a name="kw-maintaining"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **make** <a name="kw-make"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **manage** <a name="kw-manage"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **management** <a name="kw-management"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **manages** <a name="kw-manages"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **managing** <a name="kw-managing"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **model** <a name="kw-model"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### N
+
+- **Node** <a name="kw-node"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Node.js MongoDB JWT Express React .cursorrules prompt file** <a name="kw-node-js-mongodb-jwt-express-react--cursorrules-prompt-file"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **number** <a name="kw-number"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### O
+
+- **Overview** <a name="kw-overview"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview of .cursorrules prompt** <a name="kw-overview-of--cursorrules-prompt"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **off** <a name="kw-off"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **offers** <a name="kw-offers"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **once** <a name="kw-once"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **online** <a name="kw-online"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **only** <a name="kw-only"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optional** <a name="kw-optional"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **outline** <a name="kw-outline"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **outlines** <a name="kw-outlines"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### P
+
+- **Pay** <a name="kw-pay"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Payment** <a name="kw-payment"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Pick** <a name="kw-pick"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Planner** <a name="kw-planner"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Platform** <a name="kw-platform"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Pool** <a name="kw-pool"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Pseudocode** <a name="kw-pseudocode"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **panel** <a name="kw-panel"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **payment** <a name="kw-payment"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **payments** <a name="kw-payments"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **pending** <a name="kw-pending"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **per** <a name="kw-per"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **picks** <a name="kw-picks"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **planning** <a name="kw-planning"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **platform** <a name="kw-platform"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **play** <a name="kw-play"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **pool** <a name="kw-pool"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **pools** <a name="kw-pools"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **post** <a name="kw-post"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **potentially** <a name="kw-potentially"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practices** <a name="kw-practices"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **precision** <a name="kw-precision"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **presents** <a name="kw-presents"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **process** <a name="kw-process"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **processing** <a name="kw-processing"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **progression** <a name="kw-progression"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **project** <a name="kw-project"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **protecting** <a name="kw-protecting"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provides** <a name="kw-provides"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **pseudocode** <a name="kw-pseudocode"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Q
+
+- **quality** <a name="kw-quality"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### R
+
+- **React** <a name="kw-react"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Request** <a name="kw-request"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ranked** <a name="kw-ranked"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **rankings** <a name="kw-rankings"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **recommends** <a name="kw-recommends"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reject** <a name="kw-reject"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **request** <a name="kw-request"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **requests** <a name="kw-requests"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **requirements** <a name="kw-requirements"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **review** <a name="kw-review"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **rules** <a name="kw-rules"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### S
+
+- **Scoring** <a name="kw-scoring"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Secure** <a name="kw-secure"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Service** <a name="kw-service"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Standings** <a name="kw-standings"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Status** <a name="kw-status"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Strategy** <a name="kw-strategy"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Synopsis** <a name="kw-synopsis"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **System** <a name="kw-system"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scored** <a name="kw-scored"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scores** <a name="kw-scores"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scoring** <a name="kw-scoring"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **secure** <a name="kw-secure"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **securely** <a name="kw-securely"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **sensitive** <a name="kw-sensitive"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **service** <a name="kw-service"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **set** <a name="kw-set"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **showing** <a name="kw-showing"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **software** <a name="kw-software"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **solution** <a name="kw-solution"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specific** <a name="kw-specific"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **standings** <a name="kw-standings"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **start** <a name="kw-start"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **starting** <a name="kw-starting"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **state** <a name="kw-state"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **status** <a name="kw-status"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **strategic** <a name="kw-strategic"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **structured** <a name="kw-structured"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **submissions** <a name="kw-submissions"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **submit** <a name="kw-submit"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **submitting** <a name="kw-submitting"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **such** <a name="kw-such"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggested** <a name="kw-suggested"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **system** <a name="kw-system"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### T
+
+- **Tokens** <a name="kw-tokens"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Tool** <a name="kw-tool"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **that** <a name="kw-that"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **their** <a name="kw-their"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **this** <a name="kw-this"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **through** <a name="kw-through"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **timely** <a name="kw-timely"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **times** <a name="kw-times"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tool** <a name="kw-tool"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tools** <a name="kw-tools"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **track** <a name="kw-track"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tracking** <a name="kw-tracking"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tracks** <a name="kw-tracks"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **transition** <a name="kw-transition"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **transitions** <a name="kw-transitions"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### U
+
+- **User** <a name="kw-user"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **until** <a name="kw-until"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **update** <a name="kw-update"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **updates** <a name="kw-updates"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **upon** <a name="kw-upon"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **use** <a name="kw-use"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **user** <a name="kw-user"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **users** <a name="kw-users"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **utilizes** <a name="kw-utilizes"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### V
+
+- **version** <a name="kw-version"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **view** <a name="kw-view"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### W
+
+- **Web** <a name="kw-web"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What** <a name="kw-what"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What you can build** <a name="kw-what-you-can-build"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **web** <a name="kw-web"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **weekly** <a name="kw-weekly"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **within** <a name="kw-within"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **workflows** <a name="kw-workflows"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **would** <a name="kw-would"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Y
+
+- **you** <a name="kw-you"></a>
+  - Found in: `rules/nodejs-mongodb-jwt-express-react-cursorrules-promp/README.md`
+  - [View in documentation](./README.md_docs.md)

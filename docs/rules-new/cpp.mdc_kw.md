@@ -1,0 +1,1048 @@
+# Keywords: cpp.mdc
+
+**File**: `rules-new/cpp.mdc`
+**Total Keywords**: 324
+
+## Keyword Index
+
+
+### A
+
+- **ALL_CAPS** <a name="kw-all-caps"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **API** <a name="kw-api"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **Acquisition** <a name="kw-acquisition"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **Act** <a name="kw-act"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **Add** <a name="kw-add"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **Always** <a name="kw-always"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **Arrange** <a name="kw-arrange"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **Assert** <a name="kw-assert"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **Avoid** <a name="kw-avoid"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **abbreviations** <a name="kw-abbreviations"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **abstract** <a name="kw-abstract"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **abstraction** <a name="kw-abstraction"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **abuse** <a name="kw-abuse"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **actualX** <a name="kw-actualx"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **algorithms** <a name="kw-algorithms"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **all** <a name="kw-all"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **alwaysApply** <a name="kw-alwaysapply"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **any** <a name="kw-any"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **anything** <a name="kw-anything"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **architecture** <a name="kw-architecture"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **are** <a name="kw-are"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **arguments** <a name="kw-arguments"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **arrays** <a name="kw-arrays"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **atomic** <a name="kw-atomic"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **avoid** <a name="kw-avoid"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+
+### B
+
+- **Basic** <a name="kw-basic"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **based** <a name="kw-based"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **blank** <a name="kw-blank"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **blocks** <a name="kw-blocks"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **boolean** <a name="kw-boolean"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **build** <a name="kw-build"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+
+### C
+
+- **CMake** <a name="kw-cmake"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **CMakeLists** <a name="kw-cmakelists"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **Classes** <a name="kw-classes"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **Concurrency** <a name="kw-concurrency"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **Create** <a name="kw-create"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **camelCase** <a name="kw-camelcase"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **canDelete** <a name="kw-candelete"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **canX** <a name="kw-canx"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **catch** <a name="kw-catch"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **change** <a name="kw-change"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **checking** <a name="kw-checking"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **checks** <a name="kw-checks"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **chrono** <a name="kw-chrono"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **classes** <a name="kw-classes"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **clearly** <a name="kw-clearly"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **cmake** <a name="kw-cmake"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **code** <a name="kw-code"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **codes** <a name="kw-codes"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **collections** <a name="kw-collections"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **comments** <a name="kw-comments"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **compile** <a name="kw-compile"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **complete** <a name="kw-complete"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **components** <a name="kw-components"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **composite** <a name="kw-composite"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **composition** <a name="kw-composition"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **conanfile** <a name="kw-conanfile"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **concepts** <a name="kw-concepts"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **const** <a name="kw-const"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **constants** <a name="kw-constants"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **constexpr** <a name="kw-constexpr"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **containers** <a name="kw-containers"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **context** <a name="kw-context"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **contexts** <a name="kw-contexts"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **convention** <a name="kw-convention"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **core** <a name="kw-core"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **correct** <a name="kw-correct"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **correctness** <a name="kw-correctness"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **cpp** <a name="kw-cpp"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **ctx** <a name="kw-ctx"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **cxx** <a name="kw-cxx"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+
+### D
+
+- **Data** <a name="kw-data"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **Declare** <a name="kw-declare"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **Don** <a name="kw-don"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **Doxygen** <a name="kw-doxygen"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **data** <a name="kw-data"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **declare** <a name="kw-declare"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **default** <a name="kw-default"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **define** <a name="kw-define"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **definition** <a name="kw-definition"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **dependencies** <a name="kw-dependencies"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **description** <a name="kw-description"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **directories** <a name="kw-directories"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **directory** <a name="kw-directory"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **doc** <a name="kw-doc"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **document** <a name="kw-document"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **documentation** <a name="kw-documentation"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **doesn** <a name="kw-doesn"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **don** <a name="kw-don"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **doubles** <a name="kw-doubles"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+
+### E
+
+- **Early** <a name="kw-early"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **English** <a name="kw-english"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **Example** <a name="kw-example"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **Except** <a name="kw-except"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **Exceptions** <a name="kw-exceptions"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **Extraction** <a name="kw-extraction"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **each** <a name="kw-each"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **encapsulate** <a name="kw-encapsulate"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **ensure** <a name="kw-ensure"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **environment** <a name="kw-environment"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **err** <a name="kw-err"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **error** <a name="kw-error"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **errors** <a name="kw-errors"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **etc** <a name="kw-etc"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **exception** <a name="kw-exception"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **exceptions** <a name="kw-exceptions"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **execute** <a name="kw-execute"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **executeX** <a name="kw-executex"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **expect** <a name="kw-expect"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **expected** <a name="kw-expected"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **expectedX** <a name="kw-expectedx"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **expensive** <a name="kw-expensive"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+
+### F
+
+- **Five** <a name="kw-five"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **Fix** <a name="kw-fix"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **Follow** <a name="kw-follow"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **Functions** <a name="kw-functions"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **failures** <a name="kw-failures"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **false** <a name="kw-false"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **files** <a name="kw-files"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **filesystem** <a name="kw-filesystem"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **find** <a name="kw-find"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **for_each** <a name="kw-for-each"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **foundational** <a name="kw-foundational"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **function** <a name="kw-function"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **functions** <a name="kw-functions"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+
+### G
+
+- **Given** <a name="kw-given"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **Guidelines** <a name="kw-guidelines"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **getters** <a name="kw-getters"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **global** <a name="kw-global"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **globs** <a name="kw-globs"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+
+### H
+
+- **handle** <a name="kw-handle"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **handler** <a name="kw-handler"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **hasError** <a name="kw-haserror"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **hasX** <a name="kw-hasx"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **header** <a name="kw-header"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **hpp** <a name="kw-hpp"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+
+### I
+
+- **Initialization** <a name="kw-initialization"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **immutability** <a name="kw-immutability"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **implementation** <a name="kw-implementation"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **include** <a name="kw-include"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **inheritance** <a name="kw-inheritance"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **input** <a name="kw-input"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **inputX** <a name="kw-inputx"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **instead** <a name="kw-instead"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **instructions** <a name="kw-instructions"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **integration** <a name="kw-integration"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **interface** <a name="kw-interface"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **interfaces** <a name="kw-interfaces"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **internal** <a name="kw-internal"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **into** <a name="kw-into"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **isLoading** <a name="kw-isloading"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **isX** <a name="kw-isx"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+
+### K
+
+- **known** <a name="kw-known"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+
+### L
+
+- **Less** <a name="kw-less"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **Library** <a name="kw-library"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **lambda** <a name="kw-lambda"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **leaks** <a name="kw-leaks"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **leave** <a name="kw-leave"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **level** <a name="kw-level"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **lib** <a name="kw-lib"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **libraries** <a name="kw-libraries"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **library** <a name="kw-library"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **like** <a name="kw-like"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **lines** <a name="kw-lines"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **lock_guard** <a name="kw-lock-guard"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **logical** <a name="kw-logical"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **logically** <a name="kw-logically"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **loops** <a name="kw-loops"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+
+### M
+
+- **Make** <a name="kw-make"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **Makefile** <a name="kw-makefile"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **Management** <a name="kw-management"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **Memory** <a name="kw-memory"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **macros** <a name="kw-macros"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **magic** <a name="kw-magic"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **management** <a name="kw-management"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **map** <a name="kw-map"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **member** <a name="kw-member"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **memory** <a name="kw-memory"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **methods** <a name="kw-methods"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **mockX** <a name="kw-mockx"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **modern** <a name="kw-modern"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **modular** <a name="kw-modular"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **module** <a name="kw-module"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **multiple** <a name="kw-multiple"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **mutex** <a name="kw-mutex"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+
+### N
+
+- **Name** <a name="kw-name"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **Nomenclature** <a name="kw-nomenclature"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **named** <a name="kw-named"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **names** <a name="kw-names"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **namespace** <a name="kw-namespace"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **namespaces** <a name="kw-namespaces"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **necessary** <a name="kw-necessary"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **nesting** <a name="kw-nesting"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **non** <a name="kw-non"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **not** <a name="kw-not"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **null** <a name="kw-null"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **nullptr** <a name="kw-nullptr"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **numbers** <a name="kw-numbers"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+
+### O
+
+- **ODR** <a name="kw-odr"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **Organize** <a name="kw-organize"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **Otherwise** <a name="kw-otherwise"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **object** <a name="kw-object"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **one** <a name="kw-one"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **operations** <a name="kw-operations"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **optional** <a name="kw-optional"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **organize** <a name="kw-organize"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **other** <a name="kw-other"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **output** <a name="kw-output"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **over** <a name="kw-over"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+
+### P
+
+- **PascalCase** <a name="kw-pascalcase"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **Prefer** <a name="kw-prefer"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **Principles** <a name="kw-principles"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **Programming** <a name="kw-programming"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **Project** <a name="kw-project"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **parallelism** <a name="kw-parallelism"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **parameter** <a name="kw-parameter"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **parameters** <a name="kw-parameters"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **party** <a name="kw-party"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **pass** <a name="kw-pass"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **pointers** <a name="kw-pointers"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **possible** <a name="kw-possible"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **possibly** <a name="kw-possibly"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **primitive** <a name="kw-primitive"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **principles** <a name="kw-principles"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **private** <a name="kw-private"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **problem** <a name="kw-problem"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **proper** <a name="kw-proper"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **properties** <a name="kw-properties"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **provide** <a name="kw-provide"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **public** <a name="kw-public"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **purpose** <a name="kw-purpose"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+
+### R
+
+- **RAII** <a name="kw-raii"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **Reduce** <a name="kw-reduce"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **Resource** <a name="kw-resource"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **Rule** <a name="kw-rule"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **races** <a name="kw-races"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **raw** <a name="kw-raw"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **related** <a name="kw-related"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **req** <a name="kw-req"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **request** <a name="kw-request"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **res** <a name="kw-res"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **resource** <a name="kw-resource"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **response** <a name="kw-response"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **results** <a name="kw-results"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **returns** <a name="kw-returns"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **rule** <a name="kw-rule"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+
+### S
+
+- **SOLID** <a name="kw-solid"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **Separate** <a name="kw-separate"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **Standard** <a name="kw-standard"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **Start** <a name="kw-start"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **Structure** <a name="kw-structure"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **safe** <a name="kw-safe"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **safety** <a name="kw-safety"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **saveX** <a name="kw-savex"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **setters** <a name="kw-setters"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **shared_ptr** <a name="kw-shared-ptr"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **short** <a name="kw-short"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **should** <a name="kw-should"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **similar** <a name="kw-similar"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **simple** <a name="kw-simple"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **simulate** <a name="kw-simulate"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **single** <a name="kw-single"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **small** <a name="kw-small"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **smart** <a name="kw-smart"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **snake_case** <a name="kw-snake-case"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **something** <a name="kw-something"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **source** <a name="kw-source"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **spelling** <a name="kw-spelling"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **src** <a name="kw-src"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **standard** <a name="kw-standard"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **std** <a name="kw-std"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **string** <a name="kw-string"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **strings** <a name="kw-strings"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **structs** <a name="kw-structs"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **structures** <a name="kw-structures"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **style** <a name="kw-style"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **synchronization** <a name="kw-synchronization"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **system** <a name="kw-system"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+
+### T
+
+- **Testing** <a name="kw-testing"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **Then** <a name="kw-then"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **task** <a name="kw-task"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **test** <a name="kw-test"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **tests** <a name="kw-tests"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **than** <a name="kw-than"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **that** <a name="kw-that"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **third** <a name="kw-third"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **thread** <a name="kw-thread"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **time** <a name="kw-time"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **transform** <a name="kw-transform"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **txt** <a name="kw-txt"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **type** <a name="kw-type"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **types** <a name="kw-types"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+
+### U
+
+- **UPPERCASE** <a name="kw-uppercase"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **URL** <a name="kw-url"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **Use** <a name="kw-use"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **unique_ptr** <a name="kw-unique-ptr"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **unit** <a name="kw-unit"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **unordered_map** <a name="kw-unordered-map"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **use** <a name="kw-use"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **utility** <a name="kw-utility"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **utils** <a name="kw-utils"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+
+### V
+
+- **validation** <a name="kw-validation"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **validations** <a name="kw-validations"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **value** <a name="kw-value"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **values** <a name="kw-values"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **variable** <a name="kw-variable"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **variables** <a name="kw-variables"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **variant** <a name="kw-variant"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **vector** <a name="kw-vector"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **verb** <a name="kw-verb"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **verbs** <a name="kw-verbs"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **void** <a name="kw-void"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+
+### W
+
+- **When** <a name="kw-when"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **Write** <a name="kw-write"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **well** <a name="kw-well"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **when** <a name="kw-when"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **whenever** <a name="kw-whenever"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **where** <a name="kw-where"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **within** <a name="kw-within"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+- **words** <a name="kw-words"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+
+### Y
+
+- **you** <a name="kw-you"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)
+
+### Z
+
+- **Zero** <a name="kw-zero"></a>
+  - Found in: `rules-new/cpp.mdc`
+  - [View in documentation](./cpp.mdc_docs.md)

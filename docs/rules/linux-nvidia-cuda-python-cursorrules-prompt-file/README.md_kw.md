@@ -1,0 +1,871 @@
+# Keywords: README.md
+
+**File**: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+**Total Keywords**: 266
+
+## Keyword Index
+
+
+### A
+
+- **AMD** <a name="kw-amd"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Analytics** <a name="kw-analytics"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Author** <a name="kw-author"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **about** <a name="kw-about"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **access** <a name="kw-access"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **across** <a name="kw-across"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **adjustments** <a name="kw-adjustments"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **aiding** <a name="kw-aiding"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **aimed** <a name="kw-aimed"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **albeit** <a name="kw-albeit"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **alignment** <a name="kw-alignment"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allow** <a name="kw-allow"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **allows** <a name="kw-allows"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **also** <a name="kw-also"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **any** <a name="kw-any"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **app** <a name="kw-app"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **application** <a name="kw-application"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **are** <a name="kw-are"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **attempts** <a name="kw-attempts"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **automatically** <a name="kw-automatically"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **automating** <a name="kw-automating"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### B
+
+- **Bash** <a name="kw-bash"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Benefits** <a name="kw-benefits"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Best** <a name="kw-best"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **based** <a name="kw-based"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **batch** <a name="kw-batch"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **beginners** <a name="kw-beginners"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **benefit** <a name="kw-benefit"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **both** <a name="kw-both"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **build** <a name="kw-build"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **but** <a name="kw-but"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### C
+
+- **CUDA** <a name="kw-cuda"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Checker** <a name="kw-checker"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Compatibility** <a name="kw-compatibility"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Compression** <a name="kw-compression"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Continuous** <a name="kw-continuous"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **called** <a name="kw-called"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **can** <a name="kw-can"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **case** <a name="kw-case"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cater** <a name="kw-cater"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **changes** <a name="kw-changes"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **clear** <a name="kw-clear"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cloud** <a name="kw-cloud"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **code** <a name="kw-code"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **comfortable** <a name="kw-comfortable"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **commands** <a name="kw-commands"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **compatibility** <a name="kw-compatibility"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **compatible** <a name="kw-compatible"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **comprehensive** <a name="kw-comprehensive"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **could** <a name="kw-could"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **curated** <a name="kw-curated"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **cursorrules** <a name="kw-cursorrules"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### D
+
+- **Dashboard** <a name="kw-dashboard"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Database** <a name="kw-database"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Developers** <a name="kw-developers"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Distributed** <a name="kw-distributed"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **database** <a name="kw-database"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **decisions** <a name="kw-decisions"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **defines** <a name="kw-defines"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **demonstrations** <a name="kw-demonstrations"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **deployment** <a name="kw-deployment"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **designed** <a name="kw-designed"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developed** <a name="kw-developed"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **developers** <a name="kw-developers"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **development** <a name="kw-development"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **different** <a name="kw-different"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **distributed** <a name="kw-distributed"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **documentation** <a name="kw-documentation"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **download** <a name="kw-download"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### E
+
+- **Error** <a name="kw-error"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **easily** <a name="kw-easily"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **easy** <a name="kw-easy"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **effectively** <a name="kw-effectively"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **efficiency** <a name="kw-efficiency"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **efficient** <a name="kw-efficient"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **eliminate** <a name="kw-eliminate"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **emphasize** <a name="kw-emphasize"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enables** <a name="kw-enables"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **encouraged** <a name="kw-encouraged"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enhancements** <a name="kw-enhancements"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enhancing** <a name="kw-enhancing"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **ensure** <a name="kw-ensure"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enterprise** <a name="kw-enterprise"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **enterprises** <a name="kw-enterprises"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **errors** <a name="kw-errors"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **especially** <a name="kw-especially"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **evaluates** <a name="kw-evaluates"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **examples** <a name="kw-examples"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **existing** <a name="kw-existing"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **expertise** <a name="kw-expertise"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### F
+
+- **Face** <a name="kw-face"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Framework** <a name="kw-framework"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **features** <a name="kw-features"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **feedback** <a name="kw-feedback"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **file** <a name="kw-file"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focuses** <a name="kw-focuses"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **focusing** <a name="kw-focusing"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **framework** <a name="kw-framework"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **friendly** <a name="kw-friendly"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### G
+
+- **GPUs** <a name="kw-gpus"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **GUI** <a name="kw-gui"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **graphical** <a name="kw-graphical"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guidelines** <a name="kw-guidelines"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **guides** <a name="kw-guides"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### H
+
+- **Hardware** <a name="kw-hardware"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Hugging** <a name="kw-hugging"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **hardware** <a name="kw-hardware"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **help** <a name="kw-help"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **helps** <a name="kw-helps"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### I
+
+- **Interactive** <a name="kw-interactive"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **improvement** <a name="kw-improvement"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **include** <a name="kw-include"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **indexed** <a name="kw-indexed"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **informed** <a name="kw-informed"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **infrastructures** <a name="kw-infrastructures"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **insights** <a name="kw-insights"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **integration** <a name="kw-integration"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interactive** <a name="kw-interactive"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **interface** <a name="kw-interface"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **into** <a name="kw-into"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### L
+
+- **Library** <a name="kw-library"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Linux** <a name="kw-linux"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Linux NVIDIA CUDA Python .cursorrules prompt file** <a name="kw-linux-nvidia-cuda-python--cursorrules-prompt-file"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **larger** <a name="kw-larger"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **learning** <a name="kw-learning"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **like** <a name="kw-like"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **listing** <a name="kw-listing"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **local** <a name="kw-local"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### M
+
+- **Model** <a name="kw-model"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **machine** <a name="kw-machine"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **made** <a name="kw-made"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **maintaining** <a name="kw-maintaining"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **making** <a name="kw-making"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **markdown** <a name="kw-markdown"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **mind** <a name="kw-mind"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **model** <a name="kw-model"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **models** <a name="kw-models"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **monitoring** <a name="kw-monitoring"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **more** <a name="kw-more"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **multiple** <a name="kw-multiple"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### N
+
+- **NVIDIA** <a name="kw-nvidia"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Networks** <a name="kw-networks"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Nvidia** <a name="kw-nvidia"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **need** <a name="kw-need"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **needing** <a name="kw-needing"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **nodes** <a name="kw-nodes"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **not** <a name="kw-not"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **nuances** <a name="kw-nuances"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### O
+
+- **Overview** <a name="kw-overview"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Overview of .cursorrules prompt** <a name="kw-overview-of--cursorrules-prompt"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **occur** <a name="kw-occur"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **offs** <a name="kw-offs"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **online** <a name="kw-online"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **open** <a name="kw-open"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimally** <a name="kw-optimally"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimization** <a name="kw-optimization"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimize** <a name="kw-optimize"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **optimized** <a name="kw-optimized"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **orgs** <a name="kw-orgs"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### P
+
+- **Platform** <a name="kw-platform"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Practices** <a name="kw-practices"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Prince** <a name="kw-prince"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Python** <a name="kw-python"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **performance** <a name="kw-performance"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **platform** <a name="kw-platform"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **portal** <a name="kw-portal"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **potential** <a name="kw-potential"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **practitioners** <a name="kw-practitioners"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **previous** <a name="kw-previous"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **principles** <a name="kw-principles"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **process** <a name="kw-process"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **processing** <a name="kw-processing"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **progress** <a name="kw-progress"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **project** <a name="kw-project"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **prompt** <a name="kw-prompt"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provide** <a name="kw-provide"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **provides** <a name="kw-provides"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **providing** <a name="kw-providing"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **purpose** <a name="kw-purpose"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Q
+
+- **Quantization** <a name="kw-quantization"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Quantizing** <a name="kw-quantizing"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **quality** <a name="kw-quality"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **quantifying** <a name="kw-quantifying"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **quantization** <a name="kw-quantization"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **quantized** <a name="kw-quantized"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **quantizes** <a name="kw-quantizes"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **quantizing** <a name="kw-quantizing"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### R
+
+- **ROCm** <a name="kw-rocm"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **rates** <a name="kw-rates"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **real** <a name="kw-real"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **reducing** <a name="kw-reducing"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **repository** <a name="kw-repository"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **resource** <a name="kw-resource"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **right** <a name="kw-right"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **robustness** <a name="kw-robustness"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **run** <a name="kw-run"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **runtime** <a name="kw-runtime"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### S
+
+- **Service** <a name="kw-service"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Shaun** <a name="kw-shaun"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **SolidRusT** <a name="kw-solidrust"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Synopsis** <a name="kw-synopsis"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **scripts** <a name="kw-scripts"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **seeking** <a name="kw-seeking"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **servers** <a name="kw-servers"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **service** <a name="kw-service"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **set** <a name="kw-set"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **setups** <a name="kw-setups"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **simplicity** <a name="kw-simplicity"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **simplifies** <a name="kw-simplifies"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **smaller** <a name="kw-smaller"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **source** <a name="kw-source"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **specifically** <a name="kw-specifically"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **srt** <a name="kw-srt"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **statistics** <a name="kw-statistics"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **strategies** <a name="kw-strategies"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **streamline** <a name="kw-streamline"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **streamlined** <a name="kw-streamlined"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **studies** <a name="kw-studies"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **subscription** <a name="kw-subscription"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **success** <a name="kw-success"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggesting** <a name="kw-suggesting"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggestions** <a name="kw-suggestions"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **suggests** <a name="kw-suggests"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **supports** <a name="kw-supports"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### T
+
+- **This** <a name="kw-this"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Tool** <a name="kw-tool"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **Tutorial** <a name="kw-tutorial"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **targets** <a name="kw-targets"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tasks** <a name="kw-tasks"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **techniques** <a name="kw-techniques"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **terminal** <a name="kw-terminal"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **that** <a name="kw-that"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **their** <a name="kw-their"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **them** <a name="kw-them"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **through** <a name="kw-through"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **time** <a name="kw-time"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tool** <a name="kw-tool"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tools** <a name="kw-tools"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **track** <a name="kw-track"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **trade** <a name="kw-trade"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tutorial** <a name="kw-tutorial"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **tutorials** <a name="kw-tutorials"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **types** <a name="kw-types"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### U
+
+- **understand** <a name="kw-understand"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **upload** <a name="kw-upload"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **useful** <a name="kw-useful"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **user** <a name="kw-user"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **users** <a name="kw-users"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **using** <a name="kw-using"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **utilize** <a name="kw-utilize"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **utilizing** <a name="kw-utilizing"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### V
+
+- **Visualizer** <a name="kw-visualizer"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **various** <a name="kw-various"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **version** <a name="kw-version"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **video** <a name="kw-video"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **visual** <a name="kw-visual"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **visualize** <a name="kw-visualize"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### W
+
+- **What** <a name="kw-what"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **What you can build** <a name="kw-what-you-can-build"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **want** <a name="kw-want"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **web** <a name="kw-web"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **when** <a name="kw-when"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **who** <a name="kw-who"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **workflow** <a name="kw-workflow"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+- **would** <a name="kw-would"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
+
+### Y
+
+- **you** <a name="kw-you"></a>
+  - Found in: `rules/linux-nvidia-cuda-python-cursorrules-prompt-file/README.md`
+  - [View in documentation](./README.md_docs.md)
